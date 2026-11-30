@@ -121,24 +121,33 @@ function url(route, locale) {
   return DOMAIN + '/' + prefix + (route === '/' ? '' : route.replace(/^\//, ''));
 }
 
-// Build one <url> entry per locale for a canonical page. Each locale's
-// <loc> uses that locale's actual configured route slug (pulled from the
-// locale's content JSON; falls back to the English slug when a locale has no
-// localized slug map). hreflang alternates list every locale's *actual* URL
-// for this same page, so fr/pt/de/ar/hi/zh/ja/ru never point at Spanish
-// slugs and vice versa. x-default always points to the English URL.
+// Build one <url> entry per locale for a canonical page. Only locales where
+// makeUrl returns a valid (non-null) URL get an entry. hreflang alternates list
+// only locales that actually have this page (so English-only pages like /about
+// don't emit href="null" for es/fr/pt/de/ar/hi/zh/ja/ru). x-default always
+// points to the English URL.
 function buildCanonicalEntries(makeUrl, locales) {
-  // makeUrl: (localeCode) => full absolute URL for that locale
-  const entries = [];
+  // Resolve valid locale->url pairs, filtering out null/undefined (e.g. English-only pages).
+  const valid = [];
   for (const locale of locales) {
     const code = locale.code;
     const loc = makeUrl(code);
-    const alts = LOCALES.map(
-      (l) => `    <xhtml:link rel="alternate" hreflang="${l.code}" href="${makeUrl(l.code)}" />`
-    ).join('\n');
-    const xDefault = `    <xhtml:link rel="alternate" hreflang="x-default" href="${makeUrl(DEFAULT_LOCALE)}" />`;
-    entries.push(`  <url>\n    <loc>${loc}</loc>\n${alts}\n${xDefault}\n  </url>`);
+    if (loc) valid.push({ code, loc });
   }
+  if (valid.length === 0) return [];
+
+  const defaultEntry = valid.find((e) => e.code === DEFAULT_LOCALE) || valid[0];
+  const xDefault = `    <xhtml:link rel="alternate" hreflang=\"x-default\" href=\"${defaultEntry.loc}\" />`;
+
+  const entries = valid.map(
+    ({ code, loc }) =>
+      `  <url>\n    <loc>${loc}</loc>\n${valid
+        .map(
+          (e) =>
+            `    <xhtml:link rel=\"alternate\" hreflang=\"${e.code}\" href=\"${e.loc}\" />`
+        )
+        .join('\n')}\n${xDefault}\n  </url>`
+  );
   return entries;
 }
 

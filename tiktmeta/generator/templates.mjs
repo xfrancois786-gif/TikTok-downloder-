@@ -124,7 +124,7 @@ function footer(locale) {
   const ui = c.ui;
   const tools = localizedTools(locale);
   const toolsCol = (cat) =>
-    `<div class="footer-col"><h4>${icon(CATEGORY_ICON[cat], 16, 'ico')} ${c.categoryLabels[cat]}</h4>${tools.filter((t) => t.category === cat).map((t) => `<a href="${lp(locale, '/tools/' + t.urlSlug)}">${esc(t.title)}</a>`).join('')}</div>`;
+    `<div class="footer-col"><h2>${icon(CATEGORY_ICON[cat], 16, 'ico')} ${c.categoryLabels[cat]}</h2>${tools.filter((t) => t.category === cat).map((t) => `<a href="${lp(locale, '/tools/' + t.urlSlug)}">${esc(t.title)}</a>`).join('')}</div>`;
   const cols = TOOL_CATEGORIES.map(toolsCol).join('\n        ');
   return `<footer class="site-footer"><div class="wrap footer-grid">
         <div class="footer-col footer-about">
@@ -133,12 +133,12 @@ function footer(locale) {
           <div class="badges"><span class="badge">${icon('shield', 14, 'ico')}${ui.common.safePrivate}</span><span class="badge">${icon('user-check', 14, 'ico')}${ui.common.noReg}</span></div>
           <p class="fineprint">${SITE} ${ui.common.independent}</p>
         </div>
-        <div class="footer-col"><h4>${ui.common.quickLinks}</h4>
+        <div class="footer-col"><h2>${ui.common.quickLinks}</h2>
           <a href="${lp(locale, '/about')}">${ui.nav.about}</a>
           <a href="${lp(locale, '/contact')}">${ui.nav.contact}</a>
           <a href="${lp(locale, '/faq')}">${ui.nav.faq}</a>
         </div>
-        <div class="footer-col"><h4>${ui.common.legal}</h4>
+        <div class="footer-col"><h2>${ui.common.legal}</h2>
           <a href="${lp(locale, '/terms-of-service')}" rel="nofollow">Terms of Service</a>
           <a href="${lp(locale, '/privacy-policy')}" rel="nofollow">Privacy Policy</a>
           <a href="${lp(locale, '/dmca')}" rel="nofollow">DMCA</a>

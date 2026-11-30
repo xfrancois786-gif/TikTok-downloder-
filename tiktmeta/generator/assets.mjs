@@ -1,6 +1,6 @@
 export const CSS = `/* TiktMeta styles */
 :root{--brand:#e11d48;--bg:#0b0b10;--card:#15151c;--text:#e8e8ef;--muted:#9a9aa8;--line:#262630;--header:rgba(11,11,16,.9);--footer:#08080c;--sel:#222;color-scheme:dark}
-[data-theme="light"]{--bg:#ffffff;--card:#f6f7f9;--text:#0f1220;--muted:#5b6070;--line:#e3e6ea;--header:rgba(255,255,255,.9);--footer:#f0f2f5;--sel:#e9ecf1;color-scheme:light}
+[data-theme="light"]{--bg:#ffffff;--card:#f6f7f9;--text:#0f1220;--muted:#3d3d3d;--line:#e3e6ea;--header:rgba(255,255,255,.9);--footer:#f0f2f5;--sel:#e9ecf1;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
 a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
@@ -25,6 +25,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .hero p{color:var(--muted);max-width:720px;margin:0 auto 22px}
 .dl-form{display:flex;gap:10px;max-width:620px;margin:0 auto}
 .dl-form input{flex:1;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
+.dl-form input::placeholder{color:var(--muted)}
 .dl-btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer}
 .dl-result{max-width:620px;margin:16px auto 0;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
 .section{margin:40px 0}.section h2{font-size:clamp(22px,3vw,30px);margin:0 0 8px}
@@ -93,7 +94,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .faq-item summary{cursor:pointer;font-weight:600}.faq-item p{color:var(--muted);margin:8px 0 0}
 .site-footer{border-top:1px solid var(--line);background:var(--footer);margin-top:40px}
 .footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:40px 20px}
-.footer-col h4{margin:0 0 12px;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.footer-col h2{margin:0 0 12px;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 .footer-col a{display:block;color:var(--muted);font-size:14px;padding:3px 0}
 .footer-about .brand{margin-bottom:10px}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
@@ -106,7 +107,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .ico{display:inline-block;vertical-align:-0.15em;flex:none}
 .brand-mark{display:inline-flex;align-items:center}
 .badge .ico,.dl-btn .ico,.lang-toggle .ico{margin-right:6px}
-.footer-col h4 .ico,.section h2 .ico,.card h3 .ico{margin-right:8px}
+.footer-col h2 .ico,.section h2 .ico,.card h3 .ico{margin-right:8px}
 .go .ico{margin-left:4px}
 .heart{color:var(--brand)}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;cursor:pointer}
