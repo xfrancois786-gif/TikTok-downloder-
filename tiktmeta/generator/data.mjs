@@ -48,6 +48,82 @@ const SLUGS = {
   ],
 };
 
+// Short URL slugs (flat, no category folder, no repeated "tiktok").
+// Canonical `slug` above is kept as the content-lookup key (matches content JSON keys);
+// `urlSlug` is derived from these short forms for the actual URL path.
+export const SHORT_SLUGS = {
+  'tiktok-video-downloader': 'tiktok-downloader',
+  'tiktok-hd-downloader': 'tiktok-hd',
+  'tiktok-no-watermark-downloader': 'tiktok-no-watermark',
+  'tiktok-watermark-remover': 'watermark-remover',
+  'tiktok-playlist-downloader': 'tiktok-playlist',
+  'tiktok-to-mp4': 'tiktok-to-mp4',
+  'tiktok-to-mp3': 'tiktok-to-mp3',
+  'tiktok-to-gif': 'tiktok-to-gif',
+  'tiktok-photo-downloader': 'tiktok-photo',
+  'tiktok-slideshow-downloader': 'tiktok-slideshow',
+  'tiktok-story-downloader': 'tiktok-story',
+  'tiktok-profile-picture-downloader': 'tiktok-pfp',
+  'tiktok-music-downloader': 'tiktok-music',
+  'tiktok-audio-extractor': 'tiktok-audio',
+  'tiktok-caption-downloader': 'tiktok-captions',
+  'tiktok-transcript-generator': 'tiktok-transcript',
+  'tiktok-on-iphone': 'tiktok-iphone',
+  'tiktok-on-android': 'tiktok-android',
+  'tiktok-on-pc': 'tiktok-pc',
+  'tiktok-downloader-app': 'tiktok-app',
+};
+
+// Unique informational blog posts that do NOT overlap with tool-page intent.
+// Posts that duplicate a tool (watermark, mp3, mp4, hd, 4k, iphone, android, pc, photos, stories, slideshow, ringtone) are removed.
+export const BLOG_GROUPS = {
+  'how-to-download': [
+    'how-to-download-tiktok-live-photos',
+    'how-to-save-tiktok-without-posting',
+    'how-to-download-your-own-tiktok-videos',
+  ],
+  guides: [
+    'how-to-get-more-views-on-tiktok',
+    'how-to-get-more-followers-on-tiktok',
+    'how-to-make-money-on-tiktok',
+    'best-time-to-post-on-tiktok',
+  ],
+};
+
+// Short blog slugs.
+export const SHORT_BLOG_SLUGS = {
+  'how-to-download-tiktok-live-photos': 'tiktok-live-photos',
+  'how-to-save-tiktok-without-posting': 'save-tiktok-without-posting',
+  'how-to-download-your-own-tiktok-videos': 'download-own-tiktok-videos',
+  'how-to-get-more-views-on-tiktok': 'get-more-views-tiktok',
+  'how-to-get-more-followers-on-tiktok': 'get-more-followers-tiktok',
+  'how-to-make-money-on-tiktok': 'make-money-tiktok',
+  'best-time-to-post-on-tiktok': 'best-time-to-post-tiktok',
+};
+
+// Pages kept in the sitemap (English only). Legal pages exist on disk but are
+// noindexed and excluded from the sitemap to avoid crawl bloat.
+export const PAGES = [
+  { slug: 'about', key: 'about', title: 'About', index: true },
+  { slug: 'contact', key: 'contact', title: 'Contact', index: true },
+  { slug: 'faq', key: 'faq', title: 'FAQ', index: true },
+  { slug: 'privacy-policy', key: 'privacy', title: 'Privacy Policy', index: false },
+  { slug: 'terms-of-service', key: 'terms', title: 'Terms of Service', index: false },
+  { slug: 'dmca', key: 'dmca', title: 'DMCA', index: false },
+  { slug: 'cookie-policy', key: 'cookies', title: 'Cookie Policy', index: false },
+];
+
+// Short page slugs (English fallback). how-to-use is folded into the homepage.
+export const SHORT_PAGE_SLUGS = {
+  'about': 'about',
+  'contact': 'contact',
+  'faq': 'faq',
+  'privacy-policy': 'privacy-policy',
+  'terms-of-service': 'terms-of-service',
+  'dmca': 'dmca',
+  'cookie-policy': 'cookie-policy',
+};
+
 const TOKEN = {
   tiktok: 'TikTok', to: 'to', mp4: 'MP4', mp3: 'MP3', gif: 'GIF', wav: 'WAV',
   webm: 'WebM', mov: 'MOV', avi: 'AVI', mkv: 'MKV', jpg: 'JPG', png: 'PNG',
@@ -77,53 +153,19 @@ export const TOOLS = Object.entries(SLUGS).flatMap(([category, slugs]) =>
 
 export const TOOL_CATEGORIES = Object.keys(SLUGS);
 
-const BLOG_GROUPS = {
-  'how-to-download': [
-    'how-to-download-tiktok-without-watermark',
-    'how-to-download-tiktok-videos-on-iphone',
-    'how-to-download-tiktok-videos-on-android',
-    'how-to-download-tiktok-videos-on-pc',
-    'how-to-download-tiktok-photos',
-    'how-to-download-tiktok-stories',
-    'how-to-download-tiktok-slideshow',
-    'how-to-download-tiktok-live-photos',
-    'how-to-download-tiktok-in-hd',
-    'how-to-download-tiktok-in-4k',
-    'how-to-convert-tiktok-to-mp3',
-    'how-to-convert-tiktok-to-mp4',
-    'how-to-save-tiktok-without-posting',
-    'how-to-download-your-own-tiktok-videos',
-  ],
-  guides: [
-    'how-to-get-more-views-on-tiktok',
-    'how-to-get-more-followers-on-tiktok',
-    'how-to-make-money-on-tiktok',
-    'how-to-remove-tiktok-watermark',
-    'how-to-save-tiktok-sound-as-ringtone',
-    'best-time-to-post-on-tiktok',
-  ],
-};
-
 export const BLOG = Object.entries(BLOG_GROUPS).flatMap(([category, slugs]) =>
   slugs.map((slug) => ({ slug, category, title: titleize(slug), h1: titleize(slug) }))
 );
 
 export const BLOG_CATEGORIES = Object.keys(BLOG_GROUPS);
 
-export const PAGES = [
-  { slug: 'how-to-use', key: 'howto', title: 'How to Use' },
-  { slug: 'about', key: 'about', title: 'About' },
-  { slug: 'contact', key: 'contact', title: 'Contact' },
-  { slug: 'faq', key: 'faq', title: 'FAQ' },
-  { slug: 'privacy-policy', key: 'privacy', title: 'Privacy Policy' },
-  { slug: 'terms-of-service', key: 'terms', title: 'Terms of Service' },
-  { slug: 'dmca', key: 'dmca', title: 'DMCA' },
-  { slug: 'cookie-policy', key: 'cookies', title: 'Cookie Policy' },
-];
+// Indexed pages (about/contact/faq, English only). Legal pages are noindexed
+// and excluded from the sitemap to avoid crawl bloat.
+const INDEXED_PAGES = PAGES.filter((p) => p.index);
 
-// 1 home + 1 tools index + 100 tools + 1 blog index + 50 blog + 8 pages = 161
+// 1 home + 1 tools index + 20 tools + 1 blog index + 7 blog + 3 indexed pages = 33
 export const COUNTS = {
   tools: TOOLS.length,
   blog: BLOG.length,
-  pages: PAGES.length,
+  pages: INDEXED_PAGES.length,
 };

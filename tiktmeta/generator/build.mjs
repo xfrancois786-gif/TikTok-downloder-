@@ -27,14 +27,17 @@ async function buildLocale(locale) {
   const p = (route) => prefix + (route === '/' ? '' : route.replace(/^\//, '')) + '/index.html';
   // home
   await w(p('/'), T.home(locale));
-  // tools
+  // tools index
   await w(p('/tools'), T.toolsIndex(locale));
-  for (const t of localizedTools(locale)) await w(p(`/tools/${t.category}/${t.urlSlug}`), T.toolPage(locale, t));
-  // blog
+  // tools: flat /tools/<urlSlug>
+  for (const t of localizedTools(locale)) await w(p(`/tools/${t.urlSlug}`), T.toolPage(locale, t));
+  // blog index
   await w(p('/blog'), T.blogIndex(locale));
-  for (const b of localizedBlog(locale)) await w(p(`/blog/${b.category}/${b.urlSlug}`), T.blogPost(locale, b));
-  // pages
-  for (const pg of localizedPages(locale)) await w(p(`/pages/${pg.urlSlug}`), T.infoPage(locale, pg));
+  // blog: flat /blog/<urlSlug>
+  for (const b of localizedBlog(locale)) await w(p(`/blog/${b.urlSlug}`), T.blogPost(locale, b));
+  // pages: flat /<urlSlug> (only indexed pages are written for non-English locales;
+  // legal pages are still generated on disk but noindexed)
+  for (const pg of localizedPages(locale)) await w(p(`/${pg.urlSlug}`), T.infoPage(locale, pg));
 }
 
 async function writeAssets() {
@@ -57,7 +60,7 @@ async function writeAssets() {
 function buildFeed() {
   const items = BLOG.slice(0, 20)
     .map((p) => {
-      const link = url(`/blog/${p.category}/${p.slug}`, DEFAULT_LOCALE);
+      const link = url(`/blog/${p.slug}`, DEFAULT_LOCALE);
       return `    <item>
       <title>${p.title}</title>
       <link>${link}</link>
@@ -91,24 +94,24 @@ function blogBodySafe(p) {
   return `${p.title} — a clear, practical guide. Everything you need to know, no fluff.`;
 }
 
-// Legacy / English aliases -> canonical new structure (301).
+// Legacy / English aliases -> canonical new flat structure (301).
 function buildRedirects() {
   const map = [
-    ['/tiktok-downloader', '/tools/video/tiktok-video-downloader'],
-    ['/tiktok-downloader-without-watermark', '/tools/video/tiktok-no-watermark-downloader'],
-    ['/tiktok-watermark-remover', '/tools/video/tiktok-watermark-remover'],
-    ['/tiktok-hd-downloader', '/tools/video/tiktok-hd-downloader'],
-    ['/tiktok-to-mp3', '/tools/converter/tiktok-to-mp3'],
-    ['/tiktok-to-mp4', '/tools/converter/tiktok-to-mp4'],
-    ['/how-to-download', '/blog/how-to-download/how-to-download-tiktok-without-watermark'],
-    ['/about', '/pages/about'],
-    ['/contact', '/pages/contact'],
-    ['/faq', '/pages/faq'],
-    ['/privacy-policy', '/pages/privacy-policy'],
-    ['/terms-of-service', '/pages/terms-of-service'],
-    ['/dmca', '/pages/dmca'],
-    ['/cookie-policy', '/pages/cookie-policy'],
-    ['/how-to-use', '/pages/how-to-use'],
+    ['/tiktok-downloader', '/tools/tiktok-downloader'],
+    ['/tiktok-downloader-without-watermark', '/tools/tiktok-no-watermark'],
+    ['/tiktok-watermark-remover', '/tools/watermark-remover'],
+    ['/tiktok-hd-downloader', '/tools/tiktok-hd'],
+    ['/tiktok-to-mp3', '/tools/tiktok-to-mp3'],
+    ['/tiktok-to-mp4', '/tools/tiktok-to-mp4'],
+    ['/how-to-download', '/blog/save-tiktok-without-posting'],
+    ['/about', '/about'],
+    ['/contact', '/contact'],
+    ['/faq', '/faq'],
+    ['/privacy-policy', '/privacy-policy'],
+    ['/terms-of-service', '/terms-of-service'],
+    ['/dmca', '/dmca'],
+    ['/cookie-policy', '/cookie-policy'],
+    ['/how-to-use', '/'],
   ];
   return map.map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n';
 }
@@ -175,52 +178,59 @@ async function writeRobotsAndSitemaps(locales) {
   tools.push(...buildCanonicalEntries((lc) => url('/', lc), locales));
   tools.push(...buildCanonicalEntries((lc) => url('/tools', lc), locales));
 
-  // Tools: one canonical item per tool, 10 locale entries each
+  // Tools: one canonical item per tool, 10 locale entries each — flat /tools/<slug>
   for (const [key, slugMap] of toolsMap) {
     const [category, slug] = key.split('|');
     const makeUrl = (lc) => {
       const s = slugMap.get(lc) || slug;
-      return url(`/tools/${category}/${s}`, lc);
+      return url(`/tools/${s}`, lc);
     };
     tools.push(...buildCanonicalEntries(makeUrl, locales));
   }
 
-  // Blog index + posts
+  // Blog index + posts — flat /blog/<slug>
   blog.push(...buildCanonicalEntries((lc) => url('/blog', lc), locales));
   for (const [key, slugMap] of blogMap) {
     const [category, slug] = key.split('|');
     const makeUrl = (lc) => {
       const s = slugMap.get(lc) || slug;
-      return url(`/blog/${category}/${s}`, lc);
+      return url(`/blog/${s}`, lc);
     };
     blog.push(...buildCanonicalEntries(makeUrl, locales));
   }
 
-  // Pages
-  for (const [slug, slugMap] of pagesMap) {
+  // Pages: only indexed pages (about/contact/faq) go in the sitemap, English only.
+  // Legal pages (index: false) are generated on disk but noindexed and excluded from sitemap.
+  // Localized duplicates of about/contact/faq are excluded (keep English only).
+  const enPages = PAGES.filter((pg) => pg.index);
+  for (const pg of enPages) {
+    const slugMap = pagesMap.get(pg.slug) || new Map();
     const makeUrl = (lc) => {
-      const s = slugMap.get(lc) || slug;
-      return url(`/pages/${s}`, lc);
+      // Only English gets an entry; localized duplicates are not sitemapped.
+      if (lc !== DEFAULT_LOCALE) return null;
+      const s = slugMap.get(lc) || pg.slug;
+      return url(`/${s}`, lc);
     };
-    pages.push(...buildCanonicalEntries(makeUrl, locales));
+    const entry = makeUrl(DEFAULT_LOCALE);
+    if (entry) pages.push(...buildCanonicalEntries(makeUrl, locales));
   }
 
-  // 301 redirects: old English-slug URL -> new localized-slug URL
+  // 301 redirects: old English-slug/category URL -> new localized flat-slug URL
   for (const l of locales) {
     const lt = localizedTools(l.code);
     const lb = localizedBlog(l.code);
     const lpgs = localizedPages(l.code);
     for (const t of lt) {
       if (t.urlSlug !== t.slug)
-        redirects.push(`${lp(l.code, `/tools/${t.category}/${t.slug}`)} ${lp(l.code, `/tools/${t.category}/${t.urlSlug}`)} 301`);
+        redirects.push(`${lp(l.code, `/tools/${t.category}/${t.slug}`)} ${lp(l.code, `/tools/${t.urlSlug}`)} 301`);
     }
     for (const b of lb) {
       if (b.urlSlug !== b.slug)
-        redirects.push(`${lp(l.code, `/blog/${b.category}/${b.slug}`)} ${lp(l.code, `/blog/${b.category}/${b.urlSlug}`)} 301`);
+        redirects.push(`${lp(l.code, `/blog/${b.category}/${b.slug}`)} ${lp(l.code, `/blog/${b.urlSlug}`)} 301`);
     }
     for (const pg of lpgs) {
       if (pg.urlSlug !== pg.slug)
-        redirects.push(`${lp(l.code, `/pages/${pg.slug}`)} ${lp(l.code, `/pages/${pg.urlSlug}`)} 301`);
+        redirects.push(`${lp(l.code, `/pages/${pg.slug}`)} ${lp(l.code, `/${pg.urlSlug}`)} 301`);
     }
   }
 

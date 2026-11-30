@@ -2,7 +2,7 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { TOOLS, BLOG, PAGES } from './data.mjs';
+import { TOOLS, BLOG, PAGES, SHORT_SLUGS, SHORT_BLOG_SLUGS, SHORT_PAGE_SLUGS } from './data.mjs';
 
 const DIR = dirname(fileURLToPath(import.meta.url));
 const cache = new Map();
@@ -59,7 +59,7 @@ export function localizedTools(locale) {
   const slugs = c.toolSlugs || {};
   return TOOLS.map((t) => {
     const title = titles[t.slug] || t.title;
-    return { ...t, urlSlug: slugs[t.slug] || t.slug, title, h1: title };
+    return { ...t, urlSlug: slugs[t.slug] || SHORT_SLUGS[t.slug] || t.slug, title, h1: title };
   });
 }
 
@@ -69,7 +69,7 @@ export function localizedBlog(locale) {
   const slugs = c.blogSlugs || {};
   return BLOG.map((p) => {
     const title = titles[p.slug] || p.title;
-    return { ...p, urlSlug: slugs[p.slug] || p.slug, title, h1: title };
+    return { ...p, urlSlug: slugs[p.slug] || SHORT_BLOG_SLUGS[p.slug] || p.slug, title, h1: title };
   });
 }
 
@@ -78,7 +78,7 @@ export function localizedPages(locale) {
   const slugs = c.pageSlugs || {};
   return PAGES.map((pg) => ({
     ...pg,
-    urlSlug: slugs[pg.slug] || pg.slug,
+    urlSlug: slugs[pg.slug] || SHORT_PAGE_SLUGS[pg.slug] || pg.slug,
   }));
 }
 

@@ -2,7 +2,7 @@
 import { TOOL_CATEGORIES } from './data.mjs';
 import { CATEGORIES } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
-import { getContent, localizedTools, localizedBlog, fill } from './content.mjs';
+import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
 import { icon, CATEGORY_ICON } from './icons.mjs';
 
@@ -30,9 +30,15 @@ function crumbLd(locale, trail) {
   };
 }
 
-function head({ title, description, locale, route, jsonLd }) {
-  const canonical = DOMAIN + lp(locale, route === '/' ? '/' : route);
-  const hreflangs = LOCALES.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${DOMAIN + lp(l.code, route)}" />`).join('\n    ');
+function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
+  const canonical = DOMAIN + makeUrl(DEFAULT_LOCALE);
+  const hreflangs = LOCALES.map(
+    (l) => `<link rel="alternate" hreflang="${l.code}" href="${DOMAIN + makeUrl(l.code)}" />`
+  ).join('\n    ');
+  const xDefault = `<link rel="alternate" hreflang="x-default" href="${DOMAIN + makeUrl(DEFAULT_LOCALE)}" />`;
+  const robots = noindex
+    ? '<meta name="robots" content="noindex, follow" />'
+    : '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />';
   const graph = [ORG_LD, WEBSITE_LD, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
   const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
   return `<!doctype html>
@@ -42,11 +48,11 @@ function head({ title, description, locale, route, jsonLd }) {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${esc(title)} — ${SITE}</title>
   <meta name="description" content="${esc(description)}" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  ${robots}
   <meta name="author" content="${SITE}" />
   <link rel="canonical" href="${canonical}" />
   ${hreflangs}
-  <link rel="alternate" hreflang="x-default" href="${DOMAIN + lp(DEFAULT_LOCALE, route)}" />
+  ${xDefault}
   <meta property="og:site_name" content="${SITE}" />
   <meta property="og:title" content="${esc(title)}" />
   <meta property="og:description" content="${esc(description)}" />
@@ -76,10 +82,9 @@ function header(locale, route) {
     ['home', '/'],
     ['tools', '/tools'],
     ['blog', '/blog'],
-    ['howto', '/pages/how-to-use'],
-    ['about', '/pages/about'],
-    ['contact', '/pages/contact'],
-    ['faq', '/pages/faq'],
+    ['about', '/about'],
+    ['contact', '/contact'],
+    ['faq', '/faq'],
   ];
   const items = nav
     .map(([key, r]) => {
@@ -116,7 +121,7 @@ function footer(locale) {
   const ui = c.ui;
   const tools = localizedTools(locale);
   const toolsCol = (cat) =>
-    `<div class="footer-col"><h4>${icon(CATEGORY_ICON[cat], 16, 'ico')} ${c.categoryLabels[cat]}</h4>${tools.filter((t) => t.category === cat).map((t) => `<a href="${lp(locale, '/tools/' + cat + '/' + t.urlSlug)}">${esc(t.title)}</a>`).join('')}</div>`;
+    `<div class="footer-col"><h4>${icon(CATEGORY_ICON[cat], 16, 'ico')} ${c.categoryLabels[cat]}</h4>${tools.filter((t) => t.category === cat).map((t) => `<a href="${lp(locale, '/tools/' + t.urlSlug)}">${esc(t.title)}</a>`).join('')}</div>`;
   const cols = TOOL_CATEGORIES.map(toolsCol).join('\n        ');
   return `<footer class="site-footer"><div class="wrap footer-grid">
         <div class="footer-col footer-about">
@@ -126,16 +131,15 @@ function footer(locale) {
           <p class="fineprint">${SITE} ${ui.common.independent}</p>
         </div>
         <div class="footer-col"><h4>${ui.common.quickLinks}</h4>
-          <a href="${lp(locale, '/pages/how-to-use')}">${ui.nav.howto}</a>
-          <a href="${lp(locale, '/pages/about')}">${ui.nav.about}</a>
-          <a href="${lp(locale, '/pages/contact')}">${ui.nav.contact}</a>
-          <a href="${lp(locale, '/pages/faq')}">${ui.nav.faq}</a>
+          <a href="${lp(locale, '/about')}">${ui.nav.about}</a>
+          <a href="${lp(locale, '/contact')}">${ui.nav.contact}</a>
+          <a href="${lp(locale, '/faq')}">${ui.nav.faq}</a>
         </div>
         <div class="footer-col"><h4>${ui.common.legal}</h4>
-          <a href="${lp(locale, '/pages/terms-of-service')}">Terms of Service</a>
-          <a href="${lp(locale, '/pages/privacy-policy')}">Privacy Policy</a>
-          <a href="${lp(locale, '/pages/dmca')}">DMCA</a>
-          <a href="${lp(locale, '/pages/cookie-policy')}">Cookie Policy</a>
+          <a href="${lp(locale, '/terms-of-service')}">Terms of Service</a>
+          <a href="${lp(locale, '/privacy-policy')}">Privacy Policy</a>
+          <a href="${lp(locale, '/dmca')}">DMCA</a>
+          <a href="${lp(locale, '/cookie-policy')}">Cookie Policy</a>
         </div>
         ${cols}
       </div>
@@ -173,8 +177,9 @@ const TOOL_KIND = {
 };
 function toolKind(slug) { return TOOL_KIND[slug] || 'video'; }
 
-function shell({ title, description, locale, route, jsonLd, body, script = true }) {
-  return `${head({ title, description, locale, route, jsonLd })}
+function shell({ title, description, locale, makeUrl, jsonLd, body, script = true, noindex = false }) {
+  const route = makeUrl(DEFAULT_LOCALE);
+  return `${head({ title, description, locale, makeUrl, jsonLd, noindex })}
 <body>
   ${header(locale, route)}
   <main class="wrap main">
@@ -220,10 +225,10 @@ export function home(locale) {
   ${home.responsible ? `<section class="section"><div class="card"><p class="muted">${esc(home.responsible)}</p></div></section>` : ''}
   ${faq.items.length ? `<section class="section"><h2>${esc(faq.title)}</h2>${faq.lead ? `<p class="lead">${esc(faq.lead)}</p>` : ''}${faq.items.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</section>` : ''}
   <section class="section"><h2>${ui.common.otherTools}</h2><p class="lead">${ui.common.otherToolsLead}</p>
-    <div class="grid tool-grid">${tools.map((x) => `<a class="card tool-card" href="${lp(locale, '/tools/' + x.category + '/' + x.urlSlug)}"><h3>${esc(x.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
+    <div class="grid tool-grid">${tools.map((x) => `<a class="card tool-card" href="${lp(locale, '/tools/' + x.urlSlug)}"><h3>${esc(x.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${ui.cta.title}</h2><p class="muted">${ui.cta.text}</p><p><a class="dl-btn" href="#dl">${ui.common.getStarted}</a></p></div></section>`;
-  return shell({ title: ui.hero.title, description: ui.hero.subtitle, locale, route: '/', jsonLd: faqLd ? [ld, faqLd] : ld, body });
+  return shell({ title: ui.hero.title, description: ui.hero.subtitle, locale, makeUrl: () => '/', jsonLd: faqLd ? [ld, faqLd] : ld, body });
 }
 
 export function toolsIndex(locale) {
@@ -237,8 +242,8 @@ export function toolsIndex(locale) {
   const body = `
   <section class="section"><h1>${ui.nav.tools}</h1><p class="lead">${ui.common.otherToolsLead}</p></section>
   ${TOOL_CATEGORIES.map((cat) => `<section class="section" id="${cat}"><h2>${icon(CATEGORY_ICON[cat], 22, 'ico')} ${c.categoryLabels[cat]}</h2>
-    <div class="grid tool-grid">${tools.filter((t) => t.category === cat).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + cat + '/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div></section>`).join('\n  ')}`;
-  return shell({ title: ui.nav.tools, description: ui.common.otherToolsLead, locale, route: '/tools', jsonLd: ld, body, script: false });
+    <div class="grid tool-grid">${tools.filter((t) => t.category === cat).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div></section>`).join('\n  ')}`;
+  return shell({ title: ui.nav.tools, description: ui.common.otherToolsLead, locale, makeUrl: () => '/tools', jsonLd: ld, body, script: false });
 }
 
 export function toolPage(locale, tool) {
@@ -283,10 +288,10 @@ export function toolPage(locale, tool) {
   ${responsible}
   <section class="section"><h2>${ui.nav.faq}</h2>${faqs.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</section>
   <section class="section"><h2>${ui.common.otherTools}</h2><p class="lead">${ui.common.otherToolsLead}</p>
-    <div class="grid tool-grid">${localizedTools(locale).filter((t) => t.category === tool.category && t.slug !== tool.slug).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.category + '/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
+    <div class="grid tool-grid">${localizedTools(locale).filter((t) => t.category === tool.category && t.slug !== tool.slug).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: tool.title, description: intro, locale, route: `/tools/${tool.category}/${tool.urlSlug}`, jsonLd: ld, body });
+  return shell({ title: tool.title, description: intro, locale, makeUrl: () => '/tools/' + tool.urlSlug, jsonLd: ld, body });
 }
 
 export function blogIndex(locale) {
@@ -295,13 +300,13 @@ export function blogIndex(locale) {
   const blog = localizedBlog(locale);
   const ld = [
     crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.blog, route: '/blog' }]),
-    { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: blog.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.title, url: DOMAIN + lp(locale, `/blog/${p.category}/${p.urlSlug}`) })) },
+    { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: blog.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.title, url: DOMAIN + lp(locale, '/blog/' + p.urlSlug) })) },
   ];
   const body = `
   <section class="section"><h1>${ui.nav.blog}</h1><p class="lead">${ui.common.otherToolsLead}</p></section>
   ${[...new Set(blog.map((p) => p.category))].map((cat) => `<section class="section"><h2>${cat.replace(/-/g, ' ').replace(/\b\w/g, (m) => m.toUpperCase())}</h2>
-    <div class="grid post-grid">${blog.filter((p) => p.category === cat).map((p) => `<a class="card post-card" href="${lp(locale, '/blog/' + cat + '/' + p.urlSlug)}"><h3>${esc(p.title)}</h3></a>`).join('')}</div></section>`).join('\n  ')}`;
-  return shell({ title: ui.nav.blog, description: ui.common.otherToolsLead, locale, route: '/blog', jsonLd: ld, body, script: false });
+    <div class="grid post-grid">${blog.filter((p) => p.category === cat).map((p) => `<a class="card post-card" href="${lp(locale, '/blog/' + p.urlSlug)}"><h3>${esc(p.title)}</h3></a>`).join('')}</div></section>`).join('\n  ')}`;
+  return shell({ title: ui.nav.blog, description: ui.common.otherToolsLead, locale, makeUrl: () => '/blog', jsonLd: ld, body, script: false });
 }
 
 export function blogPost(locale, post) {
@@ -326,7 +331,7 @@ export function blogPost(locale, post) {
     ${sections.map((s) => `<h2>${esc(s.h)}</h2><p>${esc(s.p)}</p>`).join('\n    ')}
     ${faqs.length ? `<h2>${ui.nav.faq}</h2>${faqs.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}` : ''}
   </article>`;
-  return shell({ title: post.title, description: intro, locale, route: `/blog/${post.category}/${post.urlSlug}`, jsonLd: ld, body, script: false });
+  return shell({ title: post.title, description: intro, locale, makeUrl: () => '/blog/' + post.urlSlug, jsonLd: ld, body, script: false });
 }
 
 export function infoPage(locale, page) {
@@ -337,7 +342,7 @@ export function infoPage(locale, page) {
   const b = c.pageBody[bodyKeyMap[page.key] || page.key] || { intro: '', sections: [] };
   const intro = fill(b.intro, { site: SITE });
   const title = navMap[page.key] || page.title;
-  const crumb = crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: title, route: `/pages/${page.urlSlug}` }]);
+  const crumb = crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: title, route: `/${page.urlSlug}` }]);
   const base = { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: intro };
   // Normalize a section (array [h, p] or object {h, p, steps, tip}) to a common shape.
   const norm = (s) => (Array.isArray(s) ? { h: s[0], p: s[1] } : { h: s.h, p: s.p, steps: s.steps, tip: s.tip });
@@ -375,7 +380,7 @@ export function infoPage(locale, page) {
   ${b.responsible ? `<section class="section"><div class="card"><p class="muted">${esc(fill(b.responsible, { site: SITE }))}</p></div></section>` : ''}
   ${features ? `<section class="section">${b.featuresTitle ? `<h2>${esc(b.featuresTitle)}</h2>` : ''}<div class="grid grid-3">${features}</div></section>` : ''}
   ${cta}`;
-  return shell({ title, description: intro, locale, route: `/pages/${page.urlSlug}`, jsonLd: ld, body, script: false });
+  return shell({ title, description: intro, locale, makeUrl: () => '/' + page.urlSlug, jsonLd: ld, body, script: false, noindex: !page.index });
 }
 
 export function notFound(locale = DEFAULT_LOCALE) {
@@ -389,7 +394,7 @@ export function notFound(locale = DEFAULT_LOCALE) {
     <p><a class="dl-btn" href="${lp(locale, '/')}">${nf.back}</a></p>
   </section>
   <section class="section"><h2>${nf.popular}</h2>
-    <div class="grid tool-grid">${localizedTools(locale).slice(0, 12).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.category + '/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
+    <div class="grid tool-grid">${localizedTools(locale).slice(0, 12).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>`;
-  return shell({ title: nf.title, description: nf.text, locale, route: '/', jsonLd: null, body, script: false });
+  return shell({ title: nf.title, description: nf.text, locale, makeUrl: () => '/', jsonLd: null, body, script: false });
 }

@@ -1,65 +1,357 @@
 {
   "ui": {
-    "nav": { "home": "Inicio", "tools": "Herramientas", "blog": "Blog", "howto": "Cómo usar", "about": "Acerca de", "contact": "Contacto", "faq": "Preguntas frecuentes" },
+    "nav": {
+      "home": "Inicio",
+      "tools": "Herramientas",
+      "blog": "Blog",
+      "howto": "Cómo usar",
+      "about": "Acerca de",
+      "contact": "Contacto",
+      "faq": "Preguntas frecuentes"
+    },
     "hero": {
       "title": "Descargador de TikTok — Descarga videos sin marca de agua · Gratis",
       "subtitle": "Pega el enlace y descarga en 3 segundos. Video en la calidad original del creador, sin marca de agua y sin reencodificación: un descargador de TikTok gratuito en línea, sin registro ni aplicación."
     },
-    "cta": { "title": "¿Listo para descargar?", "text": "Comienza a descargar tus videos favoritos de TikTok sin marca de agua en su calidad original. Sin registro ni instalación.", "btn": "Empezar" },
-    "common": {
-      "safePrivate": "Seguro y privado", "noReg": "Sin registro requerido", "quickLinks": "Enlaces rápidos", "legal": "Legal", "tools": "Herramientas",
-      "rights": "Todos los derechos reservados.", "freeForever": "Descargas rápidas. Gratis para siempre.",
-      "independent": "es un servicio independiente y no está afiliado, patrocinado ni asociado con TikTok ni ByteDance Ltd.",
-      "madeWith": "Hecho con", "otherTools": "Más herramientas", "otherToolsLead": "Todo lo que puedes guardar de TikTok, cada formato con su propia herramienta dedicada.",
-      "getStarted": "Comenzar", "search": "Buscar", "paste": "Pega un enlace de TikTok", "download": "Descargar", "open": "Abrir"
+    "cta": {
+      "title": "¿Listo para descargar?",
+      "text": "Comienza a descargar tus videos favoritos de TikTok sin marca de agua en su calidad original. Sin registro ni instalación.",
+      "btn": "Empezar"
     },
-    "footer": { "tagline": "La forma más rápida y segura de descargar videos, fotos e historias de TikTok sin marca de agua. 100 % gratis, sin registro." },
-    "steps": { "title": "Descarga en 3 pasos", "lead": "Tres pasos. Te llevará menos de 10 segundos." },
-    "notFound": { "title": "404 — Página no encontrada", "text": "La página que buscas no existe o se ha movido.", "back": "Volver al inicio", "popular": "Herramientas populares" }
+    "common": {
+      "safePrivate": "Seguro y privado",
+      "noReg": "Sin registro requerido",
+      "quickLinks": "Enlaces rápidos",
+      "legal": "Legal",
+      "tools": "Herramientas",
+      "rights": "Todos los derechos reservados.",
+      "freeForever": "Descargas rápidas. Gratis para siempre.",
+      "independent": "es un servicio independiente y no está afiliado, patrocinado ni asociado con TikTok ni ByteDance Ltd.",
+      "madeWith": "Hecho con",
+      "otherTools": "Más herramientas",
+      "otherToolsLead": "Todo lo que puedes guardar de TikTok, cada formato con su propia herramienta dedicada.",
+      "getStarted": "Comenzar",
+      "search": "Buscar",
+      "paste": "Pega un enlace de TikTok",
+      "download": "Descargar",
+      "open": "Abrir"
+    },
+    "footer": {
+      "tagline": "La forma más rápida y segura de descargar videos, fotos e historias de TikTok sin marca de agua. 100 % gratis, sin registro."
+    },
+    "steps": {
+      "title": "Descarga en 3 pasos",
+      "lead": "Tres pasos. Te llevará menos de 10 segundos."
+    },
+    "notFound": {
+      "title": "404 — Página no encontrada",
+      "text": "La página que buscas no existe o se ha movido.",
+      "back": "Volver al inicio",
+      "popular": "Herramientas populares"
+    }
   },
-  "categoryLabels": { "video": "Video", "converter": "Convertidor", "photo": "Foto", "audio": "Audio", "text": "Texto", "device": "Dispositivo", "pro": "Herramientas Pro" },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Convertidor",
+    "photo": "Foto",
+    "audio": "Audio",
+    "text": "Texto",
+    "device": "Dispositivo",
+    "pro": "Herramientas Pro"
+  },
   "catCopy": {
-    "video": { "intro": "Guarda cualquier video de TikTok con {t} — calidad original, sin marca de agua, directamente de los servidores de TikTok a tu dispositivo.", "steps": [["Abrir TikTok", "Encuentra el video que quieres guardar en la app o en tiktok.com."], ["Copiar el enlace", "Toca Compartir → Copiar enlace. Los enlaces cortos vm.tiktok.com y vt.tiktok.com también funcionan."], ["Pegar y descargar", "Pega el enlace de arriba y presiona Buscar, luego elige tu formato."]] },
-    "converter": { "intro": "Convierte TikTok al formato que necesitas con {t}. Sin reencodificación por nuestra parte: obtemos el archivo original y lo entregamos en el formato de destino.", "steps": [["Copiar el enlace de TikTok", "Usa Compartir → Copiar enlace desde la app o la barra de direcciones."], ["Pegar y convertir", "Pega el enlace de arriba y presiona Buscar para analizar la publicación."], ["Descargar", "Elige el formato de salida y el archivo va directamente a tu dispositivo."]] },
-    "photo": { "intro": "Descarga fotos, carruseles y portadas de TikTok en alta resolución con {t}. Cada imagen se entrega como JPG de calidad completa.", "steps": [["Encontrar la publicación", "Abre la foto, carrusel o presentación de diapositivas que quieras guardar."], ["Copiar el enlace", "Toca Compartir → Copiar enlace."], ["Pegar y descargar", "Pega arriba, presiona Buscar y guarda cada imagen individualmente."]] },
-    "audio": { "intro": "Extrae y guarda el audio de TikTok con {t} — música, voces y sonidos originales entregados como MP3.", "steps": [["Copiar el enlace del video", "Comparte → Copiar enlace en el video cuyo sonido quieras."], ["Pegar y extraer", "Pega arriba y presiona Buscar."], ["Descargar audio", "Elige MP3 y el sonido se guarda en tu dispositivo."]] },
-    "text": { "intro": "Obtén pies de foto, transcripciones y más de cualquier video de TikTok con {t}. Copia el texto o descárgalo como TXT o SRT.", "steps": [["Copiar el enlace del video", "Comparte → Copiar enlace."], ["Pegar y generar", "Pega arriba y presiona Buscar."], ["Copiar o descargar", "Copia el texto o descárgalo como TXT / SRT con marcas de tiempo."]] },
-    "device": { "intro": "{t} — instrucciones paso a paso para descargar videos de TikTok en tu dispositivo, con dónde termina cada archivo y cómo solucionar problemas comunes.", "steps": [["Abrir TikTok", "Encuentra el video que quieres guardar."], ["Copiar el enlace", "Toca Compartir → Copiar enlace."], ["Pegar y descargar", "Pega arriba, presiona Buscar y guarda el archivo en tu dispositivo."]] },
-    "pro": { "intro": "{t} — una utilidad gratuita basada en el navegador. Sin instalación, sin registro, funciona en cualquier navegador moderno.", "steps": [["Abrir la herramienta", "No se requiere instalación — se ejecuta en tu navegador."], ["Agregar tu fuente", "Pega un enlace de TikTok o usa los controles proporcionados."], ["Obtener el resultado", "El resultado se genera al instante y está listo para usar."]] }
+    "video": {
+      "intro": "Guarda cualquier video de TikTok con {t} — calidad original, sin marca de agua, directamente de los servidores de TikTok a tu dispositivo.",
+      "steps": [
+        [
+          "Abrir TikTok",
+          "Encuentra el video que quieres guardar en la app o en tiktok.com."
+        ],
+        [
+          "Copiar el enlace",
+          "Toca Compartir → Copiar enlace. Los enlaces cortos vm.tiktok.com y vt.tiktok.com también funcionan."
+        ],
+        [
+          "Pegar y descargar",
+          "Pega el enlace de arriba y presiona Buscar, luego elige tu formato."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Convierte TikTok al formato que necesitas con {t}. Sin reencodificación por nuestra parte: obtemos el archivo original y lo entregamos en el formato de destino.",
+      "steps": [
+        [
+          "Copiar el enlace de TikTok",
+          "Usa Compartir → Copiar enlace desde la app o la barra de direcciones."
+        ],
+        [
+          "Pegar y convertir",
+          "Pega el enlace de arriba y presiona Buscar para analizar la publicación."
+        ],
+        [
+          "Descargar",
+          "Elige el formato de salida y el archivo va directamente a tu dispositivo."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Descarga fotos, carruseles y portadas de TikTok en alta resolución con {t}. Cada imagen se entrega como JPG de calidad completa.",
+      "steps": [
+        [
+          "Encontrar la publicación",
+          "Abre la foto, carrusel o presentación de diapositivas que quieras guardar."
+        ],
+        [
+          "Copiar el enlace",
+          "Toca Compartir → Copiar enlace."
+        ],
+        [
+          "Pegar y descargar",
+          "Pega arriba, presiona Buscar y guarda cada imagen individualmente."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Extrae y guarda el audio de TikTok con {t} — música, voces y sonidos originales entregados como MP3.",
+      "steps": [
+        [
+          "Copiar el enlace del video",
+          "Comparte → Copiar enlace en el video cuyo sonido quieras."
+        ],
+        [
+          "Pegar y extraer",
+          "Pega arriba y presiona Buscar."
+        ],
+        [
+          "Descargar audio",
+          "Elige MP3 y el sonido se guarda en tu dispositivo."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Obtén pies de foto, transcripciones y más de cualquier video de TikTok con {t}. Copia el texto o descárgalo como TXT o SRT.",
+      "steps": [
+        [
+          "Copiar el enlace del video",
+          "Comparte → Copiar enlace."
+        ],
+        [
+          "Pegar y generar",
+          "Pega arriba y presiona Buscar."
+        ],
+        [
+          "Copiar o descargar",
+          "Copia el texto o descárgalo como TXT / SRT con marcas de tiempo."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — instrucciones paso a paso para descargar videos de TikTok en tu dispositivo, con dónde termina cada archivo y cómo solucionar problemas comunes.",
+      "steps": [
+        [
+          "Abrir TikTok",
+          "Encuentra el video que quieres guardar."
+        ],
+        [
+          "Copiar el enlace",
+          "Toca Compartir → Copiar enlace."
+        ],
+        [
+          "Pegar y descargar",
+          "Pega arriba, presiona Buscar y guarda el archivo en tu dispositivo."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — una utilidad gratuita basada en el navegador. Sin instalación, sin registro, funciona en cualquier navegador moderno.",
+      "steps": [
+        [
+          "Abrir la herramienta",
+          "No se requiere instalación — se ejecuta en tu navegador."
+        ],
+        [
+          "Agregar tu fuente",
+          "Pega un enlace de TikTok o usa los controles proporcionados."
+        ],
+        [
+          "Obtener el resultado",
+          "El resultado se genera al instante y está listo para usar."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["¿{t} es gratis?", "Sí. 100 % gratis, sin registro, sin suscripciones."],
-    ["¿Necesito instalar algo?", "No. Funciona en cualquier navegador moderno en iPhone, Android, Windows, Mac y Linux."],
-    ["¿Qué calidad obtengo?", "Lo que subió el creador — ni más ni menos. Nunca volvemos a comprimir ni a escalar."],
-    ["¿Es seguro?", "No almacenamos nada de lo que descargas. Los archivos van directamente de TikTok a tu dispositivo."]
+    [
+      "¿{t} es gratis?",
+      "Sí. 100 % gratis, sin registro, sin suscripciones."
+    ],
+    [
+      "¿Necesito instalar algo?",
+      "No. Funciona en cualquier navegador moderno en iPhone, Android, Windows, Mac y Linux."
+    ],
+    [
+      "¿Qué calidad obtengo?",
+      "Lo que subió el creador — ni más ni menos. Nunca volvemos a comprimir ni a escalar."
+    ],
+    [
+      "¿Es seguro?",
+      "No almacenamos nada de lo que descargas. Los archivos van directamente de TikTok a tu dispositivo."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — una guía clara y práctica. Todo lo que necesitas saber, sin relleno.",
     "sections": [
-      ["Descripción general", "Esta guía cubre {t} en pasos sencillos que puedes seguir en cualquier dispositivo."],
-      ["Paso a paso", "Comienza copiando el enlace de TikTok con el que quieras trabajar (Compartir → Copiar enlace). Pégalo en la herramienta de arriba y presiona Buscar."],
-      ["Consejos", "Usa el enlace de la app original cuando sea posible, mantén el video público y da crédito al creador cuando compartas."],
-      ["Preguntas frecuentes", "Si una descarga no comienza, confirma que el video es público y que el enlace apunta a una publicación específica, no a un perfil."]
+      [
+        "Descripción general",
+        "Esta guía cubre {t} en pasos sencillos que puedes seguir en cualquier dispositivo."
+      ],
+      [
+        "Paso a paso",
+        "Comienza copiando el enlace de TikTok con el que quieras trabajar (Compartir → Copiar enlace). Pégalo en la herramienta de arriba y presiona Buscar."
+      ],
+      [
+        "Consejos",
+        "Usa el enlace de la app original cuando sea posible, mantén el video público y da crédito al creador cuando compartas."
+      ],
+      [
+        "Preguntas frecuentes",
+        "Si una descarga no comienza, confirma que el video es público y que el enlace apunta a una publicación específica, no a un perfil."
+      ]
     ],
     "updated": "Actualizado 27 de noviembre de 2026",
     "by": "Por"
   },
   "pageBody": {
-    "howto": { "intro": "Descarga videos de TikTok sin marca de agua en tres pasos sencillos — en iPhone, Android y PC.", "sections": [["1. Copiar el enlace", "Toca Compartir → Copiar enlace en la app de TikTok."], ["2. Pegar y buscar", "Pega el enlace de arriba y presiona Buscar."], ["3. Descargar", "Elige Video HD, MP3 o imágenes y el archivo va a tu dispositivo."]] },
-    "about": { "intro": "{site} es un descargador de TikTok gratuito e independiente. Facilitamos guardar contenido público en calidad original.", "sections": [["Nuestra misión", "Dar a todos una forma rápida, privada y gratuita de guardar su propio contenido y videos públicos con el permiso del creador."], ["Privacidad", "No almacenamos nada de lo que descargas."]] },
-    "contact": { "intro": "¿Preguntas, comentarios o una solicitud DMCA? Contacta al equipo de {site}.", "sections": [["Correo electrónico", "support@tiktmeta.com"], ["Tiempo de respuesta", "Por lo general respondemos dentro de 1–2 días hábiles."]] },
-    "faq": { "intro": "Respuestas a las preguntas más frecuentes sobre cómo descargar TikTok sin marca de agua.", "sections": [["¿Es legal?", "Descargar contenido público para uso personal generalmente está bien; respeta los derechos de autor y da crédito."], ["¿Es gratis?", "Sí — sin cuentas, sin suscripciones."]] },
-    "privacy-policy": { "intro": "{site} respeta tu privacidad. Esta política explica qué recopilamos y qué no.", "sections": [["Datos", "No almacenamos videos, historial ni búsquedas."], ["Cookies", "Usamos solo cookies esenciales."]] },
-    "terms-of-service": { "intro": "Al usar {site} aceptas estos términos.", "sections": [["Uso", "Usa el servicio solo para contenido que tengas derecho a descargar."], ["Responsabilidad", "El servicio se proporciona tal cual."]] },
-    "dmca": { "intro": "{site} respeta los derechos de propiedad intelectual y responde a notificaciones DMCA válidas.", "sections": [["Presentar", "Envía un correo a support@tiktmeta.com con la URL y prueba de propiedad."], ["Eliminación", "Eliminamos los enlaces que infringen de inmediato."]] },
-    "cookie-policy": { "intro": "{site} usa cookies para mantener el sitio funcionando y seguro.", "sections": [["Esenciales", "Necesarias para que el sitio funcione."], ["Control", "Puedes desactivar las cookies en tu navegador."]] }
+    "howto": {
+      "intro": "Descarga videos de TikTok sin marca de agua en tres pasos sencillos — en iPhone, Android y PC.",
+      "sections": [
+        [
+          "1. Copiar el enlace",
+          "Toca Compartir → Copiar enlace en la app de TikTok."
+        ],
+        [
+          "2. Pegar y buscar",
+          "Pega el enlace de arriba y presiona Buscar."
+        ],
+        [
+          "3. Descargar",
+          "Elige Video HD, MP3 o imágenes y el archivo va a tu dispositivo."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} es un descargador de TikTok gratuito e independiente. Facilitamos guardar contenido público en calidad original.",
+      "sections": [
+        [
+          "Nuestra misión",
+          "Dar a todos una forma rápida, privada y gratuita de guardar su propio contenido y videos públicos con el permiso del creador."
+        ],
+        [
+          "Privacidad",
+          "No almacenamos nada de lo que descargas."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "¿Preguntas, comentarios o una solicitud DMCA? Contacta al equipo de {site}.",
+      "sections": [
+        [
+          "Correo electrónico",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Tiempo de respuesta",
+          "Por lo general respondemos dentro de 1–2 días hábiles."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Respuestas a las preguntas más frecuentes sobre cómo descargar TikTok sin marca de agua.",
+      "sections": [
+        [
+          "¿Es legal?",
+          "Descargar contenido público para uso personal generalmente está bien; respeta los derechos de autor y da crédito."
+        ],
+        [
+          "¿Es gratis?",
+          "Sí — sin cuentas, sin suscripciones."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} respeta tu privacidad. Esta política explica qué recopilamos y qué no.",
+      "sections": [
+        [
+          "Datos",
+          "No almacenamos videos, historial ni búsquedas."
+        ],
+        [
+          "Cookies",
+          "Usamos solo cookies esenciales."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Al usar {site} aceptas estos términos.",
+      "sections": [
+        [
+          "Uso",
+          "Usa el servicio solo para contenido que tengas derecho a descargar."
+        ],
+        [
+          "Responsabilidad",
+          "El servicio se proporciona tal cual."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} respeta los derechos de propiedad intelectual y responde a notificaciones DMCA válidas.",
+      "sections": [
+        [
+          "Presentar",
+          "Envía un correo a support@tiktmeta.com con la URL y prueba de propiedad."
+        ],
+        [
+          "Eliminación",
+          "Eliminamos los enlaces que infringen de inmediato."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} usa cookies para mantener el sitio funcionando y seguro.",
+      "sections": [
+        [
+          "Esenciales",
+          "Necesarias para que el sitio funcione."
+        ],
+        [
+          "Control",
+          "Puedes desactivar las cookies en tu navegador."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["¿Es gratis descargar videos de TikTok?", "Sí. TiktMeta es 100 % gratis, sin registro ni suscripciones."],
-    ["¿Necesito instalar una app?", "No. Funciona en cualquier navegador moderno en iPhone, Android, Windows, Mac y Linux."],
-    ["¿Qué calidad obtengo?", "Lo que subió el creador — nunca volvemos a comprimir ni a escalar."],
-    ["¿Es seguro y privado?", "No almacenamos nada de lo que descargas; los archivos van directamente de TikTok a tu dispositivo."],
-    ["¿Puedo descargar videos privados o eliminados?", "No. Solo accedemos al contenido que TikTok sirve públicamente."]
+    [
+      "¿Es gratis descargar videos de TikTok?",
+      "Sí. TiktMeta es 100 % gratis, sin registro ni suscripciones."
+    ],
+    [
+      "¿Necesito instalar una app?",
+      "No. Funciona en cualquier navegador moderno en iPhone, Android, Windows, Mac y Linux."
+    ],
+    [
+      "¿Qué calidad obtengo?",
+      "Lo que subió el creador — nunca volvemos a comprimir ni a escalar."
+    ],
+    [
+      "¿Es seguro y privado?",
+      "No almacenamos nada de lo que descargas; los archivos van directamente de TikTok a tu dispositivo."
+    ],
+    [
+      "¿Puedo descargar videos privados o eliminados?",
+      "No. Solo accedemos al contenido que TikTok sirve públicamente."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "Descargador de videos de TikTok",
@@ -176,13 +468,13 @@
     "how-to-download-tiktok-without-watermark-on-iphone": "Cómo descargar TikTok sin marca de agua en iPhone"
   },
   "toolSlugs": {
-    "tiktok-video-downloader": "descargar-video-tiktok",
+    "tiktok-video-downloader": "descargar-tiktok",
     "tiktok-hd-downloader": "descargar-tiktok-hd",
     "tiktok-4k-downloader": "descargar-tiktok-4k",
-    "tiktok-no-watermark-downloader": "descargar-tiktok-sin-marca-de-agua",
-    "tiktok-watermark-remover": "quitar-marca-de-agua-tiktok",
+    "tiktok-no-watermark-downloader": "descargar-sin-marca",
+    "tiktok-watermark-remover": "quitar-marca",
     "tiktok-bulk-downloader": "descarga-masiva-tiktok",
-    "tiktok-playlist-downloader": "descargar-lista-tiktok",
+    "tiktok-playlist-downloader": "descargar-lista",
     "tiktok-favorites-downloader": "descargar-favoritos-tiktok",
     "tiktok-private-video-downloader": "descargar-video-privado-tiktok",
     "tiktok-long-video-downloader": "descargar-video-largo-tiktok",
@@ -198,37 +490,37 @@
     "tiktok-to-reels-converter": "tiktok-a-reels",
     "tiktok-to-shorts-converter": "tiktok-a-shorts",
     "tiktok-to-whatsapp-status": "tiktok-a-estado-whatsapp",
-    "tiktok-photo-downloader": "descargar-fotos-tiktok",
-    "tiktok-slideshow-downloader": "descargar-carrusel-tiktok",
-    "tiktok-story-downloader": "descargar-historias-tiktok",
+    "tiktok-photo-downloader": "descargar-fotos",
+    "tiktok-slideshow-downloader": "descargar-carrusel",
+    "tiktok-story-downloader": "descargar-historias",
     "tiktok-live-photo-downloader": "descargar-live-photo-tiktok",
     "tiktok-thumbnail-downloader": "descargar-miniatura-tiktok",
     "tiktok-carousel-downloader": "descargar-carrusel-fotos-tiktok",
-    "tiktok-profile-picture-downloader": "descargar-foto-perfil-tiktok",
+    "tiktok-profile-picture-downloader": "foto-perfil",
     "tiktok-wallpaper-downloader": "descargar-papel-pared-tiktok",
     "tiktok-sound-downloader": "descargar-sonido-tiktok",
-    "tiktok-music-downloader": "descargar-musica-tiktok",
-    "tiktok-audio-extractor": "extraer-audio-tiktok",
+    "tiktok-music-downloader": "descargar-musica",
+    "tiktok-audio-extractor": "extraer-audio",
     "tiktok-sound-as-ringtone": "tono-de-llamada-tiktok",
     "tiktok-voice-downloader": "descargar-voz-tiktok",
     "tiktok-original-sound-downloader": "descargar-sonido-original-tiktok",
     "tiktok-trending-sound-finder": "buscar-sonidos-tendencia-tiktok",
     "tiktok-podcast-downloader": "descargar-podcast-tiktok",
-    "tiktok-caption-downloader": "descargar-pie-de-foto-tiktok",
-    "tiktok-transcript-generator": "transcribir-video-tiktok",
+    "tiktok-caption-downloader": "descargar-pie",
+    "tiktok-transcript-generator": "transcribir-video",
     "tiktok-video-to-text": "video-tiktok-a-texto",
     "tiktok-subtitle-downloader": "descargar-subtitulos-tiktok",
     "tiktok-auto-caption-generator": "generador-automatico-pie-de-foto",
     "tiktok-hashtag-generator": "generador-hashtags-tiktok",
     "tiktok-bio-generator": "generador-bio-tiktok",
     "tiktok-username-generator": "generador-usuario-tiktok",
-    "tiktok-on-iphone": "descargar-tiktok-iphone",
-    "tiktok-on-android": "descargar-tiktok-android",
-    "tiktok-on-pc": "descargar-tiktok-pc",
+    "tiktok-on-iphone": "tiktok-iphone",
+    "tiktok-on-android": "tiktok-android",
+    "tiktok-on-pc": "tiktok-pc",
     "tiktok-on-mac": "descargar-tiktok-mac",
     "tiktok-on-chromebook": "descargar-tiktok-chromebook",
     "tiktok-on-ipad": "descargar-tiktok-ipad",
-    "tiktok-downloader-app": "descargar-tiktok-sin-marca-de-agua-app",
+    "tiktok-downloader-app": "app-tiktok",
     "tiktok-downloader-api": "descargar-tiktok-api",
     "tiktok-profile-downloader": "descargar-perfil-tiktok",
     "tiktok-analytics-checker": "analitica-tiktok",
@@ -245,18 +537,18 @@
     "how-to-download-tiktok-photos": "descargar-fotos-tiktok",
     "how-to-download-tiktok-stories": "descargar-historias-tiktok",
     "how-to-download-tiktok-slideshow": "descargar-carrusel-tiktok",
-    "how-to-download-tiktok-live-photos": "descargar-live-photos-tiktok",
+    "how-to-download-tiktok-live-photos": "fotos-en-vivo",
     "how-to-download-tiktok-in-hd": "descargar-tiktok-en-hd",
     "how-to-download-tiktok-in-4k": "descargar-tiktok-en-4k",
     "how-to-convert-tiktok-to-mp3": "convertir-tiktok-a-mp3",
     "how-to-convert-tiktok-to-mp4": "convertir-tiktok-a-mp4",
-    "how-to-save-tiktok-without-posting": "guardar-tiktok-sin-publicar",
-    "how-to-download-your-own-tiktok-videos": "descargar-tus-propios-videos-tiktok",
+    "how-to-save-tiktok-without-posting": "guardar-sin-publicar",
+    "how-to-download-your-own-tiktok-videos": "videos-propios",
     "how-to-download-private-tiktok-videos": "descargar-videos-privados-tiktok",
     "how-to-go-live-on-tiktok": "hacer-en-vivo-en-tiktok",
-    "how-to-get-more-views-on-tiktok": "conseguir-mas-vistas-tiktok",
-    "how-to-get-more-followers-on-tiktok": "conseguir-mas-seguidores-tiktok",
-    "how-to-make-money-on-tiktok": "ganar-dinero-en-tiktok",
+    "how-to-get-more-views-on-tiktok": "mas-vistas",
+    "how-to-get-more-followers-on-tiktok": "mas-seguidores",
+    "how-to-make-money-on-tiktok": "ganar-dinero",
     "how-to-use-tiktok-without-account": "usar-tiktok-sin-cuenta",
     "how-to-remove-tiktok-watermark": "quitar-marca-de-agua-tiktok",
     "how-to-repost-tiktok-on-reels": "republicar-tiktok-en-reels",
@@ -267,7 +559,7 @@
     "how-to-transcribe-tiktok-video": "transcribir-video-de-tiktok",
     "how-to-download-tiktok-captions": "descargar-pies-de-foto-de-tiktok",
     "how-to-share-tiktok-to-whatsapp-status": "compartir-tiktok-en-estado-de-whatsapp",
-    "best-time-to-post-on-tiktok": "mejor-hora-para-publicar-en-tiktok",
+    "best-time-to-post-on-tiktok": "mejor-hora-publicar",
     "is-it-legal-to-download-tiktok-videos": "es-legal-descargar-videos-de-tiktok",
     "is-tiktok-downloader-safe": "es-seguro-el-descargador-de-tiktok",
     "why-tiktok-download-fails": "por-que-fallan-las-descargas-de-tiktok",
@@ -293,10 +585,10 @@
     "how-to-use": "como-usar",
     "about": "acerca-de",
     "contact": "contacto",
-    "faq": "preguntas-frecuentes",
+    "faq": "preguntas",
     "privacy-policy": "privacidad",
     "terms-of-service": "terminos",
     "dmca": "dmca",
-    "cookie-policy": "politica-de-cookies"
+    "cookie-policy": "cookies"
   }
 }
