@@ -170,13 +170,10 @@ async function writeRobotsAndSitemaps(locales) {
         redirects.push(`${lp(l.code, `/pages/${pg.slug}`)} ${lp(l.code, `/pages/${pg.urlSlug}`)} 301`);
     }
   }
+  const all = [...tools, ...blog, ...pages];
   const wrap = (arr) =>
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${arr.join('\n')}\n</urlset>\n`;
-  await w('sitemap-tools.xml', wrap(tools));
-  await w('sitemap-blog.xml', wrap(blog));
-  await w('sitemap-pages.xml', wrap(pages));
-  await w('sitemap-images.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n  <url><loc>${DOMAIN}/</loc><image:image><image:loc>${DOMAIN}/assets/img/og-image.jpg</image:loc><image:title>${'TiktMeta'} — TikTok Downloader</image:title></image:image><image:image><image:loc>${DOMAIN}/assets/img/hero.jpg</image:loc><image:title>TikTok Downloader hero</image:title></image:image></url>\n</urlset>\n`);
-  await w('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>${DOMAIN}/sitemap-tools.xml</loc></sitemap>\n  <sitemap><loc>${DOMAIN}/sitemap-blog.xml</loc></sitemap>\n  <sitemap><loc>${DOMAIN}/sitemap-pages.xml</loc></sitemap>\n  <sitemap><loc>${DOMAIN}/sitemap-images.xml</loc></sitemap>\n</sitemapindex>\n`);
+  await w('sitemap.xml', wrap(all));
   await w('_headers', `/*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
@@ -189,8 +186,7 @@ async function writeRobotsAndSitemaps(locales) {
   Content-Type: application/rss+xml; charset=utf-8
 `);
   await w('_redirects', buildRedirects() + (redirects.length ? '\n' + redirects.join('\n') + '\n' : ''));
-  // home is in the index; count all url entries across the three files
-  return 1 + tools.length + blog.length + pages.length;
+  return all.length;
 }
 
 const locales = only ? LOCALES.filter((l) => l.code === only) : LOCALES;
