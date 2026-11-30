@@ -35,8 +35,8 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .tool-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
 .post-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:15px}
-.tool-card .go{display:inline-block;margin-top:10px;color:var(--brand);font-weight:700;font-size:14px}
+.card h3{margin:0 0 6px;font-size:17px}.tool-card h3{color:var(--text)}.card p{margin:0;color:var(--muted);font-size:15px}
+.tool-card .go{display:inline-block;margin-top:10px;color:var(--text);font-weight:700;font-size:14px}
 .step-num{display:inline-block;background:var(--brand);color:#fff;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;font-weight:700;margin-bottom:10px}
 .feature-ico{display:inline-flex;color:var(--brand);margin-bottom:10px}
 .feature-card h3{margin-top:0}
