@@ -113,50 +113,103 @@ function buildRedirects() {
   return map.map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n';
 }
 
-const LASTMOD = '2026-11-29T17:46:40.000Z';
-
 function url(route, locale) {
   const prefix = locale === DEFAULT_LOCALE ? '' : locale + '/';
   return DOMAIN + '/' + prefix + (route === '/' ? '' : route.replace(/^\//, ''));
 }
 
-// One <url> entry with hreflang alternates for every locale.
-function urlEntry(route, locale, priority, changefreq) {
-  const loc = url(route, locale);
-  const alts = LOCALES.map(
-    (l) =>
-      `    <xhtml:link rel="alternate" hreflang="${l.code}" href="${url(route, l.code)}" />`
-  ).join('\n');
-  return `  <url>
-    <loc>${loc}</loc>
-    <lastmod>${LASTMOD}</lastmod>
-    <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>
-${alts}
-  </url>`;
+// Build one <url> entry per locale for a canonical page. Each locale's
+// <loc> uses that locale's actual configured route slug (pulled from the
+// locale's content JSON; falls back to the English slug when a locale has no
+// localized slug map). hreflang alternates list every locale's *actual* URL
+// for this same page, so fr/pt/de/ar/hi/zh/ja/ru never point at Spanish
+// slugs and vice versa. x-default always points to the English URL.
+function buildCanonicalEntries(makeUrl, locales) {
+  // makeUrl: (localeCode) => full absolute URL for that locale
+  const entries = [];
+  for (const locale of locales) {
+    const code = locale.code;
+    const loc = makeUrl(code);
+    const alts = LOCALES.map(
+      (l) => `    <xhtml:link rel="alternate" hreflang="${l.code}" href="${makeUrl(l.code)}" />`
+    ).join('\n');
+    const xDefault = `    <xhtml:link rel="alternate" hreflang="x-default" href="${makeUrl(DEFAULT_LOCALE)}" />`;
+    entries.push(`  <url>\n    <loc>${loc}</loc>\n${alts}\n${xDefault}\n  </url>`);
+  }
+  return entries;
+}
+
+// Map each canonical tool/blog/page to per-locale urlSlugs.
+// Key: "category|slug" for tools/blog, "slug" for pages.
+// Value: Map<localeCode, urlSlug>. Missing entries fall back to English slug.
+function buildSlugMaps(locales) {
+  const toolsMap = new Map();
+  const blogMap = new Map();
+  const pagesMap = new Map();
+
+  for (const l of locales) {
+    for (const t of localizedTools(l.code)) {
+      const key = `${t.category}|${t.slug}`;
+      if (!toolsMap.has(key)) toolsMap.set(key, new Map());
+      toolsMap.get(key).set(l.code, t.urlSlug);
+    }
+    for (const b of localizedBlog(l.code)) {
+      const key = `${b.category}|${b.slug}`;
+      if (!blogMap.has(key)) blogMap.set(key, new Map());
+      blogMap.get(key).set(l.code, b.urlSlug);
+    }
+    for (const pg of localizedPages(l.code)) {
+      if (!pagesMap.has(pg.slug)) pagesMap.set(pg.slug, new Map());
+      pagesMap.get(pg.slug).set(l.code, pg.urlSlug);
+    }
+  }
+  return { toolsMap, blogMap, pagesMap };
 }
 
 async function writeRobotsAndSitemaps(locales) {
   await w('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${DOMAIN}/sitemap.xml\n`);
   const tools = [], blog = [], pages = [], redirects = [];
+  const { toolsMap, blogMap, pagesMap } = buildSlugMaps(locales);
+
+  // Home + tools index (no slugs; URL varies only by locale prefix)
+  tools.push(...buildCanonicalEntries((lc) => url('/', lc), locales));
+  tools.push(...buildCanonicalEntries((lc) => url('/tools', lc), locales));
+
+  // Tools: one canonical item per tool, 10 locale entries each
+  for (const [key, slugMap] of toolsMap) {
+    const [category, slug] = key.split('|');
+    const makeUrl = (lc) => {
+      const s = slugMap.get(lc) || slug;
+      return url(`/tools/${category}/${s}`, lc);
+    };
+    tools.push(...buildCanonicalEntries(makeUrl, locales));
+  }
+
+  // Blog index + posts
+  blog.push(...buildCanonicalEntries((lc) => url('/blog', lc), locales));
+  for (const [key, slugMap] of blogMap) {
+    const [category, slug] = key.split('|');
+    const makeUrl = (lc) => {
+      const s = slugMap.get(lc) || slug;
+      return url(`/blog/${category}/${s}`, lc);
+    };
+    blog.push(...buildCanonicalEntries(makeUrl, locales));
+  }
+
+  // Pages
+  for (const [slug, slugMap] of pagesMap) {
+    const makeUrl = (lc) => {
+      const s = slugMap.get(lc) || slug;
+      return url(`/pages/${s}`, lc);
+    };
+    pages.push(...buildCanonicalEntries(makeUrl, locales));
+  }
+
+  // 301 redirects: old English-slug URL -> new localized-slug URL
   for (const l of locales) {
     const lt = localizedTools(l.code);
     const lb = localizedBlog(l.code);
     const lpgs = localizedPages(l.code);
-    tools.push(urlEntry('/', l.code, '1.0', 'daily'));
-    tools.push(urlEntry('/tools', l.code, '0.8', 'monthly'));
-    for (const t of lt) tools.push(urlEntry(`/tools/${t.category}/${t.urlSlug}`, l.code, '0.8', 'monthly'));
-    blog.push(urlEntry('/blog', l.code, '0.7', 'monthly'));
-    for (const b of lb) blog.push(urlEntry(`/blog/${b.category}/${b.urlSlug}`, l.code, '0.7', 'monthly'));
-    for (const pg of lpgs) {
-      let priority = '0.5';
-      if (pg.slug === 'how-to-use') priority = '0.7';
-      if (pg.slug === 'about' || pg.slug === 'contact' || pg.slug === 'faq') priority = '0.6';
-      if (pg.slug === 'privacy-policy' || pg.slug === 'terms-of-service') priority = '0.5';
-      if (pg.slug === 'dmca' || pg.slug === 'cookie-policy') priority = '0.4';
-      pages.push(urlEntry(`/pages/${pg.urlSlug}`, l.code, priority, 'monthly'));
-    }
-    // 301 redirects: old English-slug URL -> new localized-slug URL
     for (const t of lt) {
       if (t.urlSlug !== t.slug)
         redirects.push(`${lp(l.code, `/tools/${t.category}/${t.slug}`)} ${lp(l.code, `/tools/${t.category}/${t.urlSlug}`)} 301`);
@@ -170,6 +223,7 @@ async function writeRobotsAndSitemaps(locales) {
         redirects.push(`${lp(l.code, `/pages/${pg.slug}`)} ${lp(l.code, `/pages/${pg.urlSlug}`)} 301`);
     }
   }
+
   const all = [...tools, ...blog, ...pages];
   const wrap = (arr) =>
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${arr.join('\n')}\n</urlset>\n`;
@@ -184,6 +238,8 @@ async function writeRobotsAndSitemaps(locales) {
   Cache-Control: public, max-age=31536000, immutable
 /feed.xml
   Content-Type: application/rss+xml; charset=utf-8
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
 `);
   await w('_redirects', buildRedirects() + (redirects.length ? '\n' + redirects.join('\n') + '\n' : ''));
   return all.length;
