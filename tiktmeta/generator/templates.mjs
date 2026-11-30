@@ -108,10 +108,11 @@ function header(locale, route) {
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle light/dark">${icon('sun', 18, 'ico theme-light-icon')}${icon('moon', 18, 'ico theme-dark-icon')}</button>
     <button type="button" class="lang-toggle" data-lang-open aria-haspopup="dialog" aria-label="${ui.common.language}">${icon('globe', 16, 'ico')}<span>${currentLabel}</span>${icon('chevron-down', 14, 'ico')}</button>
   </div></header>
-  <nav class="nav-mobile" data-menu-drawer hidden>
-    <button type="button" class="btn-menu" data-menu-close aria-label="Close menu">${icon('x', 20, 'ico')}</button>
+  <nav class="nav-mobile" data-menu-drawer>
+    <button type="button" class="btn-close" data-menu-close aria-label="Close menu">${icon('x', 20, 'ico')}</button>
     <div class="nav" aria-label="Main">${items}</div>
   </nav>
+  <div class="menu-backdrop" data-menu-backdrop hidden></div>
   <div class="lang-modal" data-lang-modal hidden>
     <div class="lang-backdrop" data-lang-close></div>
     <div class="lang-panel" role="dialog" aria-modal="true" aria-label="${ui.common.language}">
