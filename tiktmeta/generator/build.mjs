@@ -104,13 +104,6 @@ function buildRedirects() {
     ['/tiktok-to-mp3', '/tools/tiktok-to-mp3'],
     ['/tiktok-to-mp4', '/tools/tiktok-to-mp4'],
     ['/how-to-download', '/blog/save-tiktok-without-posting'],
-    ['/about', '/about'],
-    ['/contact', '/contact'],
-    ['/faq', '/faq'],
-    ['/privacy-policy', '/privacy-policy'],
-    ['/terms-of-service', '/terms-of-service'],
-    ['/dmca', '/dmca'],
-    ['/cookie-policy', '/cookie-policy'],
     ['/how-to-use', '/'],
   ];
   return map.map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n';
