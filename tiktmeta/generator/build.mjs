@@ -125,7 +125,7 @@ function buildRedirects() {
   return map.map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n';
 }
 
-const LASTMOD = '2026-11-27';
+const LASTMOD = '2026-11-29T17:46:40.000Z';
 
 function url(route, locale) {
   const prefix = locale === DEFAULT_LOCALE ? '' : locale + '/';
@@ -152,11 +152,19 @@ async function writeRobotsAndSitemaps(locales) {
   await w('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${DOMAIN}/sitemap.xml\n`);
   const tools = [], blog = [], pages = [];
   for (const l of locales) {
-    tools.push(urlEntry('/tools', l.code, '0.9', 'weekly'));
-    for (const t of TOOLS) tools.push(urlEntry(`/tools/${t.category}/${t.slug}`, l.code, '0.8', 'weekly'));
-    blog.push(urlEntry('/blog', l.code, '0.9', 'weekly'));
+    tools.push(urlEntry('/', l.code, '1.0', 'daily'));
+    tools.push(urlEntry('/tools', l.code, '0.8', 'monthly'));
+    for (const t of TOOLS) tools.push(urlEntry(`/tools/${t.category}/${t.slug}`, l.code, '0.8', 'monthly'));
+    blog.push(urlEntry('/blog', l.code, '0.7', 'monthly'));
     for (const b of BLOG) blog.push(urlEntry(`/blog/${b.category}/${b.slug}`, l.code, '0.7', 'monthly'));
-    for (const pg of PAGES) pages.push(urlEntry(`/pages/${pg.slug}`, l.code, '0.5', 'monthly'));
+    for (const pg of PAGES) {
+      let priority = '0.5';
+      if (pg.slug === 'how-to-use') priority = '0.7';
+      if (pg.slug === 'about' || pg.slug === 'contact' || pg.slug === 'faq') priority = '0.6';
+      if (pg.slug === 'privacy-policy' || pg.slug === 'terms-of-service') priority = '0.5';
+      if (pg.slug === 'dmca' || pg.slug === 'cookie-policy') priority = '0.4';
+      pages.push(urlEntry(`/pages/${pg.slug}`, l.code, priority, 'monthly'));
+    }
   }
   const wrap = (arr) =>
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${arr.join('\n')}\n</urlset>\n`;
