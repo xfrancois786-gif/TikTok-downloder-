@@ -1,6 +1,5 @@
 // TiktMeta HTML templates (content-driven, per-locale with English fallback).
-import { TOOL_CATEGORIES } from './data.mjs';
-import { CATEGORIES } from './data.mjs';
+import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
@@ -94,7 +93,10 @@ function header(locale, route) {
       return `<a class="nav-link" href="${lp(locale, r)}">${label}</a>`;
     })
     .join('\n        ');
-  const langs = LOCALES.map((l) => `<a href="${lp(l.code, route)}" hreflang="${l.code}" class="lang-option${l.code === locale ? ' selected' : ''}" data-name="${esc((l.label + ' ' + l.code).toLowerCase())}">${l.label}${l.code === locale ? icon('check', 16, 'ico') : ''}</a>`).join('\n          ');
+  const langs = LOCALES.map((l) => {
+    const href = localeRouteFor(l.code, route);
+    return `<a href="${href}" hreflang="${l.code}" class="lang-option${l.code === locale ? ' selected' : ''}" data-name="${esc((l.label + ' ' + l.code).toLowerCase())}">${l.label}${l.code === locale ? icon('check', 16, 'ico') : ''}</a>`;
+  }).join('\n          ');
   const currentLabel = LOCALES.find((l) => l.code === locale)?.label || locale;
   return `<header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="${home}"><span class="brand-mark ico-wrap">${icon('download', 22, 'ico')}</span><span class="brand-name">${SITE}</span></a>
@@ -136,10 +138,10 @@ function footer(locale) {
           <a href="${lp(locale, '/faq')}">${ui.nav.faq}</a>
         </div>
         <div class="footer-col"><h4>${ui.common.legal}</h4>
-          <a href="${lp(locale, '/terms-of-service')}">Terms of Service</a>
-          <a href="${lp(locale, '/privacy-policy')}">Privacy Policy</a>
-          <a href="${lp(locale, '/dmca')}">DMCA</a>
-          <a href="${lp(locale, '/cookie-policy')}">Cookie Policy</a>
+          <a href="${lp(locale, '/terms-of-service')}" rel="nofollow">Terms of Service</a>
+          <a href="${lp(locale, '/privacy-policy')}" rel="nofollow">Privacy Policy</a>
+          <a href="${lp(locale, '/dmca')}" rel="nofollow">DMCA</a>
+          <a href="${lp(locale, '/cookie-policy')}" rel="nofollow">Cookie Policy</a>
         </div>
         ${cols}
       </div>
@@ -176,6 +178,44 @@ const TOOL_KIND = {
   'tiktok-money-calculator': 'user',
 };
 function toolKind(slug) { return TOOL_KIND[slug] || 'video'; }
+
+// Given a route in the default (English) locale, return the equivalent route
+// for the target locale (e.g. /tools/tiktok-downloader → /es/tools/descargar-tiktok).
+// Falls back to the locale root when no equivalent exists.
+function localeRouteFor(targetLocale, englishRoute) {
+  if (englishRoute === '/') return lp(targetLocale, '/');
+  if (englishRoute === '/tools') return lp(targetLocale, '/tools');
+  if (englishRoute === '/blog') return lp(targetLocale, '/blog');
+
+  const toolMatch = englishRoute.match(/^\/tools\/([^/]+)$/);
+  if (toolMatch) {
+    const enTool = localizedTools(DEFAULT_LOCALE).find((t) => t.urlSlug === toolMatch[1]);
+    if (enTool) {
+      const targetTool = localizedTools(targetLocale).find((t) => t.slug === enTool.slug);
+      if (targetTool) return lp(targetLocale, '/tools/' + targetTool.urlSlug);
+    }
+  }
+
+  const blogMatch = englishRoute.match(/^\/blog\/([^/]+)$/);
+  if (blogMatch) {
+    const enPost = localizedBlog(DEFAULT_LOCALE).find((p) => p.urlSlug === blogMatch[1]);
+    if (enPost) {
+      const targetPost = localizedBlog(targetLocale).find((p) => p.slug === enPost.slug);
+      if (targetPost) return lp(targetLocale, '/blog/' + targetPost.urlSlug);
+    }
+  }
+
+  const pageMatch = englishRoute.match(/^\/([^/]+)$/);
+  if (pageMatch) {
+    const enPage = localizedPages(DEFAULT_LOCALE).find((pg) => pg.urlSlug === pageMatch[1]);
+    if (enPage) {
+      const targetPage = localizedPages(targetLocale).find((pg) => pg.slug === enPage.slug);
+      if (targetPage) return lp(targetLocale, '/' + targetPage.urlSlug);
+    }
+  }
+
+  return lp(targetLocale, '/');
+}
 
 function shell({ title, description, locale, makeUrl, jsonLd, body, script = true, noindex = false }) {
   const route = makeUrl(DEFAULT_LOCALE);
@@ -218,15 +258,29 @@ export function home(locale) {
   <section class="section"><h2>${ui.steps.title}</h2><p class="lead">${ui.steps.lead}</p>
     <div class="grid grid-3">${steps.map((s, i) => `<div class="card"><span class="step-num">${i + 1}</span><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('')}</div>
   </section>
-  ${features ? `<section class="section"><h2>${esc(home.featuresTitle || ui.common.whyChoose || 'Why choose ' + SITE)}</h2>
+  <section class="section"><h2>${esc(home.featuresTitle || ui.common.whyChoose || 'Why choose ' + SITE)}</h2>
     <div class="grid grid-3">${features}</div>
-  </section>` : ''}
+  </section>
+  <section class="section"><h2>${ui.common.quickLinks}</h2><p class="lead">${ui.common.otherToolsLead}</p>
+    <div class="grid tool-grid">
+      ${CORE_TOOLS.map((canonical) => {
+        const t = tools.find((x) => x.slug === canonical);
+        if (!t) return '';
+        return `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`;
+      }).join('')}
+      <a class="card tool-card" href="${lp(locale, '/tools')}">
+        <h3>${ui.nav.tools}</h3>
+        <span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span>
+      </a>
+      <a class="card tool-card" href="${lp(locale, '/blog')}">
+        <h3>${ui.nav.blog}</h3>
+        <span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span>
+      </a>
+    </div>
+  </section>
   ${guide.sections.length ? `<article class="post-body section"><h2>${esc(guide.title)}</h2>${guide.lead ? `<p class="lead">${esc(guide.lead)}</p>` : ''}${guide.sections.map((s) => `<h3>${esc(s.h)}</h3><p>${esc(s.p)}</p>`).join('\n    ')}</article>` : ''}
   ${home.responsible ? `<section class="section"><div class="card"><p class="muted">${esc(home.responsible)}</p></div></section>` : ''}
   ${faq.items.length ? `<section class="section"><h2>${esc(faq.title)}</h2>${faq.lead ? `<p class="lead">${esc(faq.lead)}</p>` : ''}${faq.items.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</section>` : ''}
-  <section class="section"><h2>${ui.common.otherTools}</h2><p class="lead">${ui.common.otherToolsLead}</p>
-    <div class="grid tool-grid">${tools.map((x) => `<a class="card tool-card" href="${lp(locale, '/tools/' + x.urlSlug)}"><h3>${esc(x.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
-  </section>
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${ui.cta.title}</h2><p class="muted">${ui.cta.text}</p><p><a class="dl-btn" href="#dl">${ui.common.getStarted}</a></p></div></section>`;
   return shell({ title: ui.hero.title, description: ui.hero.subtitle, locale, makeUrl: () => '/', jsonLd: faqLd ? [ld, faqLd] : ld, body });
 }
@@ -237,12 +291,19 @@ export function toolsIndex(locale) {
   const tools = localizedTools(locale);
   const ld = [
     crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.tools, route: '/tools' }]),
-    { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: tools.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.title, url: DOMAIN + lp(locale, `/tools/${t.category}/${t.urlSlug}`) })) },
+    { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: tools.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.title, url: DOMAIN + lp(locale, `/tools/${t.urlSlug}`) })) },
   ];
   const body = `
   <section class="section"><h1>${ui.nav.tools}</h1><p class="lead">${ui.common.otherToolsLead}</p></section>
-  ${TOOL_CATEGORIES.map((cat) => `<section class="section" id="${cat}"><h2>${icon(CATEGORY_ICON[cat], 22, 'ico')} ${c.categoryLabels[cat]}</h2>
-    <div class="grid tool-grid">${tools.filter((t) => t.category === cat).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div></section>`).join('\n  ')}`;
+  ${TOOL_CATEGORIES.map((cat) => {
+    const catTools = tools.filter((t) => t.category === cat);
+    return `<section class="section" id="${cat}"><h2>${icon(CATEGORY_ICON[cat], 22, 'ico')} ${c.categoryLabels[cat]}</h2>
+    <div class="grid tool-grid">${catTools.map((t) => {
+      const item = (c.tools && c.tools[t.slug]) || null;
+      const desc = item?.intro || `${t.title} — download TikTok ${t.category} content easily and for free.`;
+      return `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><p class="tool-desc">${esc(desc)}</p><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`;
+    }).join('')}</div></section>`;
+  }).join('\n  ')}`;
   return shell({ title: ui.nav.tools, description: ui.common.otherToolsLead, locale, makeUrl: () => '/tools', jsonLd: ld, body, script: false });
 }
 
@@ -257,7 +318,7 @@ export function toolPage(locale, tool) {
   const faqs = item?.faqs || c.toolFaq.map((f) => [fill(f[0], { t: tool.title }), f[1]]);
   const sections = item?.sections || [];
   const ld = [
-    crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.tools, route: '/tools' }, { name: tool.title, route: `/tools/${tool.category}/${tool.urlSlug}` }]),
+    crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.tools, route: '/tools' }, { name: tool.title, route: `/tools/${tool.urlSlug}` }]),
     { '@context': 'https://schema.org', '@type': 'WebPage', name: tool.title, description: intro },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f[0], acceptedAnswer: { '@type': 'Answer', text: f[1] } })) },
     ...(tool.category === 'device' ? [{ '@context': 'https://schema.org', '@type': 'HowTo', name: tool.title, step: steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s[0], text: s[1] })) }] : []),
@@ -287,8 +348,15 @@ export function toolPage(locale, tool) {
   ${compat}
   ${responsible}
   <section class="section"><h2>${ui.nav.faq}</h2>${faqs.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</section>
-  <section class="section"><h2>${ui.common.otherTools}</h2><p class="lead">${ui.common.otherToolsLead}</p>
-    <div class="grid tool-grid">${localizedTools(locale).filter((t) => t.category === tool.category && t.slug !== tool.slug).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
+  <section class="section"><h2>${ui.common.relatedTools || 'Related Tools'}</h2><p class="lead">${ui.common.relatedToolsLead || 'More tools like this one'}</p>
+    <div class="grid tool-grid">${localizedTools(locale).filter((t) => t.category === tool.category && t.slug !== tool.slug).slice(0, 6).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
+  </section>
+  <section class="section"><h2>${ui.common.relatedGuides || 'Related Guides'}</h2><p class="lead">${ui.common.relatedGuidesLead || 'Learn more'}</p>
+    <div class="grid post-grid">${(RELATED_GUIDES[tool.category] || []).slice(0, 2).map((blogSlug) => {
+      const post = localizedBlog(locale).find((p) => p.urlSlug === blogSlug);
+      if (!post) return '';
+      return `<a class="card post-card" href="${lp(locale, '/blog/' + post.urlSlug)}"><h3>${esc(post.title)}</h3></a>`;
+    }).join('')}</div>
   </section>
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
   return shell({ title: tool.title, description: intro, locale, makeUrl: () => '/tools/' + tool.urlSlug, jsonLd: ld, body });
@@ -318,8 +386,17 @@ export function blogPost(locale, post) {
   const intro = item?.intro || fill(bb.intro, { t: post.title });
   const sections = item?.sections || bb.sections.map((s) => ({ h: fill(s[0], { t: post.title }), p: fill(s[1], { t: post.title }) }));
   const faqs = item?.faqs || [];
+  const primaryToolSlug = BLOG_TO_TOOL_MAP[post.slug];
+  const primaryTool = primaryToolSlug ? localizedTools(locale).find((t) => t.slug === primaryToolSlug) : null;
+  const primaryToolUrl = primaryTool ? lp(locale, '/tools/' + primaryTool.urlSlug) : null;
+  const primaryToolHtml = primaryTool
+    ? `<p class="contextual-link"><strong>${ui.common.tryTool || 'Try it:'}</strong> <a href="${primaryToolUrl}">${esc(primaryTool.title)}</a> — ${ui.common.downloadTiktok || 'download TikTok videos without watermark'}.</p>`
+    : '';
+  const ctaBox = primaryTool
+    ? `<section class="section"><div class="card cta-callout"><h2>${ui.common.relatedTool || 'Related Tool'}</h2><p>${esc(primaryTool.intro || `Use ${primaryTool.title} for ${post.title.toLowerCase()}.`)}</p><p><a class="dl-btn" href="${primaryToolUrl}">${ui.common.openTool || 'Open ' + primaryTool.title}</a></p></div></section>`
+    : '';
   const ld = [
-    crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.blog, route: '/blog' }, { name: post.title, route: `/blog/${post.category}/${post.urlSlug}` }]),
+    crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.blog, route: '/blog' }, { name: post.title, route: `/blog/${post.urlSlug}` }]),
     { '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: intro, datePublished: '2026-01-01', dateModified: '2026-11-27', author: { '@type': 'Organization', name: SITE } },
   ];
   const body = `
@@ -328,9 +405,11 @@ export function blogPost(locale, post) {
     <h1>${esc(h1)}</h1>
     <p class="post-meta">${bb.by} ${SITE} · ${bb.updated}</p>
     <p class="lead">${esc(intro)}</p>
+    ${primaryToolHtml}
     ${sections.map((s) => `<h2>${esc(s.h)}</h2><p>${esc(s.p)}</p>`).join('\n    ')}
     ${faqs.length ? `<h2>${ui.nav.faq}</h2>${faqs.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}` : ''}
-  </article>`;
+  </article>
+  ${ctaBox}`;
   return shell({ title: post.title, description: intro, locale, makeUrl: () => '/blog/' + post.urlSlug, jsonLd: ld, body, script: false });
 }
 

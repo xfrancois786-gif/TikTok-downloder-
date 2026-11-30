@@ -169,3 +169,39 @@ export const COUNTS = {
   blog: BLOG.length,
   pages: INDEXED_PAGES.length,
 };
+
+// Top 8 core tools featured on the homepage (canonical slugs, matched to urlSlugs at render time).
+export const CORE_TOOLS = [
+  'tiktok-video-downloader',
+  'tiktok-to-mp3',
+  'tiktok-to-mp4',
+  'tiktok-photo-downloader',
+  'tiktok-music-downloader',
+  'tiktok-caption-downloader',
+  'tiktok-transcript-generator',
+  'tiktok-watermark-remover',
+];
+
+// Map each tool category to relevant blog post slugs (urlSlugs) for "Related Guides".
+// Blog posts use urlSlugs (short forms) since those are the actual URL paths.
+export const RELATED_GUIDES = {
+  video: ['save-tiktok-without-posting', 'download-own-tiktok-videos'],
+  converter: ['get-more-views-tiktok', 'best-time-to-post-tiktok'],
+  photo: ['save-tiktok-without-posting', 'tiktok-live-photos'],
+  audio: ['make-money-tiktok', 'get-more-followers-tiktok'],
+  text: ['get-more-views-tiktok', 'make-money-tiktok'],
+  device: ['save-tiktok-without-posting', 'download-own-tiktok-videos'],
+  pro: ['make-money-tiktok', 'best-time-to-post-tiktok'],
+};
+
+// Map each blog post (canonical slug) to its primary matching tool (canonical slug)
+// for the CTA callout box on blog pages.
+export const BLOG_TO_TOOL_MAP = {
+  'how-to-download-tiktok-live-photos': 'tiktok-live-photo-downloader',
+  'how-to-save-tiktok-without-posting': 'tiktok-video-downloader',
+  'how-to-download-your-own-tiktok-videos': 'tiktok-video-downloader',
+  'how-to-get-more-views-on-tiktok': 'tiktok-video-downloader',
+  'how-to-get-more-followers-on-tiktok': 'tiktok-video-downloader',
+  'how-to-make-money-on-tiktok': 'tiktok-video-downloader',
+  'best-time-to-post-on-tiktok': 'tiktok-video-downloader',
+};
