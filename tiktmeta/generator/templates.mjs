@@ -4,6 +4,7 @@ import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
 import { icon, CATEGORY_ICON } from './icons.mjs';
+import { buildToolJsonLd } from './lib/schema/toolSchema.mjs';
 
 const SITE = 'TiktMeta';
 const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.com').replace(/\/$/, '');
@@ -317,12 +318,40 @@ export function toolPage(locale, tool) {
   const steps = item?.steps || copy.steps;
   const faqs = item?.faqs || c.toolFaq.map((f) => [fill(f[0], { t: tool.title }), f[1]]);
   const sections = item?.sections || [];
-  const ld = [
-    crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.tools, route: '/tools' }, { name: tool.title, route: `/tools/${tool.urlSlug}` }]),
-    { '@context': 'https://schema.org', '@type': 'WebPage', name: tool.title, description: intro },
-    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f[0], acceptedAnswer: { '@type': 'Answer', text: f[1] } })) },
-    ...(tool.category === 'device' ? [{ '@context': 'https://schema.org', '@type': 'HowTo', name: tool.title, step: steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s[0], text: s[1] })) }] : []),
+
+  // Locale-aware canonical URL for this tool page (used by SoftwareApplication + breadcrumbs).
+  const canonicalUrl = DOMAIN + lp(locale, '/tools/' + tool.urlSlug);
+
+  // Locale-aware breadcrumb URLs.
+  const breadcrumbs = [
+    { name: ui.nav.home, url: DOMAIN + lp(locale, '/') },
+    { name: ui.nav.tools, url: DOMAIN + lp(locale, '/tools') },
+    { name: h1, url: canonicalUrl },
   ];
+
+  // Map visible on-page FAQs to { question, answer } for JSON-LD visible parity.
+  const faqItems = faqs.map((f) => ({ question: f[0], answer: f[1] }));
+
+  // Build SoftwareApplication + BreadcrumbList + FAQPage (if visible) JSON-LD via reusable builder.
+  const toolJsonLd = buildToolJsonLd({
+    locale,
+    origin: DOMAIN,
+    tool: { name: h1, description: intro, canonicalUrl },
+    breadcrumbs,
+    faqs: faqItems,
+  });
+
+  // Optional HowTo schema for device tools (kept separate from the core three schemas).
+  const howToLd = tool.category === 'device'
+    ? [{
+        '@context': 'https://schema.org',
+        '@type': 'HowTo',
+        name: tool.title,
+        step: steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s[0], text: s[1] })),
+      }]
+    : [];
+
+  const ld = [...toolJsonLd, ...howToLd];
   const tp = c.toolPage || {};
   const featStrip = (tp.features || [])
     .map((f) => `<div class="mini-feat"><span class="ico-wrap">${icon(f.icon, 18, 'ico')}</span><span><strong>${esc(f.label)}</strong><small>${esc(f.text)}</small></span></div>`)
