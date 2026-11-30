@@ -4,8 +4,8 @@ import { mkdir, writeFile, rm } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TOOLS, BLOG, PAGES, TOOL_CATEGORIES, BLOG_CATEGORIES, COUNTS } from './data.mjs';
-import { LOCALES, DEFAULT_LOCALE } from './i18n.mjs';
-import { localizedTools, localizedBlog } from './content.mjs';
+import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
+import { localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import * as T from './templates.mjs';
 import { CSS, MAIN_JS, DL_JS, LOGO, OG, HERO, JPG_B64, MIN_CSS, MIN_MAIN_JS, MIN_DL_JS } from './assets.mjs';
 
@@ -29,12 +29,12 @@ async function buildLocale(locale) {
   await w(p('/'), T.home(locale));
   // tools
   await w(p('/tools'), T.toolsIndex(locale));
-  for (const t of localizedTools(locale)) await w(p(`/tools/${t.category}/${t.slug}`), T.toolPage(locale, t));
+  for (const t of localizedTools(locale)) await w(p(`/tools/${t.category}/${t.urlSlug}`), T.toolPage(locale, t));
   // blog
   await w(p('/blog'), T.blogIndex(locale));
-  for (const b of localizedBlog(locale)) await w(p(`/blog/${b.category}/${b.slug}`), T.blogPost(locale, b));
+  for (const b of localizedBlog(locale)) await w(p(`/blog/${b.category}/${b.urlSlug}`), T.blogPost(locale, b));
   // pages
-  for (const pg of PAGES) await w(p(`/pages/${pg.slug}`), T.infoPage(locale, pg));
+  for (const pg of localizedPages(locale)) await w(p(`/pages/${pg.urlSlug}`), T.infoPage(locale, pg));
 }
 
 async function writeAssets() {
@@ -51,18 +51,6 @@ async function writeAssets() {
   await w('manifest.json', JSON.stringify({ name: 'TiktMeta', short_name: 'TiktMeta', start_url: '/', display: 'standalone', background_color: '#0b0b10', theme_color: '#e11d48', icons: [{ src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' }] }, null, 2));
   await w('404.html', T.notFound());
   await w('feed.xml', buildFeed());
-  await w('_headers', `/*
-  X-Content-Type-Options: nosniff
-  X-Frame-Options: SAMEORIGIN
-  Referrer-Policy: strict-origin-when-cross-origin
-/404.html
-  Cache-Control: public, max-age=0, must-revalidate
-/assets/*
-  Cache-Control: public, max-age=31536000, immutable
-/feed.xml
-  Content-Type: application/rss+xml; charset=utf-8
-`);
-  await w('_redirects', buildRedirects());
 }
 
 // RSS 2.0 feed of the latest blog posts.
@@ -150,20 +138,36 @@ ${alts}
 
 async function writeRobotsAndSitemaps(locales) {
   await w('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${DOMAIN}/sitemap.xml\n`);
-  const tools = [], blog = [], pages = [];
+  const tools = [], blog = [], pages = [], redirects = [];
   for (const l of locales) {
+    const lt = localizedTools(l.code);
+    const lb = localizedBlog(l.code);
+    const lpgs = localizedPages(l.code);
     tools.push(urlEntry('/', l.code, '1.0', 'daily'));
     tools.push(urlEntry('/tools', l.code, '0.8', 'monthly'));
-    for (const t of TOOLS) tools.push(urlEntry(`/tools/${t.category}/${t.slug}`, l.code, '0.8', 'monthly'));
+    for (const t of lt) tools.push(urlEntry(`/tools/${t.category}/${t.urlSlug}`, l.code, '0.8', 'monthly'));
     blog.push(urlEntry('/blog', l.code, '0.7', 'monthly'));
-    for (const b of BLOG) blog.push(urlEntry(`/blog/${b.category}/${b.slug}`, l.code, '0.7', 'monthly'));
-    for (const pg of PAGES) {
+    for (const b of lb) blog.push(urlEntry(`/blog/${b.category}/${b.urlSlug}`, l.code, '0.7', 'monthly'));
+    for (const pg of lpgs) {
       let priority = '0.5';
       if (pg.slug === 'how-to-use') priority = '0.7';
       if (pg.slug === 'about' || pg.slug === 'contact' || pg.slug === 'faq') priority = '0.6';
       if (pg.slug === 'privacy-policy' || pg.slug === 'terms-of-service') priority = '0.5';
       if (pg.slug === 'dmca' || pg.slug === 'cookie-policy') priority = '0.4';
-      pages.push(urlEntry(`/pages/${pg.slug}`, l.code, priority, 'monthly'));
+      pages.push(urlEntry(`/pages/${pg.urlSlug}`, l.code, priority, 'monthly'));
+    }
+    // 301 redirects: old English-slug URL -> new localized-slug URL
+    for (const t of lt) {
+      if (t.urlSlug !== t.slug)
+        redirects.push(`${lp(l.code, `/tools/${t.category}/${t.slug}`)} ${lp(l.code, `/tools/${t.category}/${t.urlSlug}`)} 301`);
+    }
+    for (const b of lb) {
+      if (b.urlSlug !== b.slug)
+        redirects.push(`${lp(l.code, `/blog/${b.category}/${b.slug}`)} ${lp(l.code, `/blog/${b.category}/${b.urlSlug}`)} 301`);
+    }
+    for (const pg of lpgs) {
+      if (pg.urlSlug !== pg.slug)
+        redirects.push(`${lp(l.code, `/pages/${pg.slug}`)} ${lp(l.code, `/pages/${pg.urlSlug}`)} 301`);
     }
   }
   const wrap = (arr) =>
@@ -173,6 +177,18 @@ async function writeRobotsAndSitemaps(locales) {
   await w('sitemap-pages.xml', wrap(pages));
   await w('sitemap-images.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n  <url><loc>${DOMAIN}/</loc><image:image><image:loc>${DOMAIN}/assets/img/og-image.jpg</image:loc><image:title>${'TiktMeta'} — TikTok Downloader</image:title></image:image><image:image><image:loc>${DOMAIN}/assets/img/hero.jpg</image:loc><image:title>TikTok Downloader hero</image:title></image:image></url>\n</urlset>\n`);
   await w('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>${DOMAIN}/sitemap-tools.xml</loc></sitemap>\n  <sitemap><loc>${DOMAIN}/sitemap-blog.xml</loc></sitemap>\n  <sitemap><loc>${DOMAIN}/sitemap-pages.xml</loc></sitemap>\n  <sitemap><loc>${DOMAIN}/sitemap-images.xml</loc></sitemap>\n</sitemapindex>\n`);
+  await w('_headers', `/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+/404.html
+  Cache-Control: public, max-age=0, must-revalidate
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/feed.xml
+  Content-Type: application/rss+xml; charset=utf-8
+`);
+  await w('_redirects', buildRedirects() + (redirects.length ? '\n' + redirects.join('\n') + '\n' : ''));
   // home is in the index; count all url entries across the three files
   return 1 + tools.length + blog.length + pages.length;
 }

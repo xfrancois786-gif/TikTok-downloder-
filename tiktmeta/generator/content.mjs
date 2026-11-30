@@ -2,7 +2,7 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { TOOLS, BLOG } from './data.mjs';
+import { TOOLS, BLOG, PAGES } from './data.mjs';
 
 const DIR = dirname(fileURLToPath(import.meta.url));
 const cache = new Map();
@@ -56,19 +56,30 @@ export function getContent(locale) {
 export function localizedTools(locale) {
   const c = getContent(locale);
   const titles = c.toolTitles || {};
+  const slugs = c.toolSlugs || {};
   return TOOLS.map((t) => {
     const title = titles[t.slug] || t.title;
-    return { ...t, title, h1: title };
+    return { ...t, urlSlug: slugs[t.slug] || t.slug, title, h1: title };
   });
 }
 
 export function localizedBlog(locale) {
   const c = getContent(locale);
   const titles = c.blogTitles || {};
+  const slugs = c.blogSlugs || {};
   return BLOG.map((p) => {
     const title = titles[p.slug] || p.title;
-    return { ...p, title, h1: title };
+    return { ...p, urlSlug: slugs[p.slug] || p.slug, title, h1: title };
   });
+}
+
+export function localizedPages(locale) {
+  const c = getContent(locale);
+  const slugs = c.pageSlugs || {};
+  return PAGES.map((pg) => ({
+    ...pg,
+    urlSlug: slugs[pg.slug] || pg.slug,
+  }));
 }
 
 export function fill(str, vars) {
