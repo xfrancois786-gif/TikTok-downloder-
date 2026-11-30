@@ -101,12 +101,17 @@ function header(locale, route) {
   const currentLabel = LOCALES.find((l) => l.code === locale)?.label || locale;
   return `<header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="${home}"><span class="brand-mark ico-wrap">${icon('download', 22, 'ico')}</span><span class="brand-name">${SITE}</span></a>
+    <button type="button" class="btn-menu" data-menu-toggle aria-label="Menu">${icon('menu', 20, 'ico')}</button>
     <nav class="nav" aria-label="Main">
         ${items}
     </nav>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle light/dark">${icon('sun', 18, 'ico theme-light-icon')}${icon('moon', 18, 'ico theme-dark-icon')}</button>
     <button type="button" class="lang-toggle" data-lang-open aria-haspopup="dialog" aria-label="${ui.common.language}">${icon('globe', 16, 'ico')}<span>${currentLabel}</span>${icon('chevron-down', 14, 'ico')}</button>
   </div></header>
+  <nav class="nav-mobile" data-menu-drawer hidden>
+    <button type="button" class="btn-menu" data-menu-close aria-label="Close menu">${icon('x', 20, 'ico')}</button>
+    <div class="nav" aria-label="Main">${items}</div>
+  </nav>
   <div class="lang-modal" data-lang-modal hidden>
     <div class="lang-backdrop" data-lang-close></div>
     <div class="lang-panel" role="dialog" aria-modal="true" aria-label="${ui.common.language}">
@@ -124,7 +129,7 @@ function footer(locale) {
   const ui = c.ui;
   const tools = localizedTools(locale);
   const toolsCol = (cat) =>
-    `<div class="footer-col"><h2>${icon(CATEGORY_ICON[cat], 16, 'ico')} ${c.categoryLabels[cat]}</h2>${tools.filter((t) => t.category === cat).map((t) => `<a href="${lp(locale, '/tools/' + t.urlSlug)}">${esc(t.title)}</a>`).join('')}</div>`;
+    `<div class="footer-col"><p class="footer-label">${icon(CATEGORY_ICON[cat], 16, 'ico')} ${c.categoryLabels[cat]}</p>${tools.filter((t) => t.category === cat).map((t) => `<a href="${lp(locale, '/tools/' + t.urlSlug)}">${esc(t.title)}</a>`).join('')}</div>`;
   const cols = TOOL_CATEGORIES.map(toolsCol).join('\n        ');
   return `<footer class="site-footer"><div class="wrap footer-grid">
         <div class="footer-col footer-about">
@@ -133,12 +138,12 @@ function footer(locale) {
           <div class="badges"><span class="badge">${icon('shield', 14, 'ico')}${ui.common.safePrivate}</span><span class="badge">${icon('user-check', 14, 'ico')}${ui.common.noReg}</span></div>
           <p class="fineprint">${SITE} ${ui.common.independent}</p>
         </div>
-        <div class="footer-col"><h2>${ui.common.quickLinks}</h2>
+        <div class="footer-col"><p class="footer-label">${ui.common.quickLinks}</p>
           <a href="${lp(locale, '/about')}">${ui.nav.about}</a>
           <a href="${lp(locale, '/contact')}">${ui.nav.contact}</a>
           <a href="${lp(locale, '/faq')}">${ui.nav.faq}</a>
         </div>
-        <div class="footer-col"><h2>${ui.common.legal}</h2>
+        <div class="footer-col"><p class="footer-label">${ui.common.legal}</p>
           <a href="${lp(locale, '/terms-of-service')}" rel="nofollow">Terms of Service</a>
           <a href="${lp(locale, '/privacy-policy')}" rel="nofollow">Privacy Policy</a>
           <a href="${lp(locale, '/dmca')}" rel="nofollow">DMCA</a>
@@ -149,7 +154,7 @@ function footer(locale) {
       <div class="wrap footer-bottom">
         <p class="fineprint">© 2026 ${SITE}. ${ui.common.rights}</p>
         <p class="fineprint">${ui.common.freeForever}</p>
-        <p class="fineprint">${ui.common.madeWith} ${icon('heart', 14, 'ico heart')} in the Dominican Republic</p>
+        <p class="fineprint">${ui.common.madeWith} ❤️ in the Dominican Republic</p>
       </div>
     </footer>`;
 }
