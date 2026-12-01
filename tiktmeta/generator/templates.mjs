@@ -3,6 +3,7 @@ import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_M
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
+import { headerCSS, headerJS, renderHeader } from './header.mjs';
 import { icon, CATEGORY_ICON } from './icons.mjs';
 import { buildToolJsonLd } from './lib/schema/toolSchema.mjs';
 
@@ -72,59 +73,6 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <style>${MIN_CSS}</style>
   ${ld}
 </head>`;
-}
-
-function header(locale, route) {
-  const ui = getContent(locale).ui;
-  const labels = getContent(locale).categoryLabels;
-  const home = lp(locale, '/');
-  const nav = [
-    ['home', '/'],
-    ['tools', '/tools'],
-    ['blog', '/blog'],
-    ['about', '/about'],
-    ['contact', '/contact'],
-    ['faq', '/faq'],
-  ];
-  const items = nav
-    .map(([key, r]) => {
-      const label = ui.nav[key] || key;
-      if (key === 'tools')
-        return `<details class="nav-drop"><summary class="nav-link">${label}</summary><div class="nav-drop-menu"><a href="${lp(locale, '/tools')}">${ui.common.tools}</a>${TOOL_CATEGORIES.map((c) => `<a href="${lp(locale, '/tools')}#${c}">${labels[c]}</a>`).join('')}</div></details>`;
-      return `<a class="nav-link" href="${lp(locale, r)}">${label}</a>`;
-    })
-    .join('\n        ');
-  const langs = LOCALES.map((l) => {
-    const href = localeRouteFor(l.code, route);
-    const isActive = l.code === locale;
-    const codeLabel = l.code.toUpperCase();
-    return `<a href="${href}" hreflang="${l.code}" class="lang-item${isActive ? ' active' : ''}" data-name="${esc((l.label + ' ' + l.code).toLowerCase())}"><span class="lang-code-d">${codeLabel}</span><span class="lang-name-d">${esc(l.label)}</span>${isActive ? '<span class="lang-active-d">✓</span>' : ''}</a>`;
-  }).join('\n        ');
-  const currentCode = LOCALES.find((l) => l.code === locale)?.code.toUpperCase() || locale;
-  return `<header class="site-header"><div class="wrap header-inner">
-    <a class="brand" href="${home}"><span class="brand-mark ico-wrap">${icon('download', 22, 'ico')}</span><span class="brand-name">${SITE}</span></a>
-    <button type="button" class="btn-menu" data-menu-toggle aria-label="Menu">${icon('menu', 20, 'ico')}</button>
-    <nav class="nav" aria-label="Main">
-        ${items}
-    </nav>
-    <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle light/dark">${icon('sun', 18, 'ico theme-light-icon')}${icon('moon', 18, 'ico theme-dark-icon')}</button>
-    <button type="button" class="lang-btn" data-lang-open aria-haspopup="dialog" aria-label="${ui.common.language}">${icon('globe', 14, 'ico')}<span>${currentCode}</span>${icon('chevron-down', 12, 'ico')}</button>
-    <div class="lang-dropdown" data-lang-popover hidden>
-      <div class="lang-list">
-          ${langs}
-      </div>
-    </div>
-  </div></header>
-  <nav class="nav-mobile drawer drawer-end" data-menu-drawer aria-label="Menu">
-    <div class="drawer-header">
-      <span class="drawer-title">Menu</span>
-      <button type="button" class="btn-close" data-menu-close aria-label="Close menu">${icon('x', 20, 'ico')}</button>
-    </div>
-    <div class="drawer-body">
-      <ul class="nav-list" aria-label="Main">${items}</ul>
-    </div>
-  </nav>
-  <div class="menu-backdrop" data-menu-backdrop hidden></div>`;
 }
 
 function footer(locale) {
@@ -230,11 +178,12 @@ function shell({ title, description, locale, makeUrl, jsonLd, body, script = tru
   const route = makeUrl(DEFAULT_LOCALE);
   return `${head({ title, description, locale, makeUrl, jsonLd, noindex })}
 <body>
-  ${header(locale, route)}
+  ${renderHeader(locale, route)}
   <main class="wrap main">
     ${body}
   </main>
   ${footer(locale)}
+  <script>${headerJS}</script>
   <script>window.TIKTMETA_API="https://tiktmeta-api.xfrancois786.workers.dev";</script>
   <script src="/assets/js/main.js?v=${ASSET_V}" defer></script>
   ${script ? '<script src="/assets/js/downloader.js?v=' + ASSET_V + '" defer></script>' : ''}
