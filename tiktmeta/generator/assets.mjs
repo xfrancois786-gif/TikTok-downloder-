@@ -141,8 +141,8 @@ export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown
   if(popover&&openBtn){
     var search=popover.querySelector('[data-lang-search]');
     var opts=[].slice.call(popover.querySelectorAll('.lang-option'));
-    function position(){ var r=openBtn.getBoundingClientRect(); popover.style.top=(r.bottom+8)+'px'; popover.style.left='auto'; popover.style.right=(window.innerWidth-r.right)+'px'; }
-    function open(){ position(); popover.hidden=false; if(search){search.value='';filter('');search.focus();} }
+    var position = function(){}; // Popover positioned by CSS: top:100%; right:0 relative to header-inner
+    function open(){ popover.hidden=false; if(search){search.value='';filter('');search.focus();} }
     function close(){ popover.hidden=true; }
     function filter(q){ q=(q||'').toLowerCase().trim(); opts.forEach(function(o){ o.style.display=(!q||o.getAttribute('data-name').indexOf(q)>=0)?'':'none'; }); }
     openBtn.addEventListener('click',function(e){ e.stopPropagation(); open(); });
