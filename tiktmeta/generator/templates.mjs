@@ -70,7 +70,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="manifest" href="/manifest.json" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
   <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
-  <style>${MIN_CSS}</style>
+  <style>${MIN_CSS}${headerCSS}</style>
   ${ld}
 </head>`;
 }
