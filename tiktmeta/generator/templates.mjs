@@ -98,9 +98,9 @@ function header(locale, route) {
     const href = localeRouteFor(l.code, route);
     const isActive = l.code === locale;
     const codeLabel = l.code.toUpperCase();
-    return `<a href="${href}" hreflang="${l.code}" class="lang-option${isActive ? ' selected' : ''}" data-name="${esc((l.label + ' ' + l.code).toLowerCase())}"><span class="lang-name">${esc(l.label)}</span><span class="${isActive ? 'lang-check' : 'lang-code'}">${isActive ? icon('check', 16, 'ico') : codeLabel}</span></a>`;
-  }).join('\n          ');
-  const currentLabel = LOCALES.find((l) => l.code === locale)?.label || locale;
+    return `<a href="${href}" hreflang="${l.code}" class="lang-item${isActive ? ' active' : ''}" data-name="${esc((l.label + ' ' + l.code).toLowerCase())}"><span class="lang-code-d">${codeLabel}</span><span class="lang-name-d">${esc(l.label)}</span>${isActive ? '<span class="lang-active-d">✓</span>' : ''}</a>`;
+  }).join('\n        ');
+  const currentCode = LOCALES.find((l) => l.code === locale)?.code.toUpperCase() || locale;
   return `<header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="${home}"><span class="brand-mark ico-wrap">${icon('download', 22, 'ico')}</span><span class="brand-name">${SITE}</span></a>
     <button type="button" class="btn-menu" data-menu-toggle aria-label="Menu">${icon('menu', 20, 'ico')}</button>
@@ -108,10 +108,9 @@ function header(locale, route) {
         ${items}
     </nav>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle light/dark">${icon('sun', 18, 'ico theme-light-icon')}${icon('moon', 18, 'ico theme-dark-icon')}</button>
-    <button type="button" class="lang-toggle" data-lang-open aria-haspopup="dialog" aria-label="${ui.common.language}">${icon('globe', 16, 'ico')}<span>${currentLabel}</span>${icon('chevron-down', 14, 'ico')}</button>
-    <div class="lang-popover" data-lang-popover hidden>
-      <input class="lang-search" type="search" placeholder="${ui.common.searchLanguage}" data-lang-search autocomplete="off" />
-      <div class="lang-grid">
+    <button type="button" class="lang-btn" data-lang-open aria-haspopup="dialog" aria-label="${ui.common.language}">${icon('globe', 14, 'ico')}<span>${currentCode}</span>${icon('chevron-down', 12, 'ico')}</button>
+    <div class="lang-dropdown" data-lang-popover hidden>
+      <div class="lang-list">
           ${langs}
       </div>
     </div>
