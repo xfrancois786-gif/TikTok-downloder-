@@ -3,7 +3,7 @@ import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_M
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
-import { headerCSS, headerJS, renderHeader } from './header.mjs';
+import { headerJS, renderHeader } from './header.mjs';
 import { icon, CATEGORY_ICON } from './icons.mjs';
 import { buildToolJsonLd } from './lib/schema/toolSchema.mjs';
 
@@ -69,8 +69,26 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
-  <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
-  <style>${MIN_CSS}${headerCSS}</style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              500: '#e11d48',
+              600: '#be123c',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <script>
+    (function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.classList.add('dark');document.documentElement.setAttribute('data-theme','dark');}})();
+  </script>
+  <style>${MIN_CSS}</style>
   ${ld}
 </head>`;
 }
