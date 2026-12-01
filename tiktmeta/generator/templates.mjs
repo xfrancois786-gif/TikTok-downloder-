@@ -97,6 +97,11 @@ function footer(locale) {
   const c = getContent(locale);
   const ui = c.ui;
   const tools = localizedTools(locale);
+  const pages = localizedPages(locale);
+  const pageUrl = (key) => {
+    const p = pages.find((pg) => pg.key === key);
+    return lp(locale, '/' + (p ? p.urlSlug : key));
+  };
   const toolsCol = (cat) =>
     `<div class="footer-col"><p class="footer-label">${icon(CATEGORY_ICON[cat], 16, 'ico')} ${c.categoryLabels[cat]}</p>${tools.filter((t) => t.category === cat).map((t) => `<a href="${lp(locale, '/tools/' + t.urlSlug)}">${esc(t.title)}</a>`).join('')}</div>`;
   const cols = TOOL_CATEGORIES.map(toolsCol).join('\n        ');
@@ -108,15 +113,15 @@ function footer(locale) {
           <p class="fineprint">${SITE} ${ui.common.independent}</p>
         </div>
         <div class="footer-col"><p class="footer-label">${ui.common.quickLinks}</p>
-          <a href="${lp(locale, '/about')}">${ui.nav.about}</a>
-          <a href="${lp(locale, '/contact')}">${ui.nav.contact}</a>
-          <a href="${lp(locale, '/faq')}">${ui.nav.faq}</a>
+          <a href="${pageUrl('about')}">${ui.nav.about}</a>
+          <a href="${pageUrl('contact')}">${ui.nav.contact}</a>
+          <a href="${pageUrl('faq')}">${ui.nav.faq}</a>
         </div>
         <div class="footer-col"><p class="footer-label">${ui.common.legal}</p>
-          <a href="${lp(locale, '/terms-of-service')}" rel="nofollow">Terms of Service</a>
-          <a href="${lp(locale, '/privacy-policy')}" rel="nofollow">Privacy Policy</a>
-          <a href="${lp(locale, '/dmca')}" rel="nofollow">DMCA</a>
-          <a href="${lp(locale, '/cookie-policy')}" rel="nofollow">Cookie Policy</a>
+          <a href="${pageUrl('terms')}" rel="nofollow">Terms of Service</a>
+          <a href="${pageUrl('privacy')}" rel="nofollow">Privacy Policy</a>
+          <a href="${pageUrl('dmca')}" rel="nofollow">DMCA</a>
+          <a href="${pageUrl('cookies')}" rel="nofollow">Cookie Policy</a>
         </div>
         ${cols}
       </div>

@@ -3,7 +3,7 @@
 // Requires Tailwind CDN script in <head> (added in templates.mjs head()).
 
 import { LOCALES, DEFAULT_LOCALE, lp } from './i18n.mjs';
-import { getContent } from './content.mjs';
+import { getContent, localizedPages } from './content.mjs';
 import { icon } from './icons.mjs';
 
 const SITE = 'TiktMeta';
@@ -51,13 +51,19 @@ export function renderHeader(locale, route) {
   const currentCode = LOCALES.find((l) => l.code === locale)?.code.toUpperCase() || locale;
   const isRTL = c.locale && c.locale.startsWith('ar') ? 'rtl' : 'ltr';
 
+  const pages = localizedPages(locale);
+  const pageUrl = (key) => {
+    const p = pages.find((pg) => pg.key === key);
+    return lp(locale, '/' + (p ? p.urlSlug : key.replace(/^\//, '')));
+  };
+
   const nav = [
     ['home', '/'],
     ['tools', '/tools'],
     ['blog', '/blog'],
-    ['about', '/about'],
-    ['contact', '/contact'],
-    ['faq', '/faq'],
+    ['about', pageUrl('about')],
+    ['contact', pageUrl('contact')],
+    ['faq', pageUrl('faq')],
   ];
 
   const items = nav.map(([key, r]) => {
@@ -71,7 +77,7 @@ export function renderHeader(locale, route) {
         </div>
       </details>`;
     }
-    return `<a href="${lp(locale, r)}" class="px-3 py-2 rounded-md text-sm font-medium text-gray-400 hover:text-white hover:bg-gray-800 transition-colors">${esc(label)}</a>`;
+    return `<a href="${r.startsWith('/' + locale + '/') ? r : lp(locale, r)}" class="px-3 py-2 rounded-md text-sm font-medium text-gray-400 hover:text-white hover:bg-gray-800 transition-colors">${esc(label)}</a>`;
   }).join('\n        ');
 
   const langs = LOCALES.map((l) => {
