@@ -96,7 +96,9 @@ function header(locale, route) {
     .join('\n        ');
   const langs = LOCALES.map((l) => {
     const href = localeRouteFor(l.code, route);
-    return `<a href="${href}" hreflang="${l.code}" class="lang-option${l.code === locale ? ' selected' : ''}" data-name="${esc((l.label + ' ' + l.code).toLowerCase())}">${l.label}${l.code === locale ? icon('check', 16, 'ico') : ''}</a>`;
+    const isActive = l.code === locale;
+    const codeLabel = l.code.toUpperCase();
+    return `<a href="${href}" hreflang="${l.code}" class="lang-option${isActive ? ' selected' : ''}" data-name="${esc((l.label + ' ' + l.code).toLowerCase())}"><span class="lang-name">${esc(l.label)}</span><span class="${isActive ? 'lang-check' : 'lang-code'}">${isActive ? icon('check', 16, 'ico') : codeLabel}</span></a>`;
   }).join('\n          ');
   const currentLabel = LOCALES.find((l) => l.code === locale)?.label || locale;
   return `<header class="site-header"><div class="wrap header-inner">
@@ -107,22 +109,18 @@ function header(locale, route) {
     </nav>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle light/dark">${icon('sun', 18, 'ico theme-light-icon')}${icon('moon', 18, 'ico theme-dark-icon')}</button>
     <button type="button" class="lang-toggle" data-lang-open aria-haspopup="dialog" aria-label="${ui.common.language}">${icon('globe', 16, 'ico')}<span>${currentLabel}</span>${icon('chevron-down', 14, 'ico')}</button>
-  </div></header>
-  <nav class="nav-mobile" data-menu-drawer>
-    <button type="button" class="btn-close" data-menu-close aria-label="Close menu">${icon('x', 20, 'ico')}</button>
-    <div class="nav" aria-label="Main">${items}</div>
-  </nav>
-  <div class="menu-backdrop" data-menu-backdrop hidden></div>
-  <div class="lang-modal" data-lang-modal hidden>
-    <div class="lang-backdrop" data-lang-close></div>
-    <div class="lang-panel" role="dialog" aria-modal="true" aria-label="${ui.common.language}">
-      <div class="lang-head"><strong>${ui.common.language}</strong><button type="button" class="lang-x" data-lang-close aria-label="Close">${icon('x', 18, 'ico')}</button></div>
+    <div class="lang-popover" data-lang-popover hidden>
       <input class="lang-search" type="search" placeholder="${ui.common.searchLanguage}" data-lang-search autocomplete="off" />
       <div class="lang-grid">
           ${langs}
       </div>
     </div>
-  </div>`;
+  </div></header>
+  <nav class="nav-mobile" data-menu-drawer>
+    <button type="button" class="btn-close" data-menu-close aria-label="Close menu">${icon('x', 20, 'ico')}</button>
+    <div class="nav" aria-label="Main">${items}</div>
+  </nav>
+  <div class="menu-backdrop" data-menu-backdrop hidden></div>`;
 }
 
 function footer(locale) {
