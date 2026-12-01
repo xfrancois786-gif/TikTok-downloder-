@@ -115,11 +115,11 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 [data-theme="light"] .theme-light-icon{display:inline}
 .lang-toggle{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 12px;font-weight:600;cursor:pointer}
 .lang-toggle .ico:last-child{color:var(--muted)}
-.lang-popover{position:absolute;right:0;margin-top:8px;z-index:50;width:380px;max-width:calc(100vw-2rem);background:rgba(11,11,16,0.95);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.1);border-radius:12px;box-shadow:0 25px 50px -12px rgba(0,0,0,0.5)}
+.lang-popover{position:absolute;top:100%;right:0;z-index:50;width:360px;max-width:calc(100vw-2rem);padding:12px;background:rgba(11,11,16,0.95);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.12);border-radius:12px;box-shadow:0 20px 50px -12px rgba(0,0,0,0.6)}
 .lang-popover[hidden]{display:none}
 .lang-search{width:100%;padding:10px 12px 10px 38px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:14px;margin-bottom:8px;box-sizing:border-box;background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%239a9aa8%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2211%22 cy=%2211%22 r=%228%22%3E%3C/circle%3E%3Cline x1=%2221%22 y1=%2221%22 x2=%2216.5%22 y2=%2216.5%22%3E%3C/line%3E%3C/svg%22');background-repeat:no-repeat;background-position:10px 50%;background-size:16px}
 .lang-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;padding:8px;max-height:320px;overflow-y:auto}
-.lang-option{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;border-radius:10px;color:var(--muted);font-size:14px;font-weight:600;border:1px solid transparent}
+.lang-option{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 12px;border-radius:8px;color:var(--muted);font-size:14px;font-weight:600;border:1px solid transparent}
 .lang-option:hover{background:rgba(255,255,255,0.1);color:var(--text)}
 .lang-option.selected{color:var(--text);background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2)}
 .lang-code{color:var(--muted);font-size:12px}
