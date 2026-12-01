@@ -16,19 +16,6 @@ const esc = (s) =>
 // JS — self-contained (no CSS needed, Tailwind handles styling)
 // ---------------------------------------------------------------------------
 export const headerJS = `(function(){
-  // Mobile drawer — slide in from right
-  var drawer=document.querySelector('[data-tm-drawer]');
-  var btnOpen=document.querySelector('[data-tm-menu-open]');
-  var btnClose=document.querySelector('[data-tm-menu-close]');
-  var backdrop=document.querySelector('[data-tm-backdrop]');
-  function closeDrawer(){ if(drawer)drawer.classList.add('-translate-x-full'); if(backdrop)backdrop.classList.add('hidden'); }
-  function openDrawer(){ if(drawer)drawer.classList.remove('-translate-x-full'); if(backdrop)backdrop.classList.remove('hidden'); }
-  if(btnOpen&&drawer){ btnOpen.addEventListener('click',function(e){ e.stopPropagation(); openDrawer(); }); }
-  if(btnClose&&drawer){ btnClose.addEventListener('click',closeDrawer); }
-  if(backdrop){ backdrop.addEventListener('click',closeDrawer); }
-  if(drawer){ drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',closeDrawer); }); }
-  window.addEventListener('resize',function(){ if(window.innerWidth>=768){ closeDrawer(); } });
-
   // Language dropdown
   var langDropdown=document.querySelector('[data-tm-lang-dropdown]');
   var langBtn=document.querySelector('[data-tm-lang-btn]');
@@ -125,26 +112,8 @@ export function renderHeader(locale, route) {
               <div class="grid grid-cols-2 gap-2 p-3">${langs}</div>
             </div>
           </div>
-
-          <!-- Mobile menu button -->
-          <button type="button" class="md:hidden p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 transition-colors" data-tm-menu-open aria-label="Menu">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-          </button>
         </div>
       </div>
     </div>
-  </header>
-
-  <!-- Mobile drawer — slide in from right -->
-  <nav data-tm-drawer class="fixed top-0 right-0 z-50 h-full w-80 bg-gray-800 border-l border-gray-700 shadow-2xl transform -translate-x-full transition-transform duration-300 ease-in-out" aria-label="Menu">
-    <div class="flex items-center justify-between px-4 py-3 border-b border-gray-700">
-      <span class="font-medium text-sm text-white">Menu</span>
-      <button type="button" class="text-gray-400 hover:text-white" data-tm-menu-close aria-label="Close menu">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-      </button>
-    </div>
-    <div class="p-4 overflow-y-auto space-y-2">${items}</div>
-  </nav>
-
-  <div data-tm-backdrop class="fixed inset-0 z-40 bg-black/50 backdrop-blur-sm hidden"></div>`;
+  </header>`;
 }
