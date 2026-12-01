@@ -115,9 +115,14 @@ function header(locale, route) {
       </div>
     </div>
   </div></header>
-  <nav class="nav-mobile" data-menu-drawer>
-    <button type="button" class="btn-close" data-menu-close aria-label="Close menu">${icon('x', 20, 'ico')}</button>
-    <div class="nav" aria-label="Main">${items}</div>
+  <nav class="nav-mobile drawer drawer-end" data-menu-drawer aria-label="Menu">
+    <div class="drawer-header">
+      <span class="drawer-title">Menu</span>
+      <button type="button" class="btn-close" data-menu-close aria-label="Close menu">${icon('x', 20, 'ico')}</button>
+    </div>
+    <div class="drawer-body">
+      <ul class="nav-list" aria-label="Main">${items}</ul>
+    </div>
   </nav>
   <div class="menu-backdrop" data-menu-backdrop hidden></div>`;
 }
