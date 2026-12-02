@@ -1,5 +1,5 @@
 // TiktMeta HTML templates (content-driven, per-locale with English fallback).
-import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP, RELATED_SIBLINGS } from './data.mjs';
+import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP, RELATED_SIBLINGS, ROOT_LEVEL_BLOG_SLUGS } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
@@ -130,6 +130,7 @@ function footer(locale) {
           <a href="${pageUrl('dmca')}" rel="nofollow">DMCA</a>
           <a href="${pageUrl('cookies')}" rel="nofollow">Cookie Policy</a>
         </div>
+        <div class="footer-col"><p class="footer-label">${ui.common.alternatives || 'Alternatives'}</p>${localizedBlog(locale).filter((b) => ROOT_LEVEL_BLOG_SLUGS.includes(b.slug)).map((b) => `<a href="${lp(locale, '/' + b.urlSlug)}">${esc(b.title)}</a>`).join('')}</div>
         ${cols}
       </div>
       <div class="wrap footer-bottom">
