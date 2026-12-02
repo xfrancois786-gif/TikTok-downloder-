@@ -74,7 +74,8 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
   <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
   <script>
-    tailwind.config = {
+    window.tailwind = window.tailwind || {};
+    window.tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
