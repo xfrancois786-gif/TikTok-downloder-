@@ -157,6 +157,16 @@ export const SHORT_BLOG_SLUGS = {
   'alternative-for-trendsee': 'alternative-for-trendsee',
 };
 
+// Blog posts rendered at root level (own pages, not under /blog/)
+export const ROOT_LEVEL_BLOG_SLUGS = [
+  'alternative-for-snaptik',
+  'alternative-for-tiksnap',
+  'alternative-for-savefrom',
+  'alternative-for-ssstik',
+  'alternative-for-tikmate',
+  'alternative-for-trendsee',
+];
+
 // Pages kept in the sitemap (English only). Legal pages exist on disk but are
 // noindexed and excluded from the sitemap to avoid crawl bloat.
 export const PAGES = [

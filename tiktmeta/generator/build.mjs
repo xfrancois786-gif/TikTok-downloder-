@@ -3,7 +3,7 @@
 import { mkdir, writeFile, rm } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { TOOLS, BLOG, PAGES, TOOL_CATEGORIES, BLOG_CATEGORIES, COUNTS } from './data.mjs';
+import { TOOLS, BLOG, PAGES, TOOL_CATEGORIES, BLOG_CATEGORIES, COUNTS, ROOT_LEVEL_BLOG_SLUGS } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import * as T from './templates.mjs';
@@ -33,8 +33,12 @@ async function buildLocale(locale) {
   for (const t of localizedTools(locale)) await w(p(`/tools/${t.urlSlug}`), T.toolPage(locale, t));
   // blog index
   await w(p('/blog'), T.blogIndex(locale));
-  // blog: flat /blog/<urlSlug>
-  for (const b of localizedBlog(locale)) await w(p(`/blog/${b.urlSlug}`), T.blogPost(locale, b));
+  // blog: flat /blog/<urlSlug> or root level /<urlSlug> for ROOT_LEVEL_BLOG_SLUGS
+  for (const b of localizedBlog(locale)) {
+    const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(b.slug);
+    const route = isRootLevel ? `/${b.urlSlug}` : `/blog/${b.urlSlug}`;
+    await w(p(route), T.blogPost(locale, b));
+  }
   // pages: flat /<urlSlug> (only indexed pages are written for non-English locales;
   // legal pages are still generated on disk but noindexed)
   for (const pg of localizedPages(locale)) await w(p(`/${pg.urlSlug}`), T.infoPage(locale, pg));
@@ -190,13 +194,14 @@ async function writeRobotsAndSitemaps(locales) {
     tools.push(...buildCanonicalEntries(makeUrl, locales));
   }
 
-  // Blog index + posts — flat /blog/<slug>
+  // Blog index + posts — flat /blog/<slug> or root level for ROOT_LEVEL_BLOG_SLUGS
   blog.push(...buildCanonicalEntries((lc) => url('/blog', lc), locales));
   for (const [key, slugMap] of blogMap) {
     const [category, slug] = key.split('|');
+    const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(slug);
     const makeUrl = (lc) => {
       const s = slugMap.get(lc) || slug;
-      return url(`/blog/${s}`, lc);
+      return url(isRootLevel ? `/${s}` : `/blog/${s}`, lc);
     };
     blog.push(...buildCanonicalEntries(makeUrl, locales));
   }
@@ -227,8 +232,12 @@ async function writeRobotsAndSitemaps(locales) {
         redirects.push(`${lp(l.code, `/tools/${t.category}/${t.slug}`)} ${lp(l.code, `/tools/${t.urlSlug}`)} 301`);
     }
     for (const b of lb) {
+      const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(b.slug);
       if (b.urlSlug !== b.slug)
-        redirects.push(`${lp(l.code, `/blog/${b.category}/${b.slug}`)} ${lp(l.code, `/blog/${b.urlSlug}`)} 301`);
+        redirects.push(`${lp(l.code, `/blog/${b.category}/${b.slug}`)} ${lp(l.code, isRootLevel ? `/${b.urlSlug}` : `/blog/${b.urlSlug}`)} 301`);
+      // Redirects from old /blog/ URL to new root-level URL for ROOT_LEVEL_BLOG_SLUGS
+      if (isRootLevel)
+        redirects.push(`${lp(l.code, `/blog/${b.urlSlug}`)} ${lp(l.code, `/${b.urlSlug}`)} 301`);
     }
     for (const pg of lpgs) {
       if (pg.urlSlug !== pg.slug)
