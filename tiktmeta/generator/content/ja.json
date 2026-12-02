@@ -997,7 +997,13 @@
     "tiktmeta-vs-snaptik": "TiktMeta vs SnapTik",
     "tiktmeta-vs-ssstik": "TiktMeta vs SSSTik",
     "tiktmeta-vs-savefrom": "TiktMeta vs SaveFrom",
-    "browser-vs-apk-tiktok-downloader": "ブラウザ vs APK TikTok ダウンローダー"
+    "browser-vs-apk-tiktok-downloader": "ブラウザ vs APK TikTok ダウンローダー",
+    "alternative-for-snaptik": "SnapTik のベスト代替品：TiktMeta",
+    "alternative-for-tiksnap": "TikSnap のベスト代替品：TiktMeta",
+    "alternative-for-savefrom": "SaveFrom のベスト代替品：TiktMeta",
+    "alternative-for-ssstik": "SSSTik のベスト代替品：TiktMeta",
+    "alternative-for-tikmate": "TikMate のベスト代替品：TiktMeta",
+    "alternative-for-trendsee": "TrendSee のベスト代替品：TiktMeta"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-動画-ダウンローダー",
@@ -1144,7 +1150,13 @@
     "tiktmeta-vs-snaptik": "tiktmeta-vs-snaptik",
     "tiktmeta-vs-ssstik": "tiktmeta-vs-ssstik",
     "tiktmeta-vs-savefrom": "tiktmeta-vs-savefrom",
-    "browser-vs-apk-tiktok-downloader": "ブラウザ-vs-apk-tiktok-ダウンローダー"
+    "browser-vs-apk-tiktok-downloader": "ブラウザ-vs-apk-tiktok-ダウンローダー",
+    "alternative-for-snaptik": "snaptik-代替品",
+    "alternative-for-tiksnap": "tiksnap-代替品",
+    "alternative-for-savefrom": "savefrom-代替品",
+    "alternative-for-ssstik": "ssstik-代替品",
+    "alternative-for-tikmate": "tikmate-代替品",
+    "alternative-for-trendsee": "trendsee-代替品"
   },
   "home": {
     "features": [

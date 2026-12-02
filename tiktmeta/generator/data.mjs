@@ -116,6 +116,12 @@ export const BLOG_GROUPS = {
     'tiktmeta-vs-ssstik',
     'tiktmeta-vs-savefrom',
     'browser-vs-apk-tiktok-downloader',
+    'alternative-for-snaptik',
+    'alternative-for-tiksnap',
+    'alternative-for-savefrom',
+    'alternative-for-ssstik',
+    'alternative-for-tikmate',
+    'alternative-for-trendsee',
   ],
 };
 
@@ -143,6 +149,12 @@ export const SHORT_BLOG_SLUGS = {
   'tiktmeta-vs-ssstik': 'tiktmeta-vs-ssstik',
   'tiktmeta-vs-savefrom': 'tiktmeta-vs-savefrom',
   'browser-vs-apk-tiktok-downloader': 'browser-vs-apk-tiktok',
+  'alternative-for-snaptik': 'alternative-for-snaptik',
+  'alternative-for-tiksnap': 'alternative-for-tiksnap',
+  'alternative-for-savefrom': 'alternative-for-savefrom',
+  'alternative-for-ssstik': 'alternative-for-ssstik',
+  'alternative-for-tikmate': 'alternative-for-tikmate',
+  'alternative-for-trendsee': 'alternative-for-trendsee',
 };
 
 // Pages kept in the sitemap (English only). Legal pages exist on disk but are
@@ -257,6 +269,12 @@ export const BLOG_TO_TOOL_MAP = {
   'tiktmeta-vs-ssstik': 'tiktok-video-downloader',
   'tiktmeta-vs-savefrom': 'tiktok-video-downloader',
   'browser-vs-apk-tiktok-downloader': 'tiktok-video-downloader-apk',
+  'alternative-for-snaptik': 'tiktok-video-downloader',
+  'alternative-for-tiksnap': 'tiktok-video-downloader',
+  'alternative-for-savefrom': 'tiktok-video-downloader',
+  'alternative-for-ssstik': 'tiktok-video-downloader',
+  'alternative-for-tikmate': 'tiktok-video-downloader',
+  'alternative-for-trendsee': 'tiktok-video-downloader',
 };
 
 // Explicit sibling cross-links between pages that answer the same real
@@ -292,8 +310,16 @@ export const RELATED_SIBLINGS = {
   'tiktmeta-vs-ssstik': ['tiktok-video-downloader'],
   'tiktmeta-vs-savefrom': ['tiktok-video-downloader'],
   'browser-vs-apk-tiktok-downloader': ['tiktok-video-downloader-apk', 'tiktok-video-downloader'],
+  // Alternative-for competitor posts — PAA/PASF: "snaptik alternative", "tiksnap alternative",
+  // "savefrom alternative", "ssstik alternative", "tikmate alternative", "trendsee alternative"
+  'alternative-for-snaptik': ['tiktok-video-downloader'],
+  'alternative-for-tiksnap': ['tiktok-video-downloader'],
+  'alternative-for-savefrom': ['tiktok-video-downloader'],
+  'alternative-for-ssstik': ['tiktok-video-downloader'],
+  'alternative-for-tikmate': ['tiktok-video-downloader'],
+  'alternative-for-trendsee': ['tiktok-video-downloader'],
   // Tool → comparison cross-links
-  'tiktok-video-downloader': ['top-10-tiktok-downloaders-2026', 'tiktmeta-vs-snaptik', 'tiktmeta-vs-ssstik', 'tiktmeta-vs-savefrom'],
+  'tiktok-video-downloader': ['top-10-tiktok-downloaders-2026', 'tiktmeta-vs-snaptik', 'tiktmeta-vs-ssstik', 'tiktmeta-vs-savefrom', 'alternative-for-snaptik', 'alternative-for-tiksnap', 'alternative-for-savefrom', 'alternative-for-ssstik', 'alternative-for-tikmate', 'alternative-for-trendsee'],
   'tiktok-hd-downloader': ['top-10-tiktok-downloaders-2026'],
   'tiktok-video-downloader-apk': ['browser-vs-apk-tiktok-downloader'],
 };

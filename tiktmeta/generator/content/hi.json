@@ -1161,7 +1161,13 @@
     "tiktmeta-vs-snaptik": "TiktMeta बनाम SnapTik",
     "tiktmeta-vs-ssstik": "TiktMeta बनाम SSSTik",
     "tiktmeta-vs-savefrom": "TiktMeta बनाम SaveFrom",
-    "browser-vs-apk-tiktok-downloader": "ब्राउजर बनाम एपीके टिकटॉक डाउनलोडर"
+    "browser-vs-apk-tiktok-downloader": "ब्राउजर बनाम एपीके टिकटॉक डाउनलोडर",
+    "alternative-for-snaptik": "SnapTik का सर्वश्रेष्ठ विकल्प: TiktMeta",
+    "alternative-for-tiksnap": "TikSnap का सर्वश्रेष्ठ विकल्प: TiktMeta",
+    "alternative-for-savefrom": "SaveFrom का सर्वश्रेष्ठ विकल्प: TiktMeta",
+    "alternative-for-ssstik": "SSSTik का सर्वश्रेष्ठ विकल्प: TiktMeta",
+    "alternative-for-tikmate": "TikMate का सर्वश्रेष्ठ विकल्प: TiktMeta",
+    "alternative-for-trendsee": "TrendSee का सर्वश्रेष्ठ विकल्प: TiktMeta"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "टिकटॉक-वीडियो-डाउनलोडर",
@@ -1300,7 +1306,13 @@
     "tiktmeta-vs-snaptik": "tiktmeta-vs-snaptik",
     "tiktmeta-vs-ssstik": "tiktmeta-vs-ssstik",
     "tiktmeta-vs-savefrom": "tiktmeta-vs-savefrom",
-    "browser-vs-apk-tiktok-downloader": "ब्राउजर-vs-apk-tiktok-डाउनलोडर"
+    "browser-vs-apk-tiktok-downloader": "ब्राउजर-vs-apk-tiktok-डाउनलोडर",
+    "alternative-for-snaptik": "स्नैपटिक-विकल्प",
+    "alternative-for-tiksnap": "टिकस्नैप-विकल्प",
+    "alternative-for-savefrom": "सेवफ्रॉम-विकल्प",
+    "alternative-for-ssstik": "एसएसटिक-विकल्प",
+    "alternative-for-tikmate": "टिकमेट-विकल्प",
+    "alternative-for-trendsee": "ट्रेंडसी-विकल्प"
   },
   "pageSlugs": {
     "how-to-use": "कैसे-उपयोग-करें",

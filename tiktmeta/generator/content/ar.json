@@ -1173,7 +1173,13 @@
     "tiktmeta-vs-snaptik": "TiktMeta مقابل SnapTik",
     "tiktmeta-vs-ssstik": "TiktMeta مقابل SSSTik",
     "tiktmeta-vs-savefrom": "TiktMeta مقابل SaveFrom",
-    "browser-vs-apk-tiktok-downloader": "المتصفح مقابل تطبيق تيك توك"
+    "browser-vs-apk-tiktok-downloader": "المتصفح مقابل تطبيق تيك توك",
+    "alternative-for-snaptik": "أفضل بديل لـ SnapTik: TiktMeta",
+    "alternative-for-tiksnap": "أفضل بديل لـ TikSnap: TiktMeta",
+    "alternative-for-savefrom": "أفضل بديل لـ SaveFrom: TiktMeta",
+    "alternative-for-ssstik": "أفضل بديل لـ SSSTik: TiktMeta",
+    "alternative-for-tikmate": "أفضل بديل لـ TikMate: TiktMeta",
+    "alternative-for-trendsee": "أفضل بديل لـ TrendSee: TiktMeta"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "تحميل-تيك-توك",
@@ -1320,7 +1326,13 @@
     "tiktmeta-vs-snaptik": "tiktmeta-vs-snaptik",
     "tiktmeta-vs-ssstik": "tiktmeta-vs-ssstik",
     "tiktmeta-vs-savefrom": "tiktmeta-vs-savefrom",
-    "browser-vs-apk-tiktok-downloader": "المتصفح-مقابل-تطبيق-تيك-توك"
+    "browser-vs-apk-tiktok-downloader": "المتصفح-مقابل-تطبيق-تيك-توك",
+    "alternative-for-snaptik": "alternative-snaptik",
+    "alternative-for-tiksnap": "alternative-tiksnap",
+    "alternative-for-savefrom": "alternative-savefrom",
+    "alternative-for-ssstik": "alternative-ssstik",
+    "alternative-for-tikmate": "alternative-tikmate",
+    "alternative-for-trendsee": "alternative-trendsee"
   },
   "pageSlugs": {
     "how-to-use": "كيفية-الاستخدام",

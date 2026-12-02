@@ -997,7 +997,13 @@
     "tiktmeta-vs-snaptik": "TiktMeta vs SnapTik",
     "tiktmeta-vs-ssstik": "TiktMeta vs SSSTik",
     "tiktmeta-vs-savefrom": "TiktMeta vs SaveFrom",
-    "browser-vs-apk-tiktok-downloader": "浏览器 vs APK TikTok 下载器"
+    "browser-vs-apk-tiktok-downloader": "浏览器 vs APK TikTok 下载器",
+    "alternative-for-snaptik": "SnapTik 的最佳替代品：TiktMeta",
+    "alternative-for-tiksnap": "TikSnap 的最佳替代品：TiktMeta",
+    "alternative-for-savefrom": "SaveFrom 的最佳替代品：TiktMeta",
+    "alternative-for-ssstik": "SSSTik 的最佳替代品：TiktMeta",
+    "alternative-for-tikmate": "TikMate 的最佳替代品：TiktMeta",
+    "alternative-for-trendsee": "TrendSee 的最佳替代品：TiktMeta"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-视频-下载器",
@@ -1135,7 +1141,13 @@
     "tiktmeta-vs-snaptik": "tiktmeta-vs-snaptik",
     "tiktmeta-vs-ssstik": "tiktmeta-vs-ssstik",
     "tiktmeta-vs-savefrom": "tiktmeta-vs-savefrom",
-    "browser-vs-apk-tiktok-downloader": "浏览器-vs-apk-tiktok-下载器"
+    "browser-vs-apk-tiktok-downloader": "浏览器-vs-apk-tiktok-下载器",
+    "alternative-for-snaptik": "snaptik-替代品",
+    "alternative-for-tiksnap": "tiksnap-替代品",
+    "alternative-for-savefrom": "savefrom-替代品",
+    "alternative-for-ssstik": "ssstik-替代品",
+    "alternative-for-tikmate": "tikmate-替代品",
+    "alternative-for-trendsee": "trendsee-替代品"
   },
   "pageSlugs": {
     "how-to-use": "如何使用",
