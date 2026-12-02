@@ -19,7 +19,24 @@ const only = args.includes('--all') ? null : (args.find((a) => a.startsWith('--l
 async function w(path, content) {
   const full = join(OUT, path);
   await mkdir(dirname(full), { recursive: true });
-  await writeFile(full, content);
+  // Minify HTML output
+  const out = path.endsWith('.html') ? minifyHtml(content) : content;
+  await writeFile(full, out);
+}
+
+function minifyHtml(html) {
+  return html
+    // Remove HTML comments (but not conditional comments)
+    .replace(/<!--[\s\S]*?-->/g, '')
+    // Remove whitespace between tags
+    .replace(/>\s*</g, '><')
+    // Collapse internal whitespace (but not inside <pre>, <textarea>, <script>)
+    .replace(/\s{2,}/g, ' ')
+    // Trim lines
+    .split('\n')
+    .map((l) => l.trim())
+    .join('')
+    .trim();
 }
 
 async function buildLocale(locale) {

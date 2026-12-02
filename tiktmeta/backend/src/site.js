@@ -620,17 +620,30 @@ const CSP =
   "base-uri 'self'; " +
   "form-action 'self';";
 
-function withSecurityHeaders(response) {
+function withSecurityHeaders(response, cacheControl) {
   const headers = new Headers(response.headers);
   headers.set('Content-Security-Policy', CSP);
   headers.set('X-Content-Type-Options', 'nosniff');
   headers.set('X-Frame-Options', 'SAMEORIGIN');
   headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+  if (cacheControl) headers.set('Cache-Control', cacheControl);
   return new Response(response.body, {
     status: response.status,
     statusText: response.statusText,
     headers,
   });
+}
+
+function cacheFor(urlPath) {
+  // Immutable assets (JS, CSS, images, fonts)
+  if (/\.(js|css|png|jpg|jpeg|gif|svg|ico|woff2?|ttf|eot)(\?|$)/i.test(urlPath)) {
+    return 'public, max-age=31536000, immutable';
+  }
+  // HTML pages — cache for 1 hour, stale-while-revalidate for 1 day
+  if (urlPath.endsWith('.html') || urlPath === '/' || !urlPath.includes('.')) {
+    return 'public, max-age=3600, stale-while-revalidate=86400';
+  }
+  return 'public, max-age=3600';
 }
 
 export default {
@@ -660,14 +673,14 @@ export default {
       REDIRECT_MAP.get(normPath);
     if (redirect) {
       const destUrl = new URL(redirect.destination, 'https://' + new URL(urlStr).host);
-      return withSecurityHeaders(Response.redirect(destUrl.toString(), redirect.status));
+      return withSecurityHeaders(Response.redirect(destUrl.toString(), redirect.status), 'public, max-age=31536000, immutable');
     }
 
     // Try to serve the static asset
     try {
-      return withSecurityHeaders(await env.ASSETS.fetch(request));
+      return withSecurityHeaders(await env.ASSETS.fetch(request), cacheFor(rawPath));
     } catch {
-      return withSecurityHeaders(new Response('Not Found', { status: 404 }));
+      return withSecurityHeaders(new Response('Not Found', { status: 404 }), 'public, max-age=3600');
     }
   },
 };

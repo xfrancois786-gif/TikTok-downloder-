@@ -72,7 +72,9 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
+  <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
+  <script src="https://cdn.tailwindcss.com" defer></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
