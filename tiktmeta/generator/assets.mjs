@@ -125,6 +125,14 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .lang-code-d{color:var(--muted);font-size:12px;font-weight:700;min-width:24px;display:inline-block}
 .lang-name-d{flex:1;min-width:0}
 @media(max-width:520px){.lang-list{grid-template-columns:1fr}}
+/* Header custom components */
+.tm-header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:var(--header);backdrop-filter:blur(8px)}
+.tm-nav-summary{display:flex;align-items:center;gap:8px;list-style:none}
+.tm-nav-summary::-webkit-details-marker{display:none}
+.tm-nav-menu{position:absolute;top:100%;left:0;z-index:50;margin-top:4px;width:220px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 20px 25px -5px rgba(0,0,0,0.3),0 8px 10px -6px rgba(0,0,0,0.1);overflow:hidden}
+.tm-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;font-size:1rem;cursor:pointer;transition:background-color 0.2s,border-color 0.2s,color 0.2s}
+.tm-btn:hover{background:var(--bg);border-color:var(--brand);color:var(--text)}
+.tm-lang-btn{position:relative;display:inline-flex;align-items:center}
 `;
 
 export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown close.
