@@ -398,6 +398,51 @@ export function toolPage(locale, tool) {
   return shell({ title: tool.title, description: intro, locale, makeUrl: () => '/tools/' + tool.urlSlug, jsonLd: ld, body });
 }
 
+// ---- alternative pages (root-level, standalone pages like SSSTik's competitor alternatives) ----
+export function alternativePage(locale, alt) {
+  const c = getContent(locale);
+  const ui = c.ui;
+  const item = (c.blog && c.blog[alt.slug]) || null;
+  const h1 = item?.h1 || alt.title;
+  const intro = item?.intro || '';
+  const sections = item?.sections || [];
+  const faqs = item?.faqs || [];
+  const canonicalUrl = DOMAIN + lp(locale, '/' + alt.urlSlug);
+
+  const breadcrumbs = [
+    { name: ui.nav.home, url: DOMAIN + lp(locale, '/') },
+    { name: h1, url: canonicalUrl },
+  ];
+
+  const faqItems = faqs.map((f) => ({ question: f[0], answer: f[1] }));
+
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'WebPage', name: h1, description: intro, url: canonicalUrl },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbs.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: it.url })) },
+    ...(faqItems.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }] : []),
+  ];
+
+  const body = `
+  <div class="crumbs"><a href="${lp(locale, '/')}">${ui.nav.home}</a> / ${esc(h1)}</div>
+  <section class="hero tool-hero">
+    <h1>${esc(h1)}</h1>
+    <p>${esc(intro)}</p>
+    ${form(locale, 'video')}
+  </section>
+  ${sections.map((s) => {
+    const tableHtml = s.table
+      ? `<table class="comparison-table"><thead><tr>${s.table.headers.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
+      : `<p>${esc(s.p)}</p>`;
+    return `<h2>${esc(s.h)}</h2>${tableHtml}`;
+  }).join('\n    ')}
+  ${faqs.length ? `<section class="section"><h2>${ui.nav.faq}</h2>${faqs.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</section>` : ''}
+  <section class="section"><h2>${ui.common.relatedTools || 'Related Tools'}</h2><p class="lead">${ui.common.otherToolsLead || 'Everything you can save from TikTok'}</p>
+    <div class="grid tool-grid">${localizedTools(locale).slice(0, 8).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
+  </section>
+  <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
+  return shell({ title: h1, description: intro, locale, makeUrl: () => '/' + alt.urlSlug, jsonLd: ld, body });
+}
+
 export function blogIndex(locale) {
   const c = getContent(locale);
   const ui = c.ui;

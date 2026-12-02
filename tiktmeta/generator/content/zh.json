@@ -40,7 +40,12 @@
       "responsibleUse": "负责任使用",
       "relatedPages": "相关页面",
       "relatedPagesLead": "回答同一个问题的页面",
-      "alternatives": "替代品"
+      "alternatives": "替代品",
+      "tryTool": "试用:",
+      "downloadTiktok": "下载无水印TikTok视频",
+      "openTool": "打开",
+      "relatedTools": "相关工具",
+      "relatedToolsLead": "更多此类工具"
     },
     "footer": {
       "tagline": "下载 TikTok 视频、照片和故事的最快、最安全方式，无水印。100% 免费，无需注册。"

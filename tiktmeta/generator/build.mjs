@@ -37,7 +37,11 @@ async function buildLocale(locale) {
   for (const b of localizedBlog(locale)) {
     const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(b.slug);
     const route = isRootLevel ? `/${b.urlSlug}` : `/blog/${b.urlSlug}`;
-    await w(p(route), T.blogPost(locale, b));
+    if (isRootLevel) {
+      await w(p(route), T.alternativePage(locale, b));
+    } else {
+      await w(p(route), T.blogPost(locale, b));
+    }
   }
   // pages: flat /<urlSlug> (only indexed pages are written for non-English locales;
   // legal pages are still generated on disk but noindexed)
