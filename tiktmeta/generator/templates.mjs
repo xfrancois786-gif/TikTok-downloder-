@@ -1,5 +1,5 @@
 // TiktMeta HTML templates (content-driven, per-locale with English fallback).
-import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP } from './data.mjs';
+import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP, RELATED_SIBLINGS } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
@@ -197,6 +197,24 @@ function localeRouteFor(targetLocale, englishRoute) {
   return lp(targetLocale, '/');
 }
 
+// Render explicit sibling cross-links from RELATED_SIBLINGS for a given page.
+function relatedPagesHtml(slug, kind, locale, ui) {
+  const siblings = kind === 'tool' ? RELATED_SIBLINGS[slug] : RELATED_SIBLINGS[slug];
+  if (!siblings || !siblings.length) return '';
+  const title = kind === 'tool' ? (ui.common.relatedPages || 'Related pages') : (ui.common.relatedPages || 'Related pages');
+  const items = siblings.map((s) => {
+    if (kind === 'tool') {
+      const t = localizedTools(locale).find((x) => x.slug === s);
+      if (!t) return '';
+      return `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`;
+    }
+    const p = localizedBlog(locale).find((x) => x.slug === s);
+    if (!p) return '';
+    return `<a class="card post-card" href="${lp(locale, '/blog/' + p.urlSlug)}"><h3>${esc(p.title)}</h3></a>`;
+  }).join('');
+  return `<section class="section"><h2>${esc(title)}</h2><p class="lead">${ui.common.relatedPagesLead || 'Pages that answer the same question'}</p><div class="grid ${kind === 'tool' ? 'tool-grid' : 'post-grid'}">${items}</div></section>`;
+}
+
 function shell({ title, description, locale, makeUrl, jsonLd, body, script = true, noindex = false }) {
   const route = makeUrl(DEFAULT_LOCALE);
   return `${head({ title, description, locale, makeUrl, jsonLd, noindex })}
@@ -367,6 +385,7 @@ export function toolPage(locale, tool) {
       return `<a class="card post-card" href="${lp(locale, '/blog/' + post.urlSlug)}"><h3>${esc(post.title)}</h3></a>`;
     }).join('')}</div>
   </section>
+  ${relatedPagesHtml(tool.slug, 'tool', locale, ui)}
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
   return shell({ title: tool.title, description: intro, locale, makeUrl: () => '/tools/' + tool.urlSlug, jsonLd: ld, body });
 }
@@ -417,6 +436,7 @@ export function blogPost(locale, post) {
     ${primaryToolHtml}
     ${sections.map((s) => `<h2>${esc(s.h)}</h2><p>${esc(s.p)}</p>`).join('\n    ')}
     ${faqs.length ? `<h2>${ui.nav.faq}</h2>${faqs.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}` : ''}
+    ${relatedPagesHtml(post.slug, 'blog', locale, ui)}
   </article>
   ${ctaBox}`;
   return shell({ title: post.title, description: intro, locale, makeUrl: () => '/blog/' + post.urlSlug, jsonLd: ld, body, script: false });

@@ -231,3 +231,25 @@ export const BLOG_TO_TOOL_MAP = {
   'how-to-make-money-on-tiktok': 'tiktok-video-downloader',
   'best-time-to-post-on-tiktok': 'tiktok-video-downloader',
 };
+
+// Explicit sibling cross-links between pages that answer the same real
+// People Also Ask / People Also Search For intent (from Google search results).
+// Keys are canonical tool/blog slugs; values are canonical sibling slugs to link to.
+// Used for the dedicated "Related pages" section on tool and blog pages.
+export const RELATED_SIBLINGS = {
+  // Watermark pair — PAA: "How to download TikTok video in full HD?",
+  // "How to download TikTok in 1080p?", "Where can I download TikTok videos in HD for free?"
+  'tiktok-downloader-with-watermark': ['hd-tiktok-downloader-watermark'],
+  'hd-tiktok-downloader-watermark': ['tiktok-downloader-with-watermark'],
+  // APK pair — PAA: "TikTok video downloader without watermark APK",
+  // "TikTok video download APK", "TikTok video download app"
+  'tiktok-video-downloader-apk': ['no-watermark-tiktok-apk'],
+  'no-watermark-tiktok-apk': ['tiktok-video-downloader-apk'],
+  // Blog → tool cross-links — PAA intent mapping
+  'how-to-download-tiktok-videos': ['tiktok-video-downloader', 'tiktok-hd-downloader'],
+  'save-tiktok-to-gallery': ['tiktok-video-downloader'],
+  'tiktok-video-no-download-button': ['tiktok-video-downloader'],
+  'download-private-tiktok-videos': ['tiktok-private-video-downloader'],
+  'download-all-tiktok-videos': ['tiktok-bulk-downloader', 'tiktok-playlist-downloader'],
+  'is-downloading-tiktok-videos-safe-legal': ['tiktok-video-downloader'],
+};
