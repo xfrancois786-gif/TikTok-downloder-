@@ -37,7 +37,9 @@
       "open": "Abrir",
       "language": "Idioma",
       "searchLanguage": "Buscar idioma…",
-      "responsibleUse": "Uso responsable"
+      "responsibleUse": "Uso responsable",
+      "relatedPages": "Páginas relacionadas",
+      "relatedPagesLead": "Páginas que responden a la misma pregunta"
     },
     "footer": {
       "tagline": "La forma más rápida y segura de descargar videos, fotos e historias de TikTok sin marca de agua. 100 % gratis, sin registro."
@@ -1149,7 +1151,11 @@
     "tiktok-video-no-download-button": "Video de TikTok sin botón de descarga",
     "download-private-tiktok-videos": "Descargar videos privados de TikTok",
     "download-all-tiktok-videos": "Descargar todos los videos de TikTok",
-    "is-downloading-tiktok-videos-safe-legal": "¿Es seguro y legal descargar videos de TikTok?"
+    "is-downloading-tiktok-videos-safe-legal": "¿Es seguro y legal descargar videos de TikTok?",
+    "how-to-upload-tiktok-in-1080p": "Cómo subir TikTok en 1080p",
+    "1080p-vs-4k-tiktok": "1080p vs 4K para TikTok",
+    "fix-blurry-tiktok-videos": "Cómo arreglar videos borrosos de TikTok",
+    "tiktok-upload-quality-settings": "Ajustes de calidad de subida de TikTok"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "descargar-tiktok",
@@ -1276,7 +1282,11 @@
     "tiktok-video-no-download-button": "tiktok-video-sin-boton-descarga",
     "download-private-tiktok-videos": "descargar-videos-privados-tiktok",
     "download-all-tiktok-videos": "descargar-todos-videos-tiktok",
-    "is-downloading-tiktok-videos-safe-legal": "seguro-legal-descargar-tiktok"
+    "is-downloading-tiktok-videos-safe-legal": "seguro-legal-descargar-tiktok",
+    "how-to-upload-tiktok-in-1080p": "como-subir-tiktok-1080p",
+    "1080p-vs-4k-tiktok": "1080p-vs-4k-tiktok",
+    "fix-blurry-tiktok-videos": "arreglar-videos-borrosos-tiktok",
+    "tiktok-upload-quality-settings": "ajustes-calidad-subida-tiktok"
   },
   "pageSlugs": {
     "how-to-use": "como-usar",

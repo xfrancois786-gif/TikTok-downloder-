@@ -37,7 +37,9 @@
       "open": "खोलें",
       "language": "भाषा",
       "searchLanguage": "भाषा खोजें…",
-      "responsibleUse": "जिम्मेदार उपयोग"
+      "responsibleUse": "जिम्मेदार उपयोग",
+      "relatedPages": "संबंधित पेज",
+      "relatedPagesLead": "पेज जो एक ही सवाल का जवाब देते हैं"
     },
     "footer": {
       "tagline": "TikTok वीडियो, फोटो और स्टोरीज़ को बिना वॉटरमार्क के डाउनलोड करने का सबसे तेज़ और सुरक्षित तरीका। 100% मुफ़्त, कोई साइन-अप नहीं।"
@@ -1150,7 +1152,11 @@
     "tiktok-video-no-download-button": "टिकटॉक वीडियो बिना डाउनलोड बटन",
     "download-private-tiktok-videos": "निजी टिकटॉक वीडियो डाउनलोड करें",
     "download-all-tiktok-videos": "सभी टिकटॉक वीडियो डाउनलोड करें",
-    "is-downloading-tiktok-videos-safe-legal": "क्या टिकटॉक वीडियो डाउनलोड करना सुरक्षित और कानूनी है?"
+    "is-downloading-tiktok-videos-safe-legal": "क्या टिकटॉक वीडियो डाउनलोड करना सुरक्षित और कानूनी है?",
+    "how-to-upload-tiktok-in-1080p": "टिकटॉक 1080p में कैसे अपलोड करें",
+    "1080p-vs-4k-tiktok": "टिकटॉक के लिए 1080p बनाम 4K",
+    "fix-blurry-tiktok-videos": "धुंधले टिकटॉक वीडियो कैसे ठीक करें",
+    "tiktok-upload-quality-settings": "टिकटॉक अपलोड गुणवत्ता सेटिंग्स"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "टिकटॉक-वीडियो-डाउनलोडर",
@@ -1280,7 +1286,11 @@
     "tiktok-video-no-download-button": "टिकटॉक-वीडियो-बिना-डाउनलोड-बटन",
     "download-private-tiktok-videos": "निजी-टिकटॉक-वीडियो-डाउनलोड-करें",
     "download-all-tiktok-videos": "सभी-टिकटॉक-वीडियो-डाउनलोड-करें",
-    "is-downloading-tiktok-videos-safe-legal": "क्या-टिकटॉक-वीडियो-डाउनलोड-करना-सुरक्षित-और-कानूनी-है"
+    "is-downloading-tiktok-videos-safe-legal": "क्या-टिकटॉक-वीडियो-डाउनलोड-करना-सुरक्षित-और-कानूनी-है",
+    "how-to-upload-tiktok-in-1080p": "टिकटॉक-1080p-में-कैसे-अपलोड-करें",
+    "1080p-vs-4k-tiktok": "टिकटॉक-के-लिए-1080p-बनाम-4k",
+    "fix-blurry-tiktok-videos": "धुंधले-टिकटॉक-वीडियो-कैसे-ठीक-करें",
+    "tiktok-upload-quality-settings": "टिकटॉक-अपलोड-गुणवत्ता-सेटिंग्स"
   },
   "pageSlugs": {
     "how-to-use": "कैसे-उपयोग-करें",

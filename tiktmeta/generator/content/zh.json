@@ -37,7 +37,9 @@
       "open": "打开",
       "language": "语言",
       "searchLanguage": "搜索语言…",
-      "responsibleUse": "负责任使用"
+      "responsibleUse": "负责任使用",
+      "relatedPages": "相关页面",
+      "relatedPagesLead": "回答同一个问题的页面"
     },
     "footer": {
       "tagline": "下载 TikTok 视频、照片和故事的最快、最安全方式，无水印。100% 免费，无需注册。"
@@ -986,7 +988,11 @@
     "tiktok-video-no-download-button": "TikTok 视频无下载按钮",
     "download-private-tiktok-videos": "下载私人 TikTok 视频",
     "download-all-tiktok-videos": "下载所有 TikTok 视频",
-    "is-downloading-tiktok-videos-safe-legal": "下载 TikTok 视频是否安全合法？"
+    "is-downloading-tiktok-videos-safe-legal": "下载 TikTok 视频是否安全合法？",
+    "how-to-upload-tiktok-in-1080p": "如何将 TikTok 上传为 1080p",
+    "1080p-vs-4k-tiktok": "TikTok 1080p 与 4K",
+    "fix-blurry-tiktok-videos": "如何修复模糊的 TikTok 视频",
+    "tiktok-upload-quality-settings": "TikTok 上传质量设置"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-视频-下载器",
@@ -1115,7 +1121,11 @@
     "tiktok-video-no-download-button": "tiktok-视频-无-下载-按钮",
     "download-private-tiktok-videos": "下载-私人-tiktok-视频",
     "download-all-tiktok-videos": "下载-所有-tiktok-视频",
-    "is-downloading-tiktok-videos-safe-legal": "下载-tiktok-视频是否-安全-合法"
+    "is-downloading-tiktok-videos-safe-legal": "下载-tiktok-视频是否-安全-合法",
+    "how-to-upload-tiktok-in-1080p": "如何-将-tiktok-上传为-1080p",
+    "1080p-vs-4k-tiktok": "tiktok-1080p-与-4k",
+    "fix-blurry-tiktok-videos": "如何-修复-模糊的-tiktok-视频",
+    "tiktok-upload-quality-settings": "tiktok-上传-质量-设置"
   },
   "pageSlugs": {
     "how-to-use": "如何使用",

@@ -37,7 +37,9 @@
       "open": "Открыть",
       "language": "Язык",
       "searchLanguage": "Поиск языка…",
-      "responsibleUse": "Ответственное использование"
+      "responsibleUse": "Ответственное использование",
+      "relatedPages": "Похожие страницы",
+      "relatedPagesLead": "Страницы, отвечающие на тот же вопрос"
     },
     "footer": {
       "tagline": "Самый быстрый и безопасный способ скачать видео, фото и истории TikTok без водяного знака. 100% бесплатно, без регистрации."
@@ -986,7 +988,11 @@
     "tiktok-video-no-download-button": "Видео TikTok без кнопки скачивания",
     "download-private-tiktok-videos": "Скачать приватные видео TikTok",
     "download-all-tiktok-videos": "Скачать все видео TikTok",
-    "is-downloading-tiktok-videos-safe-legal": "Безопасно и легально ли скачивать видео TikTok?"
+    "is-downloading-tiktok-videos-safe-legal": "Безопасно и легально ли скачивать видео TikTok?",
+    "how-to-upload-tiktok-in-1080p": "Как загрузить TikTok в 1080p",
+    "1080p-vs-4k-tiktok": "1080p против 4K для TikTok",
+    "fix-blurry-tiktok-videos": "Как исправить размытые видео TikTok",
+    "tiktok-upload-quality-settings": "Настройки качества загрузки TikTok"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-скачиватель-видео",
@@ -1124,7 +1130,11 @@
     "tiktok-video-no-download-button": "видео-tiktok-без-кнопки-скачивания",
     "download-private-tiktok-videos": "скачать-приватные-видео-tiktok",
     "download-all-tiktok-videos": "скачать-все-видео-tiktok",
-    "is-downloading-tiktok-videos-safe-legal": "безопасно-и-легально-ли-скачивать-видео-tiktok"
+    "is-downloading-tiktok-videos-safe-legal": "безопасно-и-легально-ли-скачивать-видео-tiktok",
+    "how-to-upload-tiktok-in-1080p": "как-загрузить-tiktok-в-1080p",
+    "1080p-vs-4k-tiktok": "1080p-против-4k-для-tiktok",
+    "fix-blurry-tiktok-videos": "как-исправить-размытые-видео-tiktok",
+    "tiktok-upload-quality-settings": "настройки-качества-загрузки-tiktok"
   },
   "home": {
     "features": [

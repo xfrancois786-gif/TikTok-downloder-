@@ -37,7 +37,9 @@
       "open": "開く",
       "language": "言語",
       "searchLanguage": "言語を検索…",
-      "responsibleUse": "責任ある使用"
+      "responsibleUse": "責任ある使用",
+      "relatedPages": "関連ページ",
+      "relatedPagesLead": "同じ質問に答えるページ"
     },
     "footer": {
       "tagline": "TikTok動画、写真、ストーリーをウォーターマークなしでダウンロードする、最速かつ最も安全な方法。100%無料、登録不要。"
@@ -986,7 +988,11 @@
     "tiktok-video-no-download-button": "TikTok 動画 ダウンロードボタンなし",
     "download-private-tiktok-videos": "非公開 TikTok 動画をダウンロード",
     "download-all-tiktok-videos": "すべての TikTok 動画をダウンロード",
-    "is-downloading-tiktok-videos-safe-legal": "TikTok 動画のダウンロードは安全かつ合法ですか？"
+    "is-downloading-tiktok-videos-safe-legal": "TikTok 動画のダウンロードは安全かつ合法ですか？",
+    "how-to-upload-tiktok-in-1080p": "TikTok を 1080p でアップロードする方法",
+    "1080p-vs-4k-tiktok": "TikTok の 1080p と 4K",
+    "fix-blurry-tiktok-videos": "ぼやけた TikTok 動画を修正する方法",
+    "tiktok-upload-quality-settings": "TikTok アップロード品質設定"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-動画-ダウンローダー",
@@ -1124,7 +1130,11 @@
     "tiktok-video-no-download-button": "tiktok-動画-ダウンロードボタンなし",
     "download-private-tiktok-videos": "非公開-tiktok-動画を-ダウンロード",
     "download-all-tiktok-videos": "すべての-tiktok-動画を-ダウンロード",
-    "is-downloading-tiktok-videos-safe-legal": "tiktok-動画の-ダウンロードは-安全かつ-合法ですか"
+    "is-downloading-tiktok-videos-safe-legal": "tiktok-動画の-ダウンロードは-安全かつ-合法ですか",
+    "how-to-upload-tiktok-in-1080p": "tiktok-を-1080p-で-アップロードする-方法",
+    "1080p-vs-4k-tiktok": "tiktok-の-1080p-と-4k",
+    "fix-blurry-tiktok-videos": "ぼやけた-tiktok-動画を-修正する-方法",
+    "tiktok-upload-quality-settings": "tiktok-アップロード品質設定"
   },
   "home": {
     "features": [

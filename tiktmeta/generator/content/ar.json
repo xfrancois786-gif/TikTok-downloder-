@@ -37,7 +37,9 @@
       "open": "فتح",
       "language": "اللغة",
       "searchLanguage": "ابحث عن لغة…",
-      "responsibleUse": "الاستخدام المسؤول"
+      "responsibleUse": "الاستخدام المسؤول",
+      "relatedPages": "صفحات ذات الصلة",
+      "relatedPagesLead": "صفحات تجيب على نفس السؤال"
     },
     "footer": {
       "tagline": "أسرع طريقة وأكثرها أمانًا لتحميل فيديوهات وصور وقصص تيك توك بدون علامة مائية. مجاني بنسبة 100%، بدون تسجيل."
@@ -1162,7 +1164,11 @@
     "tiktok-video-no-download-button": "فيديو تيك توك بدون زر تحميل",
     "download-private-tiktok-videos": "تنزيل فيديوهات تيك توك الخاصة",
     "download-all-tiktok-videos": "تنزيل جميع فيديوهات تيك توك",
-    "is-downloading-tiktok-videos-safe-legal": "هل تنزيل فيديوهات تيك توك آمن وقانوني؟"
+    "is-downloading-tiktok-videos-safe-legal": "هل تنزيل فيديوهات تيك توك آمن وقانوني؟",
+    "how-to-upload-tiktok-in-1080p": "كيفية رفع تيك توك بدقة 1080p",
+    "1080p-vs-4k-tiktok": "1080p مقابل 4K لتيك توك",
+    "fix-blurry-tiktok-videos": "كيفية إصلاح فيديوهات تيك توك الضبابية",
+    "tiktok-upload-quality-settings": "إعدادات جودة رفع تيك توك"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "تحميل-تيك-توك",
@@ -1300,7 +1306,11 @@
     "tiktok-video-no-download-button": "فيديو-تيك-توك-بدون-زر-تحميل",
     "download-private-tiktok-videos": "تنزيل-فيديوهات-تيك-توك-الخاصة",
     "download-all-tiktok-videos": "تنزيل-جميع-فيديوهات-تيك-توك",
-    "is-downloading-tiktok-videos-safe-legal": "هل-تنزيل-فيديوهات-تيك-توك-آمن-وقانوني"
+    "is-downloading-tiktok-videos-safe-legal": "هل-تنزيل-فيديوهات-تيك-توك-آمن-وقانوني",
+    "how-to-upload-tiktok-in-1080p": "كيفية-رفع-تيك-توك-بدقة-1080p",
+    "1080p-vs-4k-tiktok": "1080p-مقابل-4k-لتيك-توك",
+    "fix-blurry-tiktok-videos": "إصلاح-فيديوهات-تيك-توك-الضبابية",
+    "tiktok-upload-quality-settings": "إعدادات-جودة-رفع-تيك-توك"
   },
   "pageSlugs": {
     "how-to-use": "كيفية-الاستخدام",

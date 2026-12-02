@@ -107,6 +107,10 @@ export const BLOG_GROUPS = {
     'download-private-tiktok-videos',
     'download-all-tiktok-videos',
     'is-downloading-tiktok-videos-safe-legal',
+    'how-to-upload-tiktok-in-1080p',
+    '1080p-vs-4k-tiktok',
+    'fix-blurry-tiktok-videos',
+    'tiktok-upload-quality-settings',
   ],
 };
 
@@ -125,6 +129,10 @@ export const SHORT_BLOG_SLUGS = {
   'download-private-tiktok-videos': 'download-private-tiktok-videos',
   'download-all-tiktok-videos': 'download-all-tiktok-videos',
   'is-downloading-tiktok-videos-safe-legal': 'is-downloading-tiktok-videos-safe-legal',
+  'how-to-upload-tiktok-in-1080p': 'how-to-upload-tiktok-in-1080p',
+  '1080p-vs-4k-tiktok': '1080p-vs-4k-tiktok',
+  'fix-blurry-tiktok-videos': 'fix-blurry-tiktok-videos',
+  'tiktok-upload-quality-settings': 'tiktok-upload-quality-settings',
 };
 
 // Pages kept in the sitemap (English only). Legal pages exist on disk but are
@@ -230,6 +238,10 @@ export const BLOG_TO_TOOL_MAP = {
   'how-to-get-more-followers-on-tiktok': 'tiktok-video-downloader',
   'how-to-make-money-on-tiktok': 'tiktok-video-downloader',
   'best-time-to-post-on-tiktok': 'tiktok-video-downloader',
+  'how-to-upload-tiktok-in-1080p': 'tiktok-hd-downloader',
+  '1080p-vs-4k-tiktok': 'tiktok-hd-downloader',
+  'fix-blurry-tiktok-videos': 'tiktok-video-downloader',
+  'tiktok-upload-quality-settings': 'tiktok-hd-downloader',
 };
 
 // Explicit sibling cross-links between pages that answer the same real
@@ -252,4 +264,10 @@ export const RELATED_SIBLINGS = {
   'download-private-tiktok-videos': ['tiktok-private-video-downloader'],
   'download-all-tiktok-videos': ['tiktok-bulk-downloader', 'tiktok-playlist-downloader'],
   'is-downloading-tiktok-videos-safe-legal': ['tiktok-video-downloader'],
+  // Creator/upload-quality posts — PAA: "How to upload TikTok in 1080p?",
+  // "Why is my video not HD on TikTok?", "1080p vs 4K for TikTok?", "How to fix blurry TikToks?"
+  'how-to-upload-tiktok-in-1080p': ['tiktok-hd-downloader', 'tiktok-video-downloader'],
+  '1080p-vs-4k-tiktok': ['tiktok-hd-downloader', 'tiktok-video-downloader'],
+  'fix-blurry-tiktok-videos': ['tiktok-video-downloader', 'tiktok-hd-downloader'],
+  'tiktok-upload-quality-settings': ['tiktok-hd-downloader', 'tiktok-video-downloader'],
 };

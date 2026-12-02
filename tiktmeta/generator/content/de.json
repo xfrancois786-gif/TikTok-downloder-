@@ -37,7 +37,9 @@
       "open": "Öffnen",
       "language": "Sprache",
       "searchLanguage": "Suche eine Sprache…",
-      "responsibleUse": "Verantwortungsvolle Nutzung"
+      "responsibleUse": "Verantwortungsvolle Nutzung",
+      "relatedPages": "Verwandte Seiten",
+      "relatedPagesLead": "Seiten, die dieselbe Frage beantworten"
     },
     "footer": {
       "tagline": "Der schnellste und sicherste Weg, TikTok-Videos, -Fotos und -Stories ohne Wasserzeichen herunterzuladen. 100 % kostenlos, keine Anmeldung."
@@ -1162,7 +1164,11 @@
     "tiktok-video-no-download-button": "TikTok Video ohne Download-Button",
     "download-private-tiktok-videos": "Private TikTok-Videos herunterladen",
     "download-all-tiktok-videos": "Alle TikTok-Videos herunterladen",
-    "is-downloading-tiktok-videos-safe-legal": "Ist das Herunterladen von TikTok-Videos sicher und legal?"
+    "is-downloading-tiktok-videos-safe-legal": "Ist das Herunterladen von TikTok-Videos sicher und legal?",
+    "how-to-upload-tiktok-in-1080p": "Wie man TikTok in 1080p hochlädt",
+    "1080p-vs-4k-tiktok": "1080p vs 4K für TikTok",
+    "fix-blurry-tiktok-videos": "Wie man unscharfe TikTok-Videos behebt",
+    "tiktok-upload-quality-settings": "TikTok-Uploadqualität Einstellungen"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-herunterladen",
@@ -1300,7 +1306,11 @@
     "tiktok-video-no-download-button": "tiktok-video-ohne-download-button",
     "download-private-tiktok-videos": "private-tiktok-videos-herunterladen",
     "download-all-tiktok-videos": "alle-tiktok-videos-herunterladen",
-    "is-downloading-tiktok-videos-safe-legal": "tiktok-videos-herunterladen-sicher-legal"
+    "is-downloading-tiktok-videos-safe-legal": "tiktok-videos-herunterladen-sicher-legal",
+    "how-to-upload-tiktok-in-1080p": "tiktok-in-1080p-hochladen",
+    "1080p-vs-4k-tiktok": "1080p-vs-4k-tiktok",
+    "fix-blurry-tiktok-videos": "unscharfe-tiktok-videos-beheben",
+    "tiktok-upload-quality-settings": "tiktok-uploadqualitaet-einstellungen"
   },
   "pageSlugs": {
     "how-to-use": "anleitung",

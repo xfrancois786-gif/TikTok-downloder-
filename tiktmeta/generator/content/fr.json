@@ -37,7 +37,9 @@
       "open": "Ouvrir",
       "language": "Langue",
       "searchLanguage": "Rechercher une langue…",
-      "responsibleUse": "Utilisation responsable"
+      "responsibleUse": "Utilisation responsable",
+      "relatedPages": "Pages connexes",
+      "relatedPagesLead": "Pages qui répondent à la même question"
     },
     "footer": {
       "tagline": "Le moyen le plus rapide et le plus sûr de télécharger des vidéos, photos et stories TikTok sans filigrane. 100 % gratuit, sans inscription."
@@ -1160,7 +1162,11 @@
     "tiktok-video-no-download-button": "Vidéo TikTok sans bouton de téléchargement",
     "download-private-tiktok-videos": "Télécharger des vidéos TikTok privées",
     "download-all-tiktok-videos": "Télécharger toutes les vidéos TikTok",
-    "is-downloading-tiktok-videos-safe-legal": "Est-il sûr et légal de télécharger des vidéos TikTok ?"
+    "is-downloading-tiktok-videos-safe-legal": "Est-il sûr et légal de télécharger des vidéos TikTok ?",
+    "how-to-upload-tiktok-in-1080p": "Comment téléverser TikTok en 1080p",
+    "1080p-vs-4k-tiktok": "1080p contre 4K pour TikTok",
+    "fix-blurry-tiktok-videos": "Comment corriger les vidéos TikTok floues",
+    "tiktok-upload-quality-settings": "Réglages de qualité de téléversement TikTok"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "telecharger-tiktok",
@@ -1298,7 +1304,11 @@
     "tiktok-video-no-download-button": "tiktok-video-sans-bouton-telechargement",
     "download-private-tiktok-videos": "telecharger-videos-privees-tiktok",
     "download-all-tiktok-videos": "telecharger-toutes-videos-tiktok",
-    "is-downloading-tiktok-videos-safe-legal": "sur-legal-telecharger-tiktok"
+    "is-downloading-tiktok-videos-safe-legal": "sur-legal-telecharger-tiktok",
+    "how-to-upload-tiktok-in-1080p": "comment-televerser-tiktok-1080p",
+    "1080p-vs-4k-tiktok": "1080p-contre-4k-tiktok",
+    "fix-blurry-tiktok-videos": "corriger-videos-floues-tiktok",
+    "tiktok-upload-quality-settings": "reglages-qualite-televersement-tiktok"
   },
   "pageSlugs": {
     "how-to-use": "comment-utiliser",
