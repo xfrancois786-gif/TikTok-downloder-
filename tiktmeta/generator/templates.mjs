@@ -89,6 +89,13 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
     (function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.classList.add('dark');document.documentElement.setAttribute('data-theme','dark');}})();
   </script>
   <style>${MIN_CSS}</style>
+  <style>
+    .comparison-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.95rem}
+    .comparison-table th,.comparison-table td{border:1px solid #333;padding:0.75rem;text-align:left}
+    .comparison-table th{background:#1a1a1a;color:#fff}
+    .comparison-table tr:nth-child(even){background:#141414}
+    .comparison-table td:first-child{font-weight:600}
+  </style>
   ${ld}
 </head>`;
 }
@@ -434,7 +441,12 @@ export function blogPost(locale, post) {
     <p class="post-meta">${bb.by} ${SITE} · ${bb.updated}</p>
     <p class="lead">${esc(intro)}</p>
     ${primaryToolHtml}
-    ${sections.map((s) => `<h2>${esc(s.h)}</h2><p>${esc(s.p)}</p>`).join('\n    ')}
+    ${sections.map((s) => {
+      const tableHtml = s.table
+        ? `<table class="comparison-table"><thead><tr>${s.table.headers.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
+        : `<p>${esc(s.p)}</p>`;
+      return `<h2>${esc(s.h)}</h2>${tableHtml}`;
+    }).join('\n    ')}
     ${faqs.length ? `<h2>${ui.nav.faq}</h2>${faqs.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}` : ''}
     ${relatedPagesHtml(post.slug, 'blog', locale, ui)}
   </article>
