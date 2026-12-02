@@ -74,7 +74,6 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
   <link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
   <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
-  <script src="https://cdn.tailwindcss.com" defer></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -90,6 +89,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
       },
     };
   </script>
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
     (function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.classList.add('dark');document.documentElement.setAttribute('data-theme','dark');}})();
   </script>

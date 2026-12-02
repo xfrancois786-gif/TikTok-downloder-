@@ -25,18 +25,29 @@ async function w(path, content) {
 }
 
 function minifyHtml(html) {
-  return html
-    // Remove HTML comments (but not conditional comments)
+  // Extract script blocks to protect them from minification
+  const scripts = [];
+  const masked = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, function (block) {
+    scripts.push(block);
+    return '__SCRIPT_' + (scripts.length - 1) + '__';
+  });
+  let result = masked
+    // Remove HTML comments
     .replace(/<!--[\s\S]*?-->/g, '')
     // Remove whitespace between tags
     .replace(/>\s*</g, '><')
-    // Collapse internal whitespace (but not inside <pre>, <textarea>, <script>)
+    // Collapse internal whitespace
     .replace(/\s{2,}/g, ' ')
     // Trim lines
     .split('\n')
     .map((l) => l.trim())
     .join('')
     .trim();
+  // Restore script blocks
+  scripts.forEach(function (block, i) {
+    result = result.replace('__SCRIPT_' + i + '__', block);
+  });
+  return result;
 }
 
 async function buildLocale(locale) {

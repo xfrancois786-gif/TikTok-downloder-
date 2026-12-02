@@ -161,10 +161,10 @@ export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown
   var menuClose=document.querySelector('[data-menu-close]');
   var drawer=document.querySelector('[data-menu-drawer]');
   var backdrop=document.querySelector('[data-menu-backdrop]');
-  function closeMenu(){ drawer.classList.remove('open'); if(backdrop)backdrop.hidden=true; }
+  function closeMenu(){ if(!drawer)return; drawer.classList.remove('open'); if(backdrop)backdrop.hidden=true; }
   if(menuBtn&&drawer){ menuBtn.addEventListener('click',function(){ drawer.classList.add('open'); if(backdrop)backdrop.hidden=false; }); }
   if(menuClose&&drawer){ menuClose.addEventListener('click',closeMenu); }
-  if(backdrop){ backdrop.addEventListener('click',closeMenu); }
+  if(backdrop&&drawer){ backdrop.addEventListener('click',closeMenu); }
   if(drawer){ drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',closeMenu); }); }
   window.addEventListener('resize',function(){ if(window.innerWidth>=768){ closeMenu(); } });
 })();`;
