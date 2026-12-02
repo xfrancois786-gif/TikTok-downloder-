@@ -49,7 +49,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev; font-src 'self' https:; frame-ancestors 'self'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev; font-src 'self' https:; base-uri 'self'; form-action 'self';">
   <title>${esc(title)} — ${SITE}</title>
   <meta name="description" content="${esc(metaDesc)}" />
   ${robots}
@@ -74,6 +74,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
   <link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
   <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -89,7 +90,6 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
       },
     };
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
   <script>
     (function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.classList.add('dark');document.documentElement.setAttribute('data-theme','dark');}})();
   </script>
