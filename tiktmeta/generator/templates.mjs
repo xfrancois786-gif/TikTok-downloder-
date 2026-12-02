@@ -218,7 +218,8 @@ function relatedPagesHtml(slug, kind, locale, ui) {
     }
     const p = localizedBlog(locale).find((x) => x.slug === s);
     if (!p) return '';
-    return `<a class="card post-card" href="${lp(locale, '/blog/' + p.urlSlug)}"><h3>${esc(p.title)}</h3></a>`;
+    const pLink = ROOT_LEVEL_BLOG_SLUGS.includes(p.slug) ? lp(locale, '/' + p.urlSlug) : lp(locale, '/blog/' + p.urlSlug);
+    return `<a class="card post-card" href="${pLink}"><h3>${esc(p.title)}</h3></a>`;
   }).join('');
   return `<section class="section"><h2>${esc(title)}</h2><p class="lead">${ui.common.relatedPagesLead || 'Pages that answer the same question'}</p><div class="grid ${kind === 'tool' ? 'tool-grid' : 'post-grid'}">${items}</div></section>`;
 }
@@ -390,7 +391,8 @@ export function toolPage(locale, tool) {
     <div class="grid post-grid">${(RELATED_GUIDES[tool.category] || []).slice(0, 2).map((blogSlug) => {
       const post = localizedBlog(locale).find((p) => p.urlSlug === blogSlug);
       if (!post) return '';
-      return `<a class="card post-card" href="${lp(locale, '/blog/' + post.urlSlug)}"><h3>${esc(post.title)}</h3></a>`;
+      const postLink = ROOT_LEVEL_BLOG_SLUGS.includes(post.slug) ? lp(locale, '/' + post.urlSlug) : lp(locale, '/blog/' + post.urlSlug);
+      return `<a class="card post-card" href="${postLink}"><h3>${esc(post.title)}</h3></a>`;
     }).join('')}</div>
   </section>
   ${relatedPagesHtml(tool.slug, 'tool', locale, ui)}
@@ -447,14 +449,15 @@ export function blogIndex(locale) {
   const c = getContent(locale);
   const ui = c.ui;
   const blog = localizedBlog(locale);
+  const postUrl = (p) => ROOT_LEVEL_BLOG_SLUGS.includes(p.slug) ? lp(locale, '/' + p.urlSlug) : lp(locale, '/blog/' + p.urlSlug);
   const ld = [
     crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.blog, route: '/blog' }]),
-    { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: blog.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.title, url: DOMAIN + lp(locale, '/blog/' + p.urlSlug) })) },
+    { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: blog.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.title, url: DOMAIN + postUrl(p) })) },
   ];
   const body = `
   <section class="section"><h1>${ui.nav.blog}</h1><p class="lead">${ui.common.otherToolsLead}</p></section>
   ${[...new Set(blog.map((p) => p.category))].map((cat) => `<section class="section"><h2>${cat.replace(/-/g, ' ').replace(/\b\w/g, (m) => m.toUpperCase())}</h2>
-    <div class="grid post-grid">${blog.filter((p) => p.category === cat).map((p) => `<a class="card post-card" href="${lp(locale, '/blog/' + p.urlSlug)}"><h3>${esc(p.title)}</h3></a>`).join('')}</div></section>`).join('\n  ')}`;
+    <div class="grid post-grid">${blog.filter((p) => p.category === cat).map((p) => `<a class="card post-card" href="${postUrl(p)}"><h3>${esc(p.title)}</h3></a>`).join('')}</div></section>`).join('\n  ')}`;
   return shell({ title: ui.nav.blog, description: ui.common.otherToolsLead, locale, makeUrl: () => '/blog', jsonLd: ld, body, script: false });
 }
 
