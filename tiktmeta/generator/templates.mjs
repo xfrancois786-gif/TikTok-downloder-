@@ -33,6 +33,8 @@ function crumbLd(locale, trail) {
 
 function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   const canonical = DOMAIN + makeUrl(locale);
+  // Short meta description for HTML tags (Google truncates at ~155-160 chars)
+  const metaDesc = description.length > 155 ? description.slice(0, 152) + '...' : description;
   const hreflangs = LOCALES.map(
     (l) => `<link rel="alternate" hreflang="${l.code}" href="${DOMAIN + makeUrl(l.code)}" />`
   ).join('\n    ');
@@ -49,7 +51,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev; font-src 'self' https:; frame-ancestors 'self'; base-uri 'self'; form-action 'self';">
   <title>${esc(title)} — ${SITE}</title>
-  <meta name="description" content="${esc(description)}" />
+  <meta name="description" content="${esc(metaDesc)}" />
   ${robots}
   <meta name="author" content="${SITE}" />
   <link rel="canonical" href="${canonical}" />
@@ -57,7 +59,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   ${xDefault}
   <meta property="og:site_name" content="${SITE}" />
   <meta property="og:title" content="${esc(title)}" />
-  <meta property="og:description" content="${esc(description)}" />
+  <meta property="og:description" content="${esc(metaDesc)}" />
   <meta property="og:url" content="${canonical}" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="${DOMAIN}/assets/img/og-image.jpg" />
@@ -65,7 +67,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(title)}" />
-  <meta name="twitter:description" content="${esc(description)}" />
+  <meta name="twitter:description" content="${esc(metaDesc)}" />
   <meta name="twitter:image" content="${DOMAIN}/assets/img/og-image.jpg" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="manifest" href="/manifest.json" />
