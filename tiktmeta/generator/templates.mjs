@@ -72,10 +72,11 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
+  <link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
   <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    window.tailwind = window.tailwind || {};
-    window.tailwind.config = {
+    tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
@@ -241,7 +242,6 @@ function shell({ title, description, locale, makeUrl, jsonLd, body, script = tru
   <script>window.TIKTMETA_API="https://tiktmeta-api.xfrancois786.workers.dev";</script>
   <script src="/assets/js/main.js?v=${ASSET_V}" defer></script>
   ${script ? '<script src="/assets/js/downloader.js?v=' + ASSET_V + '" defer></script>' : ''}
-  <script src="https://cdn.tailwindcss.com" defer></script>
 </body>
 </html>`;
 }
