@@ -111,6 +111,11 @@ export const BLOG_GROUPS = {
     '1080p-vs-4k-tiktok',
     'fix-blurry-tiktok-videos',
     'tiktok-upload-quality-settings',
+    'top-10-tiktok-downloaders-2026',
+    'tiktmeta-vs-snaptik',
+    'tiktmeta-vs-ssstik',
+    'tiktmeta-vs-savefrom',
+    'browser-vs-apk-tiktok-downloader',
   ],
 };
 
@@ -133,6 +138,11 @@ export const SHORT_BLOG_SLUGS = {
   '1080p-vs-4k-tiktok': '1080p-vs-4k-tiktok',
   'fix-blurry-tiktok-videos': 'fix-blurry-tiktok-videos',
   'tiktok-upload-quality-settings': 'tiktok-upload-quality-settings',
+  'top-10-tiktok-downloaders-2026': 'top-10-tiktok-downloaders',
+  'tiktmeta-vs-snaptik': 'tiktmeta-vs-snaptik',
+  'tiktmeta-vs-ssstik': 'tiktmeta-vs-ssstik',
+  'tiktmeta-vs-savefrom': 'tiktmeta-vs-savefrom',
+  'browser-vs-apk-tiktok-downloader': 'browser-vs-apk-tiktok',
 };
 
 // Pages kept in the sitemap (English only). Legal pages exist on disk but are
@@ -242,6 +252,11 @@ export const BLOG_TO_TOOL_MAP = {
   '1080p-vs-4k-tiktok': 'tiktok-hd-downloader',
   'fix-blurry-tiktok-videos': 'tiktok-video-downloader',
   'tiktok-upload-quality-settings': 'tiktok-hd-downloader',
+  'top-10-tiktok-downloaders-2026': 'tiktok-video-downloader',
+  'tiktmeta-vs-snaptik': 'tiktok-video-downloader',
+  'tiktmeta-vs-ssstik': 'tiktok-video-downloader',
+  'tiktmeta-vs-savefrom': 'tiktok-video-downloader',
+  'browser-vs-apk-tiktok-downloader': 'tiktok-video-downloader-apk',
 };
 
 // Explicit sibling cross-links between pages that answer the same real
@@ -270,4 +285,15 @@ export const RELATED_SIBLINGS = {
   '1080p-vs-4k-tiktok': ['tiktok-hd-downloader', 'tiktok-video-downloader'],
   'fix-blurry-tiktok-videos': ['tiktok-video-downloader', 'tiktok-hd-downloader'],
   'tiktok-upload-quality-settings': ['tiktok-hd-downloader', 'tiktok-video-downloader'],
+  // Competitor comparison posts — PAA/PASF: "TikTok video downloader without watermark APK",
+  // "TikTok video downloader with watermark", "best tiktok downloader", "top tiktok downloader"
+  'top-10-tiktok-downloaders-2026': ['tiktok-video-downloader', 'tiktok-hd-downloader'],
+  'tiktmeta-vs-snaptik': ['tiktok-video-downloader'],
+  'tiktmeta-vs-ssstik': ['tiktok-video-downloader'],
+  'tiktmeta-vs-savefrom': ['tiktok-video-downloader'],
+  'browser-vs-apk-tiktok-downloader': ['tiktok-video-downloader-apk', 'tiktok-video-downloader'],
+  // Tool → comparison cross-links
+  'tiktok-video-downloader': ['top-10-tiktok-downloaders-2026', 'tiktmeta-vs-snaptik', 'tiktmeta-vs-ssstik', 'tiktmeta-vs-savefrom'],
+  'tiktok-hd-downloader': ['top-10-tiktok-downloaders-2026'],
+  'tiktok-video-downloader-apk': ['browser-vs-apk-tiktok-downloader'],
 };

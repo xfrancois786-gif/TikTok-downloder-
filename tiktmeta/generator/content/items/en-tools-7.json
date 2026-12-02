@@ -190,7 +190,9 @@
       "faqs": [
         ["Do you provide APK files?", "No. This page explains APK considerations and does not distribute APK files."],
         ["Is an APK safer than the browser tool?", "Generally no. The browser-based downloader runs in a sandboxed tab with no app permissions, while a sideloaded APK can run in the background and request broad device access."],
-        ["Will an APK keep working?", "Not automatically. APKs need manual updates when TikTok changes its platform, while the browser tool updates server-side and keeps working without action from you."]
+        ["Will an APK keep working?", "Not automatically. APKs need manual updates when TikTok changes its platform, while the browser tool updates server-side and keeps working without action from you."],
+        ["How do I verify an APK source?", "Stick to reputable repositories (Google Play, official developer sites), check the file hash if listed, scan the APK before installing, and review requested permissions. Sideloading bypasses Google Play Protect, so treat unknown sources as high-risk."],
+        ["Can APKs download private TikTok videos?", "No. APKs face the same platform limits as browser tools — public videos only. Private, deleted, or restricted videos cannot be saved by any third-party app."]
       ]
     },
     "no-watermark-tiktok-apk": {
@@ -222,7 +224,9 @@
       "faqs": [
         ["Can I get watermark-free video without an APK?", "Yes. The browser-based no-watermark downloader delivers the same clean MP4 with no installation required."],
         ["Are watermark APKs safe?", "Not necessarily. Sideloaded APKs are not Play Store-vetted and can request broad permissions. The browser tool is the lower-risk option."],
-        ["Is the quality the same?", "Yes. Both the browser tool and a trustworthy APK fetch the same public original file, so the quality is identical."]
+        ["Is the quality the same?", "Yes. Both the browser tool and a trustworthy APK fetch the same public original file, so the quality is identical."],
+        ["Should I verify APK file hashes?", "Yes. If an APK repository lists a file hash (SHA-256 or similar), compare it after download to confirm the file hasn't been tampered with. Scan the APK with a security tool before installing."],
+        ["Do APKs need Google Play Protect?", "Sideloaded APKs bypass Google Play Protect by default. You must manually enable 'Install unknown apps' for the source, which removes a layer of security review."]
       ]
     }
   },
