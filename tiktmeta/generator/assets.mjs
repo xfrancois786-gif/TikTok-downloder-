@@ -133,6 +133,24 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .tm-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;font-size:1rem;cursor:pointer;transition:background-color 0.2s,border-color 0.2s,color 0.2s}
 .tm-btn:hover{background:var(--bg);border-color:var(--brand);color:var(--text)}
 .tm-lang-btn{position:relative;display:inline-flex;align-items:center}
+/* Essential Tailwind utilities for above-the-fold (no CDN render-block) */
+.flex{display:flex}.items-center{align-items:center}.justify-between{justify-content:space-between}.block{display:block}.hidden{display:none}.grid{display:grid}.flex-1{flex:1 1 0%}
+.relative{position:relative}.absolute{position:absolute}.top-full{top:100%}.left-0{left:0}.right-0{right:0}.z-50{z-index:50}
+.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.p-3{padding:0.75rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}
+.px-4{padding-left:1rem;padding-right:1rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.mt-1{margin-top:0.25rem}
+.h-16{height:4rem}.w-5{width:1.25rem}.h-5{height:1.25rem}.w-4{width:1rem}.h-4{height:1rem}
+.w-56{width:14rem}.w-72{width:18rem}.min-w-0{min-width:0}.min-w-\[24px\]{min-width:24px}
+.text-sm{font-size:0.875rem}.text-xl{font-size:1.25rem}.font-bold{font-weight:700}.font-medium{font-weight:500}
+.text-white{color:#fff}.text-gray-400{color:#9ca3af}.text-gray-500{color:#6b7280}
+.bg-gray-800{background-color:#1f2937}.bg-gray-900\/95{background-color:rgba(15,23,42,0.95)}
+.border{border-width:1px}.border-gray-700{border-color:#374151}.border-transparent{border-color:transparent}
+.rounded-md{border-radius:0.375rem}.rounded-lg{border-radius:0.5rem}
+.shadow-2xl{box-shadow:0 25px 50px -12px rgba(0,0,0,0.25)}.overflow-hidden{overflow:hidden}
+.list-none{list-style:none}.cursor-pointer{cursor:pointer}.truncate{overflow-hidden;text-overflow:ellipsis;white-space:nowrap}
+.transition-colors{transition-property:color,background-color,border-color,text-decoration-color;transition-timing-function:cubic-bezier(0.4,0,0.2,1);transition-duration:0.15s}
+.hover\:bg-gray-700:hover{background-color:#374151}.hover\:bg-gray-800:hover{background-color:#1f2937}
+.hover\:text-white:hover{color:#fff}
+.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
 `;
 
 export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown close.
