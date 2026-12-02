@@ -609,6 +609,30 @@ const REDIRECT_MAP = new Map([
     ["/ru/pages/cookie-policy", { destination: "/ru/политика-cookie", status: 301 }]
 ]);
 
+const CSP =
+  "default-src 'self'; " +
+  "script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; " +
+  "style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; " +
+  "img-src 'self' data: https:; " +
+  "connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev; " +
+  "font-src 'self' https:; " +
+  "frame-ancestors 'self'; " +
+  "base-uri 'self'; " +
+  "form-action 'self';";
+
+function withSecurityHeaders(response) {
+  const headers = new Headers(response.headers);
+  headers.set('Content-Security-Policy', CSP);
+  headers.set('X-Content-Type-Options', 'nosniff');
+  headers.set('X-Frame-Options', 'SAMEORIGIN');
+  headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
 export default {
   async fetch(request, env) {
     // Extract path from request URL, handling non-ASCII characters
@@ -636,14 +660,14 @@ export default {
       REDIRECT_MAP.get(normPath);
     if (redirect) {
       const destUrl = new URL(redirect.destination, 'https://' + new URL(urlStr).host);
-      return Response.redirect(destUrl.toString(), redirect.status);
+      return withSecurityHeaders(Response.redirect(destUrl.toString(), redirect.status));
     }
 
     // Try to serve the static asset
     try {
-      return await env.ASSETS.fetch(request);
+      return withSecurityHeaders(await env.ASSETS.fetch(request));
     } catch {
-      return new Response('Not Found', { status: 404 });
+      return withSecurityHeaders(new Response('Not Found', { status: 404 }));
     }
   },
 };

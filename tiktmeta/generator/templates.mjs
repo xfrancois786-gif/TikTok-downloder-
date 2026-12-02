@@ -47,6 +47,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev; font-src 'self' https:; frame-ancestors 'self'; base-uri 'self'; form-action 'self';">
   <title>${esc(title)} — ${SITE}</title>
   <meta name="description" content="${esc(description)}" />
   ${robots}
