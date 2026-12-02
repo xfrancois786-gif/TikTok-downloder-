@@ -18,6 +18,11 @@ const SLUGS = {
     'tiktok-no-watermark-downloader',
     'tiktok-watermark-remover',
     'tiktok-playlist-downloader',
+    'free-tiktok-downloader',
+    'online-tiktok-downloader',
+    'tiktok-downloader-with-watermark',
+    'hd-tiktok-downloader-watermark',
+    'tiktok-username-video-downloader',
   ],
   converter: [
     'tiktok-to-mp4',
@@ -42,6 +47,8 @@ const SLUGS = {
     'tiktok-on-iphone',
     'tiktok-on-android',
     'tiktok-on-pc',
+    'tiktok-video-downloader-apk',
+    'no-watermark-tiktok-apk',
   ],
   pro: [
     'tiktok-downloader-app',
@@ -57,6 +64,11 @@ export const SHORT_SLUGS = {
   'tiktok-no-watermark-downloader': 'tiktok-no-watermark',
   'tiktok-watermark-remover': 'watermark-remover',
   'tiktok-playlist-downloader': 'tiktok-playlist',
+  'free-tiktok-downloader': 'free-tiktok-downloader',
+  'online-tiktok-downloader': 'online-tiktok-downloader',
+  'tiktok-downloader-with-watermark': 'tiktok-downloader-with-watermark',
+  'hd-tiktok-downloader-watermark': 'hd-tiktok-downloader-watermark',
+  'tiktok-username-video-downloader': 'tiktok-username-video-downloader',
   'tiktok-to-mp4': 'tiktok-to-mp4',
   'tiktok-to-mp3': 'tiktok-to-mp3',
   'tiktok-to-gif': 'tiktok-to-gif',
@@ -72,6 +84,8 @@ export const SHORT_SLUGS = {
   'tiktok-on-android': 'tiktok-android',
   'tiktok-on-pc': 'tiktok-pc',
   'tiktok-downloader-app': 'tiktok-app',
+  'tiktok-video-downloader-apk': 'tiktok-apk',
+  'no-watermark-tiktok-apk': 'no-watermark-apk',
 };
 
 // Unique informational blog posts that do NOT overlap with tool-page intent.
@@ -81,12 +95,18 @@ export const BLOG_GROUPS = {
     'how-to-download-tiktok-live-photos',
     'how-to-save-tiktok-without-posting',
     'how-to-download-your-own-tiktok-videos',
+    'how-to-download-tiktok-videos',
   ],
   guides: [
     'how-to-get-more-views-on-tiktok',
     'how-to-get-more-followers-on-tiktok',
     'how-to-make-money-on-tiktok',
     'best-time-to-post-on-tiktok',
+    'save-tiktok-to-gallery',
+    'tiktok-video-no-download-button',
+    'download-private-tiktok-videos',
+    'download-all-tiktok-videos',
+    'is-downloading-tiktok-videos-safe-legal',
   ],
 };
 
@@ -95,10 +115,16 @@ export const SHORT_BLOG_SLUGS = {
   'how-to-download-tiktok-live-photos': 'tiktok-live-photos',
   'how-to-save-tiktok-without-posting': 'save-tiktok-without-posting',
   'how-to-download-your-own-tiktok-videos': 'download-own-tiktok-videos',
+  'how-to-download-tiktok-videos': 'how-to-download-tiktok-videos',
   'how-to-get-more-views-on-tiktok': 'get-more-views-tiktok',
   'how-to-get-more-followers-on-tiktok': 'get-more-followers-tiktok',
   'how-to-make-money-on-tiktok': 'make-money-tiktok',
   'best-time-to-post-on-tiktok': 'best-time-to-post-tiktok',
+  'save-tiktok-to-gallery': 'save-tiktok-to-gallery',
+  'tiktok-video-no-download-button': 'tiktok-video-no-download-button',
+  'download-private-tiktok-videos': 'download-private-tiktok-videos',
+  'download-all-tiktok-videos': 'download-all-tiktok-videos',
+  'is-downloading-tiktok-videos-safe-legal': 'is-downloading-tiktok-videos-safe-legal',
 };
 
 // Pages kept in the sitemap (English only). Legal pages exist on disk but are

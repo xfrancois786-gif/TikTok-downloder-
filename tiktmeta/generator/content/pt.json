@@ -1094,7 +1094,14 @@
     "tiktok-money-calculator": "Calculadora de Dinheiro do TikTok",
     "tiktok-video-quality-checker": "Verificador de Qualidade de Vídeo do TikTok",
     "tiktok-video-compressor": "Compressor de Vídeo do TikTok",
-    "tiktok-hashtag-analyzer": "Analisador de Hashtags do TikTok"
+    "tiktok-hashtag-analyzer": "Analisador de Hashtags do TikTok",
+    "free-tiktok-downloader": "Baixador de TikTok grátis",
+    "online-tiktok-downloader": "Baixador de TikTok online",
+    "tiktok-downloader-with-watermark": "Baixador de TikTok com marca d'água",
+    "hd-tiktok-downloader-watermark": "Baixador de TikTok HD com marca d'água",
+    "tiktok-username-video-downloader": "Baixador de vídeos do TikTok por usuário",
+    "tiktok-video-downloader-apk": "Baixador de vídeos do TikTok APK",
+    "no-watermark-tiktok-apk": "TikTok sem marca d'água APK"
   },
   "blogTitles": {
     "how-to-download-tiktok-without-watermark": "Como Baixar TikTok Sem Marca d'Água",
@@ -1148,7 +1155,13 @@
     "how-to-use-downloaded-tiktok-for-business": "Como Usar TikTok Baixado nos Negócios",
     "does-tiktok-notify-when-you-download": "O TikTok Notifica Quando Você Baixa?",
     "how-to-download-tiktok-without-watermark-on-iphone": "Como Baixar TikTok Sem Marca d'Água no iPhone",
-    "tiktok-video-quality-settings": "Configurações de Qualidade de Vídeo do TikTok"
+    "tiktok-video-quality-settings": "Configurações de Qualidade de Vídeo do TikTok",
+    "how-to-download-tiktok-videos": "Como baixar vídeos do TikTok",
+    "save-tiktok-to-gallery": "Salvar TikTok na galeria",
+    "tiktok-video-no-download-button": "Vídeo do TikTok sem botão de download",
+    "download-private-tiktok-videos": "Baixar vídeos privados do TikTok",
+    "download-all-tiktok-videos": "Baixar todos os vídeos do TikTok",
+    "is-downloading-tiktok-videos-safe-legal": "É seguro e legal baixar vídeos do TikTok?"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "baixar-tiktok",
@@ -1218,7 +1231,14 @@
     "tiktok-money-calculator": "calculadora-ganhos-tiktok",
     "tiktok-video-quality-checker": "qualidade-video-tiktok",
     "tiktok-video-compressor": "compressor-video-tiktok",
-    "tiktok-hashtag-analyzer": "analisador-hashtags-tiktok"
+    "tiktok-hashtag-analyzer": "analisador-hashtags-tiktok",
+    "free-tiktok-downloader": "baixar-tiktok-gratis",
+    "online-tiktok-downloader": "baixar-tiktok-online",
+    "tiktok-downloader-with-watermark": "baixar-tiktok-marca-agua",
+    "hd-tiktok-downloader-watermark": "baixar-tiktok-hd-marca",
+    "tiktok-username-video-downloader": "baixar-tiktok-usuario",
+    "tiktok-video-downloader-apk": "baixar-tiktok-apk",
+    "no-watermark-tiktok-apk": "tiktok-sem-marca-apk"
   },
   "blogSlugs": {
     "how-to-download-tiktok-without-watermark": "baixar-tiktok-sem-marca-dagua",
@@ -1272,7 +1292,13 @@
     "how-to-use-downloaded-tiktok-for-business": "como-usar-tiktok-baixado-nos-negocios",
     "does-tiktok-notify-when-you-download": "o-tiktok-notifica-quando-voce-baixa",
     "how-to-download-tiktok-without-watermark-on-iphone": "baixar-tiktok-sem-marca-dagua-no-iphone",
-    "tiktok-video-quality-settings": "configuracoes-qualidade-video-tiktok"
+    "tiktok-video-quality-settings": "configuracoes-qualidade-video-tiktok",
+    "how-to-download-tiktok-videos": "como-baixar-videos-tiktok",
+    "save-tiktok-to-gallery": "salvar-tiktok-galeria",
+    "tiktok-video-no-download-button": "tiktok-video-sem-botao-download",
+    "download-private-tiktok-videos": "baixar-videos-privados-tiktok",
+    "download-all-tiktok-videos": "baixar-todos-videos-tiktok",
+    "is-downloading-tiktok-videos-safe-legal": "seguro-legal-baixar-tiktok"
   },
   "pageSlugs": {
     "how-to-use": "como-usar",

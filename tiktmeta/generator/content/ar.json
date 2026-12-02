@@ -1094,7 +1094,14 @@
     "tiktok-money-calculator": "حاسبة أرباح تيك توك",
     "tiktok-video-quality-checker": "مدقق جودة فيديوهات تيك توك",
     "tiktok-video-compressor": "ضاغط فيديوهات تيك توك",
-    "tiktok-hashtag-analyzer": "محلل هاشتاجات تيك توك"
+    "tiktok-hashtag-analyzer": "محلل هاشتاجات تيك توك",
+    "free-tiktok-downloader": "برنامج تنزيل تيك توك مجاني",
+    "online-tiktok-downloader": "برنامج تنزيل تيك توك عبر الإنترنت",
+    "tiktok-downloader-with-watermark": "برنامج تنزيل تيك توك مع علامة مائية",
+    "hd-tiktok-downloader-watermark": "برنامج تنزيل تيك توك بدقة عالية مع علامة مائية",
+    "tiktok-username-video-downloader": "برنامج تنزيل فيديوهات تيك توك باسم المستخدم",
+    "tiktok-video-downloader-apk": "برنامج تنزيل فيديوهات تيك توك APK",
+    "no-watermark-tiktok-apk": "تيك توك بدون علامة مائية APK"
   },
   "blogTitles": {
     "how-to-download-tiktok-without-watermark": "كيفية تحميل تيك توك بدون علامة مائية",
@@ -1149,7 +1156,13 @@
     "how-to-use-downloaded-tiktok-for-business": "كيفية استخدام فيديوهات تيك توك المحمّلة للأعمال",
     "does-tiktok-notify-when-you-download": "هل يخطرك تيك توك عند التحميل؟",
     "how-to-download-tiktok-without-watermark-on-iphone": "كيفية تحميل تيك توك بدون علامة مائية على iPhone",
-    "tiktok-video-quality-settings": "إعدادات جودة فيديو تيك توك"
+    "tiktok-video-quality-settings": "إعدادات جودة فيديو تيك توك",
+    "how-to-download-tiktok-videos": "كيفية تنزيل فيديوهات تيك توك",
+    "save-tiktok-to-gallery": "حفظ تيك توك في المعرض",
+    "tiktok-video-no-download-button": "فيديو تيك توك بدون زر تحميل",
+    "download-private-tiktok-videos": "تنزيل فيديوهات تيك توك الخاصة",
+    "download-all-tiktok-videos": "تنزيل جميع فيديوهات تيك توك",
+    "is-downloading-tiktok-videos-safe-legal": "هل تنزيل فيديوهات تيك توك آمن وقانوني؟"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "تحميل-تيك-توك",
@@ -1209,7 +1222,7 @@
     "tiktok-on-pc": "تيك-توك-حاسوب",
     "tiktok-on-mac": "تحميل-تيك-توك-ماك",
     "tiktok-on-chromebook": "تحميل-تيك-توك-كرومبوك",
-    "tiktok-on-ipad": "تحميل-تيك-توك-آي باد",
+    "tiktok-on-ipad": "تحميل-تيك-توك-آي-باد",
     "tiktok-on-linux": "تحميل-تيك-توك-لينكس",
     "tiktok-downloader-app": "تطبيق-تيك-توك",
     "tiktok-downloader-api": "تحميل-تيك-توك-واجهة-برمجة",
@@ -1219,7 +1232,14 @@
     "tiktok-money-calculator": "حاسبة-الأرباح-تيك-توك",
     "tiktok-video-quality-checker": "جودة-فيديو-تيك-توك",
     "tiktok-video-compressor": "ضاغط-فيديو-تيك-توك",
-    "tiktok-hashtag-analyzer": "محلل-هاشتاجات-تيك-توك"
+    "tiktok-hashtag-analyzer": "محلل-هاشتاجات-تيك-توك",
+    "free-tiktok-downloader": "تنزيل-تيك-توك-مجاني",
+    "online-tiktok-downloader": "تنزيل-تيك-توك-أونلاين",
+    "tiktok-downloader-with-watermark": "تنزيل-تيك-توك-مع-علامة-مائية",
+    "hd-tiktok-downloader-watermark": "تنزيل-تيك-توك-إتش-دي-مع-علامة-مائية",
+    "tiktok-username-video-downloader": "تنزيل-فيديوهات-تيك-توك-باسم-المستخدم",
+    "tiktok-video-downloader-apk": "تنزيل-فيديوهات-تيك-توك-apk",
+    "no-watermark-tiktok-apk": "تيك-توك-بدون-علامة-مائية-apk"
   },
   "blogSlugs": {
     "how-to-download-tiktok-without-watermark": "تحميل-تيك-توك-بدون-علامة-مائية",
@@ -1274,7 +1294,13 @@
     "how-to-use-downloaded-tiktok-for-business": "كيفية-استخدام-فيديوهات-تيك-توك-للأعمال",
     "does-tiktok-notify-when-you-download": "هل-تيك-توك-يُخطر-عند-التحميل",
     "how-to-download-tiktok-without-watermark-on-iphone": "تحميل-تيك-توك-بدون-علامة-مائية-على-آيفون",
-    "tiktok-video-quality-settings": "إعدادات-جودة-فيديو-تيك-توك"
+    "tiktok-video-quality-settings": "إعدادات-جودة-فيديو-تيك-توك",
+    "how-to-download-tiktok-videos": "كيفية-تنزيل-فيديوهات-تيك-توك",
+    "save-tiktok-to-gallery": "حفظ-تيك-توك-في-المعرض",
+    "tiktok-video-no-download-button": "فيديو-تيك-توك-بدون-زر-تحميل",
+    "download-private-tiktok-videos": "تنزيل-فيديوهات-تيك-توك-الخاصة",
+    "download-all-tiktok-videos": "تنزيل-جميع-فيديوهات-تيك-توك",
+    "is-downloading-tiktok-videos-safe-legal": "هل-تنزيل-فيديوهات-تيك-توك-آمن-وقانوني"
   },
   "pageSlugs": {
     "how-to-use": "كيفية-الاستخدام",

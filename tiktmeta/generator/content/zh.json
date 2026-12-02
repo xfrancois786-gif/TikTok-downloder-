@@ -921,7 +921,14 @@
     "tiktok-follower-counter": "TikTok 粉丝计数器",
     "tiktok-money-calculator": "TikTok 收入计算器",
     "tiktok-video-quality-checker": "TikTok 视频画质检查器",
-    "tiktok-video-compressor": "TikTok 视频压缩器"
+    "tiktok-video-compressor": "TikTok 视频压缩器",
+    "free-tiktok-downloader": "免费 TikTok 下载器",
+    "online-tiktok-downloader": "在线 TikTok 下载器",
+    "tiktok-downloader-with-watermark": "带水印的 TikTok 下载器",
+    "hd-tiktok-downloader-watermark": "高清 TikTok 下载器 带水印",
+    "tiktok-username-video-downloader": "按用户名下载 TikTok 视频",
+    "tiktok-video-downloader-apk": "TikTok 视频下载器 APK",
+    "no-watermark-tiktok-apk": "无水印 TikTok APK"
   },
   "blogTitles": {
     "how-to-download-tiktok-without-watermark": "如何无水印下载 TikTok",
@@ -973,7 +980,13 @@
     "how-to-use-downloaded-tiktok-for-school": "如何将下载的 TikTok 用于学校",
     "how-to-use-downloaded-tiktok-for-business": "如何将下载的 TikTok 用于商业",
     "does-tiktok-notify-when-you-download": "下载时 TikTok 会通知吗",
-    "how-to-download-tiktok-without-watermark-on-iphone": "如何在 iPhone 上无水印下载 TikTok"
+    "how-to-download-tiktok-without-watermark-on-iphone": "如何在 iPhone 上无水印下载 TikTok",
+    "how-to-download-tiktok-videos": "如何下载 TikTok 视频",
+    "save-tiktok-to-gallery": "将 TikTok 保存到相册",
+    "tiktok-video-no-download-button": "TikTok 视频无下载按钮",
+    "download-private-tiktok-videos": "下载私人 TikTok 视频",
+    "download-all-tiktok-videos": "下载所有 TikTok 视频",
+    "is-downloading-tiktok-videos-safe-legal": "下载 TikTok 视频是否安全合法？"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-视频-下载器",
@@ -1036,7 +1049,14 @@
     "tiktok-money-calculator": "tiktok-收入-计算器",
     "tiktok-video-quality-checker": "tiktok-视频画质-检查器",
     "tiktok-video-compressor": "tiktok-视频-压缩器",
-    "tiktok-hashtag-analyzer": "tiktok-标签-分析器"
+    "tiktok-hashtag-analyzer": "tiktok-标签-分析器",
+    "free-tiktok-downloader": "免费-tiktok-下载器",
+    "online-tiktok-downloader": "在线-tiktok-下载器",
+    "tiktok-downloader-with-watermark": "带水印的-tiktok-下载器",
+    "hd-tiktok-downloader-watermark": "高清-tiktok-下载器-带水印",
+    "tiktok-username-video-downloader": "按用户名-下载-tiktok-视频",
+    "tiktok-video-downloader-apk": "tiktok-视频-下载器-apk",
+    "no-watermark-tiktok-apk": "无水印-tiktok-apk"
   },
   "blogSlugs": {
     "how-to-download-tiktok-without-watermark": "如何无水印下载-tiktok",
@@ -1089,7 +1109,13 @@
     "how-to-use-downloaded-tiktok-for-school": "如何将-下载的-tiktok-用于-学校",
     "how-to-use-downloaded-tiktok-for-business": "如何将-下载的-tiktok-用于-商业",
     "does-tiktok-notify-when-you-download": "下载时-tiktok-会通知吗",
-    "how-to-download-tiktok-without-watermark-on-iphone": "如何在-iphone-上-无水印下载-tiktok"
+    "how-to-download-tiktok-without-watermark-on-iphone": "如何在-iphone-上-无水印下载-tiktok",
+    "how-to-download-tiktok-videos": "如何-下载-tiktok-视频",
+    "save-tiktok-to-gallery": "将-tiktok-保存到-相册",
+    "tiktok-video-no-download-button": "tiktok-视频-无-下载-按钮",
+    "download-private-tiktok-videos": "下载-私人-tiktok-视频",
+    "download-all-tiktok-videos": "下载-所有-tiktok-视频",
+    "is-downloading-tiktok-videos-safe-legal": "下载-tiktok-视频是否-安全-合法"
   },
   "pageSlugs": {
     "how-to-use": "如何使用",

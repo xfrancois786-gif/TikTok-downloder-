@@ -921,7 +921,14 @@
     "tiktok-follower-counter": "TikTokフォロワー カウンター",
     "tiktok-money-calculator": "TikTok収益計算ツール",
     "tiktok-video-quality-checker": "TikTok動画品質 チェッカー",
-    "tiktok-video-compressor": "TikTok動画 圧縮ツール"
+    "tiktok-video-compressor": "TikTok動画 圧縮ツール",
+    "free-tiktok-downloader": "無料 TikTok ダウンローダー",
+    "online-tiktok-downloader": "オンライン TikTok ダウンローダー",
+    "tiktok-downloader-with-watermark": "ウォーターマーク付き TikTok ダウンローダー",
+    "hd-tiktok-downloader-watermark": "HD TikTok ダウンローダー ウォーターマーク付き",
+    "tiktok-username-video-downloader": "ユーザー名で TikTok 動画をダウンロード",
+    "tiktok-video-downloader-apk": "TikTok 動画ダウンローダー APK",
+    "no-watermark-tiktok-apk": "無ウォーターマーク TikTok APK"
   },
   "blogTitles": {
     "how-to-download-tiktok-without-watermark": "ウォーターマークなしでTikTokをダウンロードする方法",
@@ -973,7 +980,13 @@
     "how-to-use-downloaded-tiktok-for-school": "ダウンロードしたTikTokを学校で使用する方法",
     "how-to-use-downloaded-tiktok-for-business": "ダウンロードしたTikTokをビジネスで使用する方法",
     "does-tiktok-notify-when-you-download": "ダウンロード時にTikTokは通知しますか",
-    "how-to-download-tiktok-without-watermark-on-iphone": "iPhoneでウォーターマークなしでTikTokをダウンロードする方法"
+    "how-to-download-tiktok-without-watermark-on-iphone": "iPhoneでウォーターマークなしでTikTokをダウンロードする方法",
+    "how-to-download-tiktok-videos": "TikTok 動画をダウンロードする方法",
+    "save-tiktok-to-gallery": "TikTok をギャラリーに保存",
+    "tiktok-video-no-download-button": "TikTok 動画 ダウンロードボタンなし",
+    "download-private-tiktok-videos": "非公開 TikTok 動画をダウンロード",
+    "download-all-tiktok-videos": "すべての TikTok 動画をダウンロード",
+    "is-downloading-tiktok-videos-safe-legal": "TikTok 動画のダウンロードは安全かつ合法ですか？"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-動画-ダウンローダー",
@@ -1035,7 +1048,14 @@
     "tiktok-follower-counter": "tiktokフォロワー-カウンター",
     "tiktok-money-calculator": "tiktok収益-計算ツール",
     "tiktok-video-quality-checker": "tiktok動画品質-チェッカー",
-    "tiktok-video-compressor": "tiktok動画-圧縮ツール"
+    "tiktok-video-compressor": "tiktok動画-圧縮ツール",
+    "free-tiktok-downloader": "無料-tiktok-ダウンローダー",
+    "online-tiktok-downloader": "オンライン-tiktok-ダウンローダー",
+    "tiktok-downloader-with-watermark": "ウォーターマーク付き-tiktok-ダウンローダー",
+    "hd-tiktok-downloader-watermark": "hd-tiktok-ダウンローダー-ウォーターマーク付き",
+    "tiktok-username-video-downloader": "ユーザー名で-tiktok-動画を-ダウンロード",
+    "tiktok-video-downloader-apk": "tiktok-動画-ダウンローダー-apk",
+    "no-watermark-tiktok-apk": "無-ウォーターマーク-tiktok-apk"
   },
   "pageSlugs": {
     "how-to-use": "使い方",
@@ -1098,7 +1118,13 @@
     "how-to-use-downloaded-tiktok-for-school": "ダウンロードした-tiktokを学校で使用する方法",
     "how-to-use-downloaded-tiktok-for-business": "ダウンロードした-tiktokをビジネスで使用する方法",
     "does-tiktok-notify-when-you-download": "ダウンロード時に-tiktokは通知しますか",
-    "how-to-download-tiktok-without-watermark-on-iphone": "iphoneでウォーターマークなしで-tiktokをダウンロードする方法"
+    "how-to-download-tiktok-without-watermark-on-iphone": "iphoneでウォーターマークなしで-tiktokをダウンロードする方法",
+    "how-to-download-tiktok-videos": "tiktok-動画を-ダウンロードする-方法",
+    "save-tiktok-to-gallery": "tiktok-を-ギャラリーに-保存",
+    "tiktok-video-no-download-button": "tiktok-動画-ダウンロードボタンなし",
+    "download-private-tiktok-videos": "非公開-tiktok-動画を-ダウンロード",
+    "download-all-tiktok-videos": "すべての-tiktok-動画を-ダウンロード",
+    "is-downloading-tiktok-videos-safe-legal": "tiktok-動画の-ダウンロードは-安全かつ-合法ですか"
   },
   "home": {
     "features": [

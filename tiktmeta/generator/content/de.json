@@ -1094,7 +1094,14 @@
     "tiktok-money-calculator": "TikTok Geld Rechner",
     "tiktok-video-quality-checker": "TikTok Videoqualität Prüfer",
     "tiktok-video-compressor": "TikTok Video Kompressor",
-    "tiktok-hashtag-analyzer": "TikTok Hashtag Analyzer"
+    "tiktok-hashtag-analyzer": "TikTok Hashtag Analyzer",
+    "free-tiktok-downloader": "Kostenloser TikTok Downloader",
+    "online-tiktok-downloader": "TikTok Downloader Online",
+    "tiktok-downloader-with-watermark": "TikTok Downloader mit Wasserzeichen",
+    "hd-tiktok-downloader-watermark": "TikTok HD Downloader mit Wasserzeichen",
+    "tiktok-username-video-downloader": "TikTok Video Downloader nach Benutzername",
+    "tiktok-video-downloader-apk": "TikTok Video Downloader APK",
+    "no-watermark-tiktok-apk": "TikTok ohne Wasserzeichen APK"
   },
   "blogTitles": {
     "how-to-download-tiktok-without-watermark": "Wie man TikTok ohne Wasserzeichen herunterlädt",
@@ -1149,7 +1156,13 @@
     "how-to-use-downloaded-tiktok-for-business": "Wie man heruntergeladenes TikTok fürs Business nutzt",
     "does-tiktok-notify-when-you-download": "Benachrichtigt TikTok, wenn man herunterlädt",
     "how-to-download-tiktok-without-watermark-on-iphone": "Wie man TikTok ohne Wasserzeichen auf dem iPhone herunterlädt",
-    "tiktok-video-quality-settings": "TikTok Videoqualitätseinstellungen"
+    "tiktok-video-quality-settings": "TikTok Videoqualitätseinstellungen",
+    "how-to-download-tiktok-videos": "Wie man TikTok-Videos herunterlädt",
+    "save-tiktok-to-gallery": "TikTok in Galerie speichern",
+    "tiktok-video-no-download-button": "TikTok Video ohne Download-Button",
+    "download-private-tiktok-videos": "Private TikTok-Videos herunterladen",
+    "download-all-tiktok-videos": "Alle TikTok-Videos herunterladen",
+    "is-downloading-tiktok-videos-safe-legal": "Ist das Herunterladen von TikTok-Videos sicher und legal?"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-herunterladen",
@@ -1219,7 +1232,14 @@
     "tiktok-money-calculator": "geld-rechner",
     "tiktok-video-quality-checker": "video-qualitaet-pruefen",
     "tiktok-video-compressor": "video-komprimieren",
-    "tiktok-hashtag-analyzer": "hashtag-analysieren"
+    "tiktok-hashtag-analyzer": "hashtag-analysieren",
+    "free-tiktok-downloader": "tiktok-kostenlos-downloader",
+    "online-tiktok-downloader": "tiktok-downloader-online",
+    "tiktok-downloader-with-watermark": "tiktok-downloader-mit-wasserzeichen",
+    "hd-tiktok-downloader-watermark": "tiktok-hd-downloader-mit-wasserzeichen",
+    "tiktok-username-video-downloader": "tiktok-video-downloader-benutzername",
+    "tiktok-video-downloader-apk": "tiktok-video-downloader-apk",
+    "no-watermark-tiktok-apk": "tiktok-ohne-wasserzeichen-apk"
   },
   "blogSlugs": {
     "how-to-download-tiktok-without-watermark": "tiktok-ohne-wasserzeichen-herunterladen",
@@ -1274,7 +1294,13 @@
     "how-to-use-downloaded-tiktok-for-business": "heruntergeladenes-tiktok-fuer-business",
     "does-tiktok-notify-when-you-download": "benachrichtigt-tiktok-bei-download",
     "how-to-download-tiktok-without-watermark-on-iphone": "tiktok-ohne-wasserzeichen-iphone",
-    "tiktok-video-quality-settings": "tiktok-video-qualitaetseinstellungen"
+    "tiktok-video-quality-settings": "tiktok-video-qualitaetseinstellungen",
+    "how-to-download-tiktok-videos": "tiktok-videos-herunterladen",
+    "save-tiktok-to-gallery": "tiktok-galerie-speichern",
+    "tiktok-video-no-download-button": "tiktok-video-ohne-download-button",
+    "download-private-tiktok-videos": "private-tiktok-videos-herunterladen",
+    "download-all-tiktok-videos": "alle-tiktok-videos-herunterladen",
+    "is-downloading-tiktok-videos-safe-legal": "tiktok-videos-herunterladen-sicher-legal"
   },
   "pageSlugs": {
     "how-to-use": "anleitung",

@@ -921,7 +921,14 @@
     "tiktok-follower-counter": "Счётчик подписчиков TikTok",
     "tiktok-money-calculator": "Калькулятор дохода TikTok",
     "tiktok-video-quality-checker": "Проверка качества видео TikTok",
-    "tiktok-video-compressor": "Сжатие видео TikTok"
+    "tiktok-video-compressor": "Сжатие видео TikTok",
+    "free-tiktok-downloader": "Бесплатный загрузчик TikTok",
+    "online-tiktok-downloader": "Онлайн загрузчик TikTok",
+    "tiktok-downloader-with-watermark": "Загрузчик TikTok с водяным знаком",
+    "hd-tiktok-downloader-watermark": "Загрузчик TikTok HD с водяным знаком",
+    "tiktok-username-video-downloader": "Загрузчик видео TikTok по имени пользователя",
+    "tiktok-video-downloader-apk": "Загрузчик видео TikTok APK",
+    "no-watermark-tiktok-apk": "TikTok без водяного знака APK"
   },
   "blogTitles": {
     "how-to-download-tiktok-without-watermark": "Как скачать TikTok без водяного знака",
@@ -973,7 +980,13 @@
     "how-to-use-downloaded-tiktok-for-school": "Как использовать скачанный TikTok для учёбы",
     "how-to-use-downloaded-tiktok-for-business": "Как использовать скачанный TikTok для бизнеса",
     "does-tiktok-notify-when-you-download": "Уведомляет ли TikTok, когда вы скачиваете",
-    "how-to-download-tiktok-without-watermark-on-iphone": "Как скачать TikTok без водяного знака на iPhone"
+    "how-to-download-tiktok-without-watermark-on-iphone": "Как скачать TikTok без водяного знака на iPhone",
+    "how-to-download-tiktok-videos": "Как скачать видео TikTok",
+    "save-tiktok-to-gallery": "Сохранить TikTok в галерею",
+    "tiktok-video-no-download-button": "Видео TikTok без кнопки скачивания",
+    "download-private-tiktok-videos": "Скачать приватные видео TikTok",
+    "download-all-tiktok-videos": "Скачать все видео TikTok",
+    "is-downloading-tiktok-videos-safe-legal": "Безопасно и легально ли скачивать видео TikTok?"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-скачиватель-видео",
@@ -1035,7 +1048,14 @@
     "tiktok-follower-counter": "tiktok-подписчики-счётчик",
     "tiktok-money-calculator": "tiktok-деньги-калькулятор",
     "tiktok-video-quality-checker": "tiktok-качество-видео-проверка",
-    "tiktok-video-compressor": "tiktok-сжатие-видео"
+    "tiktok-video-compressor": "tiktok-сжатие-видео",
+    "free-tiktok-downloader": "бесплатный-загрузчик-tiktok",
+    "online-tiktok-downloader": "онлайн-загрузчик-tiktok",
+    "tiktok-downloader-with-watermark": "загрузчик-tiktok-с-водяным-znakom",
+    "hd-tiktok-downloader-watermark": "загрузчик-tiktok-hd-с-водяным-znakom",
+    "tiktok-username-video-downloader": "загрузчик-видео-tiktok-по-имени-пользователя",
+    "tiktok-video-downloader-apk": "загрузчик-видео-tiktok-apk",
+    "no-watermark-tiktok-apk": "tiktok-без-водяного-знака-apk"
   },
   "pageSlugs": {
     "how-to-use": "как-пользоваться",
@@ -1098,7 +1118,13 @@
     "how-to-use-downloaded-tiktok-for-school": "kak-ispolzovat-skachannyy-tiktok-dlya-ucheby",
     "how-to-use-downloaded-tiktok-for-business": "kak-ispolzovat-skachannyy-tiktok-dlya-biznesa",
     "does-tiktok-notify-when-you-download": "udomlyaet-li-tiktok-kogda-vi-skachivaete",
-    "how-to-download-tiktok-without-watermark-on-iphone": "kak-skachat-tiktok-bez-vodyanogo-znaka-na-iphone"
+    "how-to-download-tiktok-without-watermark-on-iphone": "kak-skachat-tiktok-bez-vodyanogo-znaka-na-iphone",
+    "how-to-download-tiktok-videos": "как-скачать-видео-tiktok",
+    "save-tiktok-to-gallery": "сохранить-tiktok-в-галерею",
+    "tiktok-video-no-download-button": "видео-tiktok-без-кнопки-скачивания",
+    "download-private-tiktok-videos": "скачать-приватные-видео-tiktok",
+    "download-all-tiktok-videos": "скачать-все-видео-tiktok",
+    "is-downloading-tiktok-videos-safe-legal": "безопасно-и-легально-ли-скачивать-видео-tiktok"
   },
   "home": {
     "features": [
