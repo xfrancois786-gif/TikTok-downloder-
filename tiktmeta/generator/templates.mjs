@@ -1,5 +1,5 @@
 // TiktMeta HTML templates (content-driven, per-locale with English fallback).
-import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP, RELATED_SIBLINGS, ROOT_LEVEL_BLOG_SLUGS } from './data.mjs';
+import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP, RELATED_SIBLINGS, ROOT_LEVEL_BLOG_SLUGS, SHORT_SLUGS, SHORT_BLOG_SLUGS, SHORT_PAGE_SLUGS } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
@@ -402,7 +402,7 @@ export function toolPage(locale, tool) {
   </section>
   ${relatedPagesHtml(tool.slug, 'tool', locale, ui)}
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: tool.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.toolSlugs || {})[tool.slug] || tool.urlSlug; return lp(lc, '/tools/' + s); }, jsonLd: ld, body });
+  return shell({ title: tool.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.toolSlugs || {})[tool.slug] || SHORT_SLUGS[tool.slug] || tool.slug; return lp(lc, '/tools/' + s); }, jsonLd: ld, body });
 }
 
 // ---- alternative pages (root-level, standalone pages like SSSTik's competitor alternatives) ----
@@ -447,7 +447,7 @@ export function alternativePage(locale, alt) {
     <div class="grid tool-grid">${localizedTools(locale).slice(0, 8).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || alt.urlSlug; return lp(lc, '/' + s); }, jsonLd: ld, body });
+  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body });
 }
 
 export function blogIndex(locale) {
@@ -505,7 +505,7 @@ export function blogPost(locale, post) {
     ${relatedPagesHtml(post.slug, 'blog', locale, ui)}
   </article>
   ${ctaBox}`;
-  return shell({ title: post.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[post.slug] || post.urlSlug; return lp(lc, '/blog/' + s); }, jsonLd: ld, body, script: false });
+  return shell({ title: post.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[post.slug] || SHORT_BLOG_SLUGS[post.slug] || post.slug; return lp(lc, '/blog/' + s); }, jsonLd: ld, body, script: false });
 }
 
 export function infoPage(locale, page) {
@@ -554,7 +554,7 @@ export function infoPage(locale, page) {
   ${b.responsible ? `<section class="section"><div class="card"><p class="muted">${esc(fill(b.responsible, { site: SITE }))}</p></div></section>` : ''}
   ${features ? `<section class="section">${b.featuresTitle ? `<h2>${esc(b.featuresTitle)}</h2>` : ''}<div class="grid grid-3">${features}</div></section>` : ''}
   ${cta}`;
-  return shell({ title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.pageSlugs || {})[page.slug] || page.urlSlug; return lp(lc, '/' + s); }, jsonLd: ld, body, script: false, noindex: !page.index });
+  return shell({ title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.pageSlugs || {})[page.slug] || SHORT_PAGE_SLUGS[page.slug] || page.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, script: false, noindex: !page.index });
 }
 
 export function notFound(locale = DEFAULT_LOCALE) {
