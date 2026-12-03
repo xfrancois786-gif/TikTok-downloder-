@@ -9,7 +9,7 @@ import { buildToolJsonLd } from './lib/schema/toolSchema.mjs';
 
 const SITE = 'TiktMeta';
 const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.com').replace(/\/$/, '');
-const ASSET_V = process.env.ASSET_V || String(Date.now());
+const ASSET_V = process.env.ASSET_V || 'v1';
 
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -35,10 +35,14 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   const canonical = DOMAIN + makeUrl(locale);
   // Short meta description for HTML tags (Google truncates at ~155-160 chars)
   const metaDesc = description.length > 155 ? description.slice(0, 152) + '...' : description;
-  const hreflangs = LOCALES.map(
-    (l) => `<link rel="alternate" hreflang="${l.code}" href="${DOMAIN + makeUrl(l.code)}" />`
-  ).join('\n    ');
-  const xDefault = `<link rel="alternate" hreflang="x-default" href="${DOMAIN + makeUrl(DEFAULT_LOCALE)}" />`;
+  let hreflangs = '';
+  let xDefault = '';
+  if (!noindex) {
+    hreflangs = LOCALES.map(
+      (l) => `<link rel="alternate" hreflang="${l.code}" href="${DOMAIN + makeUrl(l.code)}" />`
+    ).join('\n    ');
+    xDefault = `<link rel="alternate" hreflang="x-default" href="${DOMAIN + makeUrl(DEFAULT_LOCALE)}" />`;
+  }
   const robots = noindex
     ? '<meta name="robots" content="noindex, follow" />'
     : '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />';
@@ -74,25 +78,6 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
   <link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
   <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              500: '#e11d48',
-              600: '#be123c',
-            },
-          },
-        },
-      },
-    };
-  </script>
-  <script>
-    (function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.classList.add('dark');document.documentElement.setAttribute('data-theme','dark');}})();
-  </script>
   <style>${MIN_CSS}</style>
   <style>
     .comparison-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.95rem}
@@ -242,6 +227,25 @@ function shell({ title, description, locale, makeUrl, jsonLd, body, script = tru
   <script>window.TIKTMETA_API="https://tiktmeta-api.xfrancois786.workers.dev";</script>
   <script src="/assets/js/main.js?v=${ASSET_V}" defer></script>
   ${script ? '<script src="/assets/js/downloader.js?v=' + ASSET_V + '" defer></script>' : ''}
+  <script src="https://cdn.tailwindcss.com" defer></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              500: '#e11d48',
+              600: '#be123c',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <script>
+    (function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.classList.add('dark');document.documentElement.setAttribute('data-theme','dark');}})();
+  </script>
 </body>
 </html>`;
 }
@@ -447,7 +451,7 @@ export function alternativePage(locale, alt) {
     <div class="grid tool-grid">${localizedTools(locale).slice(0, 8).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body });
+  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: alt.noindex });
 }
 
 export function blogIndex(locale) {
@@ -486,7 +490,7 @@ export function blogPost(locale, post) {
     : '';
   const ld = [
     crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.blog, route: '/blog' }, { name: post.title, route: `/blog/${post.urlSlug}` }]),
-    { '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: intro, datePublished: '2026-01-01', dateModified: '2026-11-27', author: { '@type': 'Organization', name: SITE } },
+    { '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: intro, author: { '@type': 'Organization', name: SITE } },
   ];
   const body = `
   <div class="crumbs"><a href="${lp(locale, '/')}">${ui.nav.home}</a> / <a href="${lp(locale, '/blog')}">${ui.nav.blog}</a> / ${esc(post.title)}</div>

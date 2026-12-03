@@ -1,0 +1,192 @@
+// TiktMeta audit test suite.
+// Run: node test-audit.mjs
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+
+const ROOT = join(process.cwd(), '..', 'frontend');
+const LOCALES = ['en','es','fr','pt','de','ar','hi','zh','ja','ru'];
+const DEFAULT_LOCALE = 'en';
+
+let passed = 0;
+let failed = 0;
+const errors = [];
+
+function assert(condition, message) {
+  if (condition) {
+    passed++;
+  } else {
+    failed++;
+    errors.push(message);
+    console.log(`  FAIL: ${message}`);
+  }
+}
+
+// --- 1. Locale JSON files parse ---
+console.log('\n=== 1. Locale JSON files parse ===');
+for (const loc of LOCALES) {
+  const p = join(process.cwd(), 'content', `${loc}.json`);
+  assert(existsSync(p), `${loc}.json exists`);
+  if (existsSync(p)) {
+    try {
+      JSON.parse(readFileSync(p, 'utf8'));
+      assert(true, `${loc}.json valid JSON`);
+    } catch (e) {
+      assert(false, `${loc}.json valid JSON: ${e.message}`);
+    }
+  }
+}
+
+// --- 2. No empty UI strings in main locale files ---
+console.log('\n=== 2. No empty UI strings ===');
+for (const loc of LOCALES) {
+  const p = join(process.cwd(), 'content', `${loc}.json`);
+  if (!existsSync(p)) continue;
+  const data = JSON.parse(readFileSync(p, 'utf8'));
+  const ui = data.ui || {};
+  let emptyCount = 0;
+  function check(obj, path) {
+    for (const [k, v] of Object.entries(obj)) {
+      const pth = path ? path + '.' + k : k;
+      if (typeof v === 'string' && v === '') { emptyCount++; errors.push(`  EMPTY: ${loc}.${pth}`); }
+      else if (typeof v === 'object' && !Array.isArray(v)) check(v, pth);
+    }
+  }
+  check(ui, 'ui');
+  assert(emptyCount === 0, `${loc}: ${emptyCount} empty UI strings`);
+}
+
+// --- 3. Generated HTML files exist and have valid head ---
+console.log('\n=== 3. Generated HTML: valid title/description/canonical ===');
+const enHome = join(ROOT, 'index.html');
+assert(existsSync(enHome), 'English homepage exists');
+
+for (const loc of LOCALES) {
+  const prefix = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
+  const home = join(ROOT, prefix, 'index.html');
+  if (!existsSync(home)) { assert(false, `${loc} homepage exists`); continue; }
+  const html = readFileSync(home, 'utf8');
+  assert(html.includes('<title>'), `${loc} homepage has <title>`);
+  assert(html.includes('<meta name="description"'), `${loc} homepage has meta description`);
+  assert(html.includes('<link rel="canonical"'), `${loc} homepage has canonical`);
+  const descMatch = html.match(/<meta name="description" content="([^"]*)"/);
+  assert(descMatch && descMatch[1].length > 0, `${loc} homepage has non-empty description`);
+}
+
+// --- 4. Alternative pages: noindex for non-English ---
+console.log('\n=== 4. Alternative pages: noindex for non-English ===');
+const altSlugs = ['alternative-for-snaptik','alternative-for-tiksnap','alternative-for-savefrom','alternative-for-ssstik','alternative-for-tikmate','alternative-for-trendsee'];
+for (const slug of altSlugs) {
+  for (const loc of LOCALES) {
+    const prefix = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
+    const path = join(ROOT, prefix, slug, 'index.html');
+    if (!existsSync(path)) continue;
+    const html = readFileSync(path, 'utf8');
+    const isNoindex = html.includes('noindex');
+    const hasHreflang = html.includes('hreflang=');
+    if (loc === DEFAULT_LOCALE) {
+      assert(!isNoindex, `English ${slug} is indexable`);
+      assert(hasHreflang, `English ${slug} has hreflang`);
+    } else {
+      assert(isNoindex, `${loc} ${slug} is noindexed`);
+      // Non-English noindex pages should NOT have hreflang (except possibly x-default handled in code)
+      const hreflangCount = (html.match(/hreflang=/g) || []).length;
+      assert(hreflangCount <= 1, `${loc} ${slug} has no locale-specific hreflang (count=${hreflangCount})`);
+    }
+    const descMatch = html.match(/<meta name="description" content="([^"]*)"/);
+    assert(descMatch && descMatch[1].length > 0, `${loc} ${slug} has non-empty description`);
+  }
+}
+
+// --- 5. Sitemap: no null values, no spaces, no noindex pages ---
+console.log('\n=== 5. Sitemap integrity ===');
+const sitemap = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8');
+assert(!sitemap.includes('null'), 'Sitemap: no null values');
+const urlMatches = sitemap.match(/<loc>([^<]+)<\/loc>/g);
+let spaceUrls = 0;
+if (urlMatches) {
+  for (const m of urlMatches) {
+    if (m.includes(' ')) spaceUrls++;
+  }
+}
+assert(spaceUrls === 0, `Sitemap: 0 URLs with spaces (found ${spaceUrls})`);
+assert(urlMatches && urlMatches.length === 529, `Sitemap: 529 URLs (found ${urlMatches ? urlMatches.length : 0})`);
+
+// Non-English alternative pages should NOT be in sitemap
+for (const slug of altSlugs) {
+  for (const loc of LOCALES) {
+    if (loc === DEFAULT_LOCALE) continue;
+    const expected = `https://tiktmeta.com/${loc}/${slug}/`;
+    assert(!sitemap.includes(expected), `Sitemap excludes ${loc}/${slug}/`);
+  }
+}
+
+// --- 6. Redirect map: no self-redirects ---
+console.log('\n=== 6. Redirect map: no self-redirects ===');
+const siteJs = readFileSync(join(process.cwd(), '..', 'backend', 'src', 'site.js'), 'utf8');
+const redirectMatches = siteJs.match(/\/[^"',\s]+[^"',\s]*\},/g);
+let selfRedirects = 0;
+// Check for entries where source equals destination
+const pairs = siteJs.match(/\["([^"]+)",\s*\{[^}]*destination:\s*"([^"]+)"/g);
+if (pairs) {
+  for (const p of pairs) {
+    const src = p.match(/\["([^"]+)"/)[1];
+    const dst = p.match(/destination:\s*"([^"]+)"/)[1];
+    if (src === dst) { selfRedirects++; errors.push(`  SELF-REDIRECT: ${src} -> ${dst}`); }
+  }
+}
+assert(selfRedirects === 0, `Redirect map: 0 self-redirects (found ${selfRedirects})`);
+
+// --- 7. Security: no hardcoded API keys in config ---
+console.log('\n=== 7. Security: no committed secrets ===');
+const wranglerToml = readFileSync(join(process.cwd(), '..', 'backend', 'wrangler.toml'), 'utf8');
+assert(!wranglerToml.includes('TIKLIVE_API_KEY = '), 'wrangler.toml: no hardcoded TIKLIVE_API_KEY in [vars]');
+assert(!wranglerToml.includes('b7105ebbe6bb1b80de31042f9629f9b0'), 'wrangler.toml: compromised key absent');
+
+// --- 8. Security: rate limiting on all routes ---
+console.log('\n=== 8. Security: rate limiting on all routes ===');
+const routes = ['download-video','download-music','download-photo','post-detail','user-info','transcript'];
+for (const route of routes) {
+  const rp = join(process.cwd(), '..', 'backend', 'src', 'routes', `${route}.js`);
+  const content = readFileSync(rp, 'utf8');
+  assert(content.includes('rateLimit'), `${route} route uses rateLimit`);
+}
+// rateLimit fails closed when CACHE missing
+const rlContent = readFileSync(join(process.cwd(), '..', 'backend', 'src', 'middlewares', 'rateLimit.js'), 'utf8');
+assert(rlContent.includes('ok: false'), 'rateLimit: fails closed when CACHE missing');
+assert(!rlContent.includes('if (!env.CACHE) return { ok: true }'), 'rateLimit: no fail-open when CACHE missing');
+
+// --- 9. JSON-LD: no hardcoded dates ---
+console.log('\n=== 9. JSON-LD: no fabricated dates ===');
+const templates = readFileSync(join(process.cwd(), 'templates.mjs'), 'utf8');
+assert(!templates.includes("datePublished: '2026-01-01'"), 'templates.mjs: no hardcoded datePublished');
+assert(!templates.includes("dateModified: '2026-11-27'"), 'templates.mjs: no hardcoded dateModified');
+
+// --- 10. RSS feed: no hardcoded dates ---
+console.log('\n=== 10. RSS feed: no hardcoded dates ===');
+const feed = readFileSync(join(ROOT, 'feed.xml'), 'utf8');
+assert(!feed.includes('pubDate'), 'feed.xml: no pubDate');
+assert(!feed.includes('lastBuildDate'), 'feed.xml: no lastBuildDate');
+assert(!feed.includes('Thu, 27 Nov 2026'), 'feed.xml: no fabricated date');
+
+// --- 11. Tailwind not render-blocking in head ---
+console.log('\n=== 11. Performance: Tailwind not in head ===');
+for (const loc of LOCALES) {
+  const prefix = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
+  const home = join(ROOT, prefix, 'index.html');
+  if (!existsSync(home)) continue;
+  const html = readFileSync(home, 'utf8');
+  const headEnd = html.indexOf('</head>');
+  const headSection = html.substring(0, headEnd);
+  assert(!headSection.includes('<script src="https://cdn.tailwindcss.com"'), `${loc}: Tailwind script not in head`);
+}
+
+// --- Summary ---
+console.log(`\n=== RESULTS: ${passed} passed, ${failed} failed ===`);
+if (failed > 0) {
+  console.log('\nErrors:');
+  for (const e of errors) console.log(e);
+  process.exit(1);
+} else {
+  console.log('All audit tests passed.');
+  process.exit(0);
+}

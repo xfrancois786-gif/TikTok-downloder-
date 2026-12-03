@@ -4,9 +4,16 @@
 // returned to the browser, which downloads directly from TikTok's CDN.
 
 const BASE = 'https://api.tikliveapi.com';
+const UPSTREAM_TIMEOUT_MS = 15000;
 
 function apiKey(env) {
   return env.TIKLIVE_API_KEY || env.DOWNLOAD_API_KEY || '';
+}
+
+function abortSignal(timeoutMs) {
+  const controller = new AbortController();
+  setTimeout(() => controller.abort(), timeoutMs);
+  return controller.signal;
 }
 
 // Build a GET request to the upstream with the API key header.
@@ -23,6 +30,7 @@ async function get(env, path, params) {
   const res = await fetch(`${BASE}${path}?${qs}`, {
     method: 'GET',
     headers: { 'X-Api-Key': key, Accept: 'application/json' },
+    signal: abortSignal(UPSTREAM_TIMEOUT_MS),
   });
   const text = await res.text();
   let data;
@@ -39,6 +47,13 @@ async function get(env, path, params) {
     throw err;
   }
   return data;
+} catch (e) {
+  if (e.name === 'AbortError') {
+    const err = new Error('Upstream request timed out');
+    err.code = 'UPSTREAM_TIMEOUT';
+    throw err;
+  }
+  throw e;
 }
 
 // Extract the username/handle from a TikTok profile URL.

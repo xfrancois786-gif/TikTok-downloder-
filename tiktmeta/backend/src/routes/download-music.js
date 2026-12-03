@@ -1,5 +1,6 @@
 // routes/download-music.js
 import { validateUrl } from '../middlewares/validateUrl.js';
+import { rateLimit, clientIp } from '../middlewares/rateLimit.js';
 import { cacheGet, cachePut, cacheKey } from '../utils/cache.js';
 import { tikliveService } from '../services/tikliveService.js';
 import { json, fail } from '../utils/response.js';
@@ -7,6 +8,11 @@ import { json, fail } from '../utils/response.js';
 export async function downloadMusic(request, env) {
   const v = await validateUrl(request);
   if (v.error) return v.error;
+
+  const rl = await rateLimit(env, clientIp(request));
+  if (!rl.ok)
+    return json({ ok: false, error: rl.error || 'Rate limit exceeded' }, rl.retry ? 429 : 503);
+
   const key = cacheKey('mus', v.url);
   const cached = await cacheGet(env, key);
   if (cached) return json(cached);

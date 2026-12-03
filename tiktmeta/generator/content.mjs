@@ -48,9 +48,18 @@ function deepMerge(base, over) {
 const BASE = load('en');
 const ITEMS_EN = loadItems('en-');
 
+// Load locale-specific item files if they exist (e.g. es-blog-9.json).
+function loadItemsForLocale(locale) {
+  if (locale === 'en') return ITEMS_EN;
+  return loadItems(`${locale}-`);
+}
+
 export function getContent(locale) {
   if (locale === 'en') return deepMerge(BASE, ITEMS_EN);
-  return deepMerge(BASE, load(locale));
+  // Merge order: BASE (en.json) -> ITEMS_EN (English rich content fallback)
+  // -> load(locale) (localized UI/titles/slugs) -> localeItems (locale rich content if any).
+  const localeItems = loadItemsForLocale(locale);
+  return deepMerge(deepMerge(deepMerge(BASE, ITEMS_EN), load(locale)), localeItems);
 }
 
 export function localizedTools(locale) {

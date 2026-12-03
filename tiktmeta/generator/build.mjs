@@ -66,7 +66,9 @@ async function buildLocale(locale) {
     const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(b.slug);
     const route = isRootLevel ? `/${b.urlSlug}` : `/blog/${b.urlSlug}`;
     if (isRootLevel) {
-      await w(p(route), T.alternativePage(locale, b));
+      // Non-English alternative pages fall back to English rich content;
+      // noindex them until proper translations exist.
+      await w(p(route), T.alternativePage(locale, { ...b, noindex: locale !== DEFAULT_LOCALE }));
     } else {
       await w(p(route), T.blogPost(locale, b));
     }
@@ -102,7 +104,6 @@ function buildFeed() {
       <link>${link}</link>
       <guid>${link}</guid>
       <description>${blogFeedDesc(p)}</description>
-      <pubDate>Thu, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>`;
     })
     .join('\n');
@@ -113,7 +114,6 @@ function buildFeed() {
     <link>${DOMAIN}/blog</link>
     <description>TikTok download guides, how-tos and answers.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
 ${items}
   </channel>
 </rss>
@@ -233,6 +233,8 @@ async function writeRobotsAndSitemaps(locales) {
     const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(slug);
     const makeUrl = (lc) => {
       const s = slugMap.get(lc) || slug;
+      // Non-English alternative (root-level) pages are noindexed — exclude from sitemap.
+      if (isRootLevel && lc !== DEFAULT_LOCALE) return null;
       return url(isRootLevel ? `/${s}` : `/blog/${s}`, lc);
     };
     blog.push(...buildCanonicalEntries(makeUrl, locales));
