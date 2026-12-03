@@ -1,8 +1,8 @@
 {
   "tools": {
     "tiktok-video-downloader": {
-      "h1": "TikTok Video Downloader",
-      "intro": "The TikTok Video Downloader saves a public TikTok video to your device in the same quality the app plays it, without the logo overlay that the in-app Save button burns in. Paste a link, and the original MP4 is fetched straight from TikTok's servers — no account, no app, no re-encoding.",
+      "h1": "TikTok Video Downloader — Save Any Public Video in Seconds",
+      "intro": "The TikTok Video Downloader is the simplest way to save any public TikTok video to your device. Paste a public link, and the original MP4 is fetched straight from TikTok's servers — no account, no app, no re-encoding. It is the entry point for one-off downloads when you just want the video file quickly.",
       "sections": [
         {
           "h": "What this downloader actually does",
@@ -63,8 +63,8 @@
       ]
     },
     "tiktok-hd-downloader": {
-      "h1": "TikTok HD Downloader",
-      "intro": "The TikTok HD Downloader retrieves the highest-resolution version of a public TikTok video that actually exists, without recompressing it. If the creator published in 1080p, you get a 1080p MP4 — the same file the app streams, not a re-encoded copy.",
+      "h1": "TikTok HD Downloader — High-Resolution MP4 Without Quality Loss",
+      "intro": "The TikTok HD Downloader retrieves the highest-resolution version of a public TikTok video that actually exists, without recompressing it. If the creator published in 1080p, you get a 1080p MP4 — the same file the app streams, not a re-encoded copy. Use this when quality matters more than convenience, such as for editing or archiving.",
       "sections": [
         {
           "h": "What HD means here",
@@ -187,8 +187,8 @@
       ]
     },
     "tiktok-no-watermark-downloader": {
-      "h1": "TikTok No Watermark Downloader",
-      "intro": "The TikTok No Watermark Downloader returns the creator's original video without the logo and @handle that the app's Save button overlays. It is the clean file that already existed on TikTok's servers, delivered untouched.",
+      "h1": "TikTok No Watermark Downloader — Clean MP4 Without Logo or Handle",
+      "intro": "The TikTok No Watermark Downloader returns the creator's original video without the logo and @handle that the app's Save button overlays. It is the clean file that already existed on TikTok's servers, delivered untouched. Use this when you need a branding-free file for reposting or editing.",
       "sections": [
         {
           "h": "How watermark-free works",
@@ -249,8 +249,8 @@
       ]
     },
     "tiktok-watermark-remover": {
-      "h1": "TikTok Watermark Remover",
-      "intro": "The TikTok Watermark Remover gets you the clean, logo-free version of a public TikTok video by fetching the original upload rather than painting over the watermark. The result is a genuinely clean file, not an edited one with blurry patches.",
+      "h1": "TikTok Watermark Remover — Retrieval-Based Clean Video Download",
+      "intro": "The TikTok Watermark Remover gets you the clean, logo-free version of a public TikTok video by fetching the original upload rather than painting over the watermark. The result is a genuinely clean file, not an edited one with blurry patches. Use this when you want to understand the difference between retrieval-based removal and blurry edit-based removal.",
       "sections": [
         {
           "h": "Removal by retrieval, not by editing",

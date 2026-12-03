@@ -1,7 +1,7 @@
 {
   "tools": {
     "free-tiktok-downloader": {
-      "h1": "Free TikTok Downloader",
+      "h1": "Free TikTok Downloader — Zero Cost, No Account Required",
       "intro": "The Free TikTok Downloader lets you save public TikTok videos without an account, a credit card, or any per-download charge. Paste a link and the original file arrives straight from TikTok's servers to your device — no subscription, no premium tier, and no hidden fee. It is the zero-friction way to keep a copy of a public video for personal offline use.",
       "sections": [
         {
@@ -33,7 +33,7 @@
       ]
     },
     "online-tiktok-downloader": {
-      "h1": "Online TikTok Downloader",
+      "h1": "Online TikTok Downloader — Browser-Based, No Install Required",
       "intro": "The Online TikTok Downloader runs entirely in your browser, so there is nothing to install and no software to manage. It works cross-device — iPhone Safari, Android Chrome, Windows, Mac, and Linux — with one interface and no extensions. Paste a public TikTok link and download the original MP4 directly from TikTok's servers.",
       "sections": [
         {
