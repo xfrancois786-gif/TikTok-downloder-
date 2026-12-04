@@ -1,7 +1,7 @@
 // middlewares/rateLimit.js — per-IP token bucket using KV.
 // FAILS CLOSED: if the KV CACHE binding is missing or unavailable, requests
 // are rejected (503) rather than allowed through unrate-limited.
-export async function rateLimit(env, ip, limit = 20, windowSec = 60) {
+export async function rateLimit(env, ip, limit = 200, windowSec = 60) {
   if (!env.CACHE) {
     return { ok: false, error: 'Rate limiter unavailable', retry: 0 };
   }
