@@ -133,30 +133,96 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .tm-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;font-size:1rem;cursor:pointer;transition:background-color 0.2s,border-color 0.2s,color 0.2s}
 .tm-btn:hover{background:var(--bg);border-color:var(--brand);color:var(--text)}
 .tm-lang-btn{position:relative;display:inline-flex;align-items:center}
+
+/* New header components */
+.header-inner{display:flex;align-items:center;justify-content:space-between;position:relative;gap:20px;height:62px}
+.header-actions{display:flex;align-items:center;gap:12px}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;cursor:pointer;transition:background-color 0.2s,border-color 0.2s,color 0.2s}
+.theme-toggle:hover{background:var(--bg);border-color:var(--brand);color:var(--text)}
+.theme-dark-icon{display:inline}
+.theme-light-icon{display:none}
+[data-theme="light"] .theme-dark-icon{display:none}
+[data-theme="light"] .theme-light-icon{display:inline}
+
+.lang-btn{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 12px;font-weight:600;font-size:13px;cursor:pointer;transition:background-color 0.2s,border-color 0.2s,color 0.2s}
+.lang-btn:hover{background:var(--bg);border-color:var(--brand);color:var(--text)}
+.lang-btn-icon{color:var(--muted)}
+.lang-btn-text{font-weight:600;font-size:13px}
+.lang-btn-chevron{color:var(--muted);flex-shrink:0}
+
+.lang-dropdown{position:absolute;top:100%;right:0;z-index:50;width:min(340px,calc(100vw-1rem));padding:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -12px rgba(0,0,0,0.6)}
+.lang-dropdown[hidden]{display:none}
+.lang-list{display:grid;grid-template-columns:repeat(2,1fr);gap:5px}
+.lang-item{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;color:var(--muted);font-size:14px;font-weight:600;border:1px solid transparent;text-decoration:none}
+.lang-item:hover{background:rgba(255,255,255,0.1);color:var(--text);text-decoration:none}
+.lang-item.active{color:var(--text);background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2)}
+.lang-item.active .lang-active{color:var(--brand)}
+.lang-code{color:var(--muted);font-size:12px;font-weight:700;min-width:24px;display:inline-block}
+.lang-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lang-active{color:var(--brand);margin-left:auto}
+@media(max-width:520px){.lang-list{grid-template-columns:1fr}}
+
+.menu-toggle{display:none;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;cursor:pointer;font-size:18px}
+.menu-backdrop{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.4);backdrop-filter:blur(2px)}
+.menu-backdrop[hidden]{display:none}
+
+.nav-mobile{display:none}
+.nav-mobile.drawer{position:fixed;top:0;right:0;z-index:50;width:min(320px,85vw);max-height:100vh;background:var(--card);border-left:1px solid var(--line);box-shadow:-10px 0 30px rgba(0,0,0,0.4);flex-direction:column;transform:translateX(100%);transition:transform .25s ease}
+.nav-mobile.drawer.open{transform:translateX(0)}
+.drawer-header{display:flex;align-items:center;justify-content:space-between;padding:16px;border-bottom:1px solid var(--line)}
+.drawer-title{font-size:16px;font-weight:600;color:var(--text)}
+.btn-close{background:none;border:0;color:var(--muted);cursor:pointer;padding:4px;display:inline-flex;align-items:center;justify-content:center}
+.btn-close:hover{color:var(--text)}
+.drawer-body{padding:12px;overflow-y:auto;flex:1}
+.nav-list{display:flex;flex-direction:column;gap:0}
+.nav-list .nav-link{display:block;padding:12px 14px;font-size:15px;border-radius:8px;color:var(--text);text-decoration:none}
+.nav-list .nav-link:hover{background:var(--bg);color:var(--brand)}
+.nav-drop{width:100%}
+.nav-drop-menu{position:relative;top:auto;left:auto;background:transparent;border:none;padding:4px 0 0 16px}
+.nav-drop-menu a{padding:8px 12px;font-size:14px;color:var(--muted);display:block}
+.nav-drop-menu a:hover{background:var(--bg);color:var(--text)}
+
+.lang-list-mobile{display:grid;grid-template-columns:repeat(2,1fr);gap:5px;padding-top:16px;border-top:1px solid var(--line)}
+.lang-item-mobile{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;color:var(--muted);font-size:14px;font-weight:600;border:1px solid transparent;text-decoration:none}
+.lang-item-mobile:hover{background:rgba(255,255,255,0.1);color:var(--text);text-decoration:none}
+.lang-item-mobile.active{color:var(--text);background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2)}
+@media(max-width:520px){.lang-list-mobile{grid-template-columns:1fr}}
+
+@media(max-width:767px){
+  .header-inner{flex-wrap:nowrap;justify-content:space-between;align-items:center;height:56px;padding:0 12px}
+  .nav{display:none}
+  .menu-toggle{display:inline-flex}
+  .nav-mobile.drawer{display:flex}
+}
 `;
 
-export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown close.
+export const MAIN_JS = `// TiktMeta UI: theme toggle + language dropdown + mobile menu
 (function(){
-  var tgl=document.querySelector('[data-theme-toggle]');
+  // Theme toggle
+  var tgl=document.querySelector('[data-tm-theme-toggle]');
   if(tgl){ tgl.addEventListener('click',function(){
     var cur=document.documentElement.getAttribute('data-theme')==='light'?'light':'dark';
     var next=cur==='dark'?'light':'dark';
     document.documentElement.setAttribute('data-theme',next);
+    if(next==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');
     try{localStorage.setItem('theme',next);}catch(e){}
   }); }
-  var popover=document.querySelector('[data-lang-popover]');
-  var openBtn=document.querySelector('[data-lang-open]');
-  if(popover&&openBtn){
-    var opts=[].slice.call(popover.querySelectorAll('.lang-item'));
-    var position = function(){}; // Popover positioned by CSS: top:100%; right:0 relative to header-inner
-    function open(){ popover.hidden=false; }
-    function close(){ popover.hidden=true; }
-    openBtn.addEventListener('click',function(e){ e.stopPropagation(); open(); });
-    popover.querySelectorAll('.lang-item').forEach(function(o){ o.addEventListener('click',close); });
-    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!popover.hidden)close(); });
-    document.addEventListener('click',function(e){ if(!popover.hidden&&!popover.contains(e.target)&&!openBtn.contains(e.target))close(); });
+
+  // Language dropdown
+  var langDropdown=document.querySelector('[data-tm-lang-dropdown]');
+  var langBtn=document.querySelector('[data-tm-lang-btn]');
+  if(langDropdown&&langBtn){
+    function closeLang(){ langDropdown.hidden=true; }
+    langBtn.addEventListener('click',function(e){ e.stopPropagation(); langDropdown.hidden=false; });
+    langDropdown.querySelectorAll('[data-tm-lang-item]').forEach(function(o){ o.addEventListener('click',closeLang); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!langDropdown.hidden)closeLang(); });
+    document.addEventListener('click',function(e){ if(!langDropdown.hidden&&!langDropdown.contains(e.target)&&!langBtn.contains(e.target))closeLang(); });
   }
-  document.addEventListener('click',function(e){ document.querySelectorAll('.nav-drop').forEach(function(d){ if(!d.contains(e.target))d.removeAttribute('open'); }); });
+
+  // Close nav dropdowns on outside click
+  document.addEventListener('click',function(e){ document.querySelectorAll('.nav-drop').forEach(function(d){ if(!d.contains(e.target)){ var summary=d.querySelector('summary'); if(summary) summary.removeAttribute('open'); } }); });
+
+  // Mobile menu
   var menuBtn=document.querySelector('[data-menu-toggle]');
   var menuClose=document.querySelector('[data-menu-close]');
   var drawer=document.querySelector('[data-menu-drawer]');
