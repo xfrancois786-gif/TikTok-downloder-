@@ -63,6 +63,14 @@ export default {
     const handler = ROUTES[url.pathname];
     if (!handler) return withCors(json({ ok: false, error: 'Not found' }, 404));
 
+    // Allow GET for health endpoints
+    if (url.pathname === '/api/health' || url.pathname === '/health') {
+      if (request.method !== 'GET') {
+        return withCors(json({ ok: false, error: 'Method not allowed' }, 405));
+      }
+      return withCors(await handler(request, env));
+    }
+
     if (request.method !== 'POST') {
       return withCors(json({ ok: false, error: 'Method not allowed' }, 405));
     }

@@ -20,40 +20,42 @@ function abortSignal(timeoutMs) {
 // TikLive returns HTTP 200 even for errors, with a { message } body,
 // so we inspect the payload rather than relying on the status code.
 async function get(env, path, params) {
-  const key = apiKey(env);
-  if (!key) {
-    const err = new Error('TIKLIVE_API_KEY is not configured');
-    err.code = 'NO_UPSTREAM';
-    throw err;
-  }
-  const qs = new URLSearchParams(params).toString();
-  const res = await fetch(`${BASE}${path}?${qs}`, {
-    method: 'GET',
-    headers: { 'X-Api-Key': key, Accept: 'application/json' },
-    signal: abortSignal(UPSTREAM_TIMEOUT_MS),
-  });
-  const text = await res.text();
-  let data;
   try {
-    data = text ? JSON.parse(text) : {};
-  } catch {
-    const err = new Error(`Upstream returned non-JSON (${res.status})`);
-    err.code = 'UPSTREAM';
-    throw err;
+    const key = apiKey(env);
+    if (!key) {
+      const err = new Error('TIKLIVE_API_KEY is not configured');
+      err.code = 'NO_UPSTREAM';
+      throw err;
+    }
+    const qs = new URLSearchParams(params).toString();
+    const res = await fetch(`${BASE}${path}?${qs}`, {
+      method: 'GET',
+      headers: { 'X-Api-Key': key, Accept: 'application/json' },
+      signal: abortSignal(UPSTREAM_TIMEOUT_MS),
+    });
+    const text = await res.text();
+    let data;
+    try {
+      data = text ? JSON.parse(text) : {};
+    } catch {
+      const err = new Error(`Upstream returned non-JSON (${res.status})`);
+      err.code = 'UPSTREAM';
+      throw err;
+    }
+    if (!res.ok || (data && data.message)) {
+      const err = new Error((data && data.message) || `Upstream ${res.status}`);
+      err.code = 'UPSTREAM';
+      throw err;
+    }
+    return data;
+  } catch (e) {
+    if (e.name === 'AbortError') {
+      const err = new Error('Upstream request timed out');
+      err.code = 'UPSTREAM_TIMEOUT';
+      throw err;
+    }
+    throw e;
   }
-  if (!res.ok || (data && data.message)) {
-    const err = new Error((data && data.message) || `Upstream ${res.status}`);
-    err.code = 'UPSTREAM';
-    throw err;
-  }
-  return data;
-} catch (e) {
-  if (e.name === 'AbortError') {
-    const err = new Error('Upstream request timed out');
-    err.code = 'UPSTREAM_TIMEOUT';
-    throw err;
-  }
-  throw e;
 }
 
 // Extract the username/handle from a TikTok profile URL.
