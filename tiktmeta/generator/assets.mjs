@@ -126,7 +126,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .lang-name-d{flex:1;min-width:0}
 @media(max-width:520px){.lang-list{grid-template-columns:1fr}}
 /* Header custom components */
-.tm-header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:var(--header);backdrop-filter:blur(8px)}
+.tm-header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:var(--header);backdrop-filter:blur(8px);overflow:visible}
 .tm-nav-summary{display:flex;align-items:center;gap:8px;list-style:none}
 .tm-nav-summary::-webkit-details-marker{display:none}
 .tm-nav-menu{position:absolute;top:100%;left:0;z-index:50;margin-top:4px;width:220px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 20px 25px -5px rgba(0,0,0,0.3),0 8px 10px -6px rgba(0,0,0,0.1);overflow:hidden}
@@ -137,7 +137,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .skip-link{position:absolute;left:-9999px;top:0.75rem;z-index:100;padding:0.5rem 0.875rem;border-radius:0.5rem;background:var(--bg);color:var(--text);font-size:0.875rem;font-weight:600;text-decoration:none;border:1px solid var(--line)}
 .skip-link:focus{left:1rem}
 /* Main sticky header bar */
-.tm-header-inner{max-width:1200px;margin:0 auto;padding:0.75rem 1.25rem;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:1rem}
+.tm-header-inner{max-width:1200px;margin:0 auto;padding:0.75rem 1.25rem;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:1rem;overflow:visible}
 /* Brand logo on the left */
 .tm-brand{display:inline-flex;align-items:center;gap:0.5rem;font-weight:800;font-size:1.125rem;white-space:nowrap;flex-shrink:0;text-decoration:none;color:inherit}
 /* Desktop nav links */
@@ -150,7 +150,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 @media(min-width:768px){.tm-mobile-toggle{display:none}}
 /* Language switcher container + collapsed dropdown */
 .tm-lang-wrapper{position:relative;display:inline-flex;align-items:center;flex-shrink:0}
-.tm-lang-menu{display:none;position:absolute;right:0;top:calc(100% + 0.5rem);min-width:11rem;padding:0.375rem;border-radius:0.75rem;border:1px solid var(--line);background:var(--card);box-shadow:0 10px 25px rgba(0,0,0,0.4);z-index:60}
+.tm-lang-menu{display:none;position:absolute;right:0;top:100%;min-width:11rem;padding:0.375rem;border-radius:0.75rem;border:1px solid var(--line);background:var(--card);box-shadow:0 10px 25px rgba(0,0,0,0.4);z-index:100}
 .tm-lang-menu.is-open,.tm-lang-wrapper[data-open="true"] .tm-lang-menu,details[open]>.tm-lang-menu{display:flex;flex-direction:column;gap:0.125rem}
 .tm-lang-menu a{display:flex;align-items:center;justify-content:space-between;gap:0.5rem;padding:0.45rem 0.65rem;border-radius:0.5rem;font-size:0.875rem;white-space:nowrap;text-decoration:none;color:inherit}
 .tm-lang-menu a:hover{background:var(--line)}
@@ -183,16 +183,6 @@ export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown
     document.documentElement.setAttribute('data-theme',next);
     try{localStorage.setItem('theme',next);}catch(e){}
   }); }
-  var langBtn=document.querySelector('.tm-lang-trigger');
-  var langMenu=document.querySelector('.tm-lang-menu');
-  if(langBtn&&langMenu){
-    function closeLang(){ langMenu.classList.remove('is-open'); langBtn.setAttribute('aria-expanded','false'); }
-    function openLang(){ langMenu.classList.add('is-open'); langBtn.setAttribute('aria-expanded','true'); }
-    langBtn.addEventListener('click',function(e){ e.stopPropagation(); if(langMenu.classList.contains('is-open')){closeLang();}else{openLang();} });
-    langMenu.querySelectorAll('a').forEach(function(o){ o.addEventListener('click',closeLang); });
-    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&langMenu.classList.contains('is-open')){closeLang();} });
-    document.addEventListener('click',function(e){ if(langMenu.classList.contains('is-open')&&!langMenu.contains(e.target)&&!langBtn.contains(e.target)){closeLang();} });
-  }
   document.addEventListener('click',function(e){ document.querySelectorAll('.nav-drop').forEach(function(d){ if(!d.contains(e.target))d.removeAttribute('open'); }); });
   var menuBtn=document.querySelector('[data-menu-toggle]');
   var menuClose=document.querySelector('[data-menu-close]');
