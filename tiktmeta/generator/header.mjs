@@ -16,15 +16,17 @@ const esc = (s) =>
 // JS — self-contained (no CSS needed, Tailwind handles styling)
 // ---------------------------------------------------------------------------
 export const headerJS = `(function(){
-  // Language dropdown
-  var langDropdown=document.querySelector('[data-tm-lang-dropdown]');
+  // Language dropdown — open/closed via data-open attribute (CSS handles visibility)
+  var langWrapper=document.querySelector('.tm-lang-wrapper');
   var langBtn=document.querySelector('[data-tm-lang-btn]');
-  if(langDropdown&&langBtn){
-    function closeLang(){ langDropdown.classList.add('hidden'); }
-    langBtn.addEventListener('click',function(e){ e.stopPropagation(); langDropdown.classList.remove('hidden'); });
-    langDropdown.querySelectorAll('[data-tm-lang-item]').forEach(function(o){ o.addEventListener('click',closeLang); });
-    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!langDropdown.classList.contains('hidden'))closeLang(); });
-    document.addEventListener('click',function(e){ if(!langDropdown.classList.contains('hidden')&&!langDropdown.contains(e.target)&&!langBtn.contains(e.target))closeLang(); });
+  var langMenu=document.querySelector('.tm-lang-menu');
+  if(langWrapper&&langBtn&&langMenu){
+    function closeLang(){ langWrapper.setAttribute('data-open','false'); langBtn.setAttribute('aria-expanded','false'); }
+    function openLang(){ langWrapper.setAttribute('data-open','true'); langBtn.setAttribute('aria-expanded','true'); }
+    langBtn.addEventListener('click',function(e){ e.stopPropagation(); if(langWrapper.getAttribute('data-open')==='true'){closeLang();}else{openLang();} });
+    langMenu.querySelectorAll('a').forEach(function(o){ o.addEventListener('click',closeLang); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&langWrapper.getAttribute('data-open')==='true'){closeLang();} });
+    document.addEventListener('click',function(e){ if(langWrapper.getAttribute('data-open')==='true'&&!langWrapper.contains(e.target)&&!langBtn.contains(e.target)){closeLang();} });
   }
 
   // Theme toggle
@@ -77,50 +79,47 @@ export function renderHeader(locale, route) {
         </div>
       </details>`;
     }
-    return `<a href="${r.startsWith('/' + locale + '/') ? r : lp(locale, r)}" class="px-3 py-2 rounded-md text-sm font-medium text-gray-400 hover:text-white hover:bg-gray-800 transition-colors">${esc(label)}</a>`;
+    return `<a href="${r.startsWith('/' + locale + '/') ? r : lp(locale, r)}" class="tm-nav-link">${esc(label)}</a>`;
   }).join('\n        ');
 
   const langs = LOCALES.map((l) => {
     const href = lp(l.code, '/' + (route === '/' ? '' : route.replace(/^\//, '')));
     const isActive = l.code === locale;
     const codeLabel = l.code.toUpperCase();
-    return `<a href="${href}" hreflang="${l.code}" data-tm-lang-item class="flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors ${isActive ? 'bg-gray-700 text-white border border-gray-500' : 'text-gray-400 hover:bg-gray-700 hover:text-white border border-transparent'}"><span class="text-gray-500 font-mono text-xs min-w-[24px]">${codeLabel}</span><span class="flex-1 min-w-0 truncate">${esc(l.label)}</span>${isActive ? '<span class="text-brand-500">✓</span>' : ''}</a>`;
+    return `<a href="${href}" hreflang="${l.code}" class="tm-lang-item${isActive ? ' tm-lang-item-active' : ''}"><span class="text-gray-500 font-mono text-xs min-w-[24px]">${codeLabel}</span><span class="flex-1 min-w-0 truncate">${esc(l.label)}</span>${isActive ? '<span class="text-brand-500">✓</span>' : ''}</a>`;
   }).join('\n        ');
 
   // Skip-to-content link (accessibility)
-  const skipLink = `<a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:text-white focus:bg-brand-500 focus:rounded">Skip to content</a>`;
+  const skipLink = `<a href="#main-content" class="skip-link">Skip to content</a>`;
 
-  return `<header class="tm-header sticky top-0 z-50 border-b border-gray-800 bg-gray-900/90 backdrop-blur-md">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  return `<header class="tm-header">
+    <div class="tm-header-inner">
       ${skipLink}
-      <div class="flex flex-row items-center justify-between h-16 relative">
-        <!-- Brand -->
-        <a href="${home}" class="flex items-center gap-2 text-white font-bold text-xl whitespace-nowrap shrink-0">
-          <span class="text-brand-500">${icon('download', 20, 'ico')}</span>
-          <span>${SITE}</span>
-        </a>
+      <!-- Brand -->
+      <a href="${home}" class="tm-brand">
+        <span class="text-brand-500">${icon('download', 20, 'ico')}</span>
+        <span>${SITE}</span>
+      </a>
 
-        <!-- Nav (hidden on mobile) -->
-        <nav class="hidden md:flex items-center gap-4 whitespace-nowrap shrink-0" aria-label="Main">${items}</nav>
+      <!-- Nav (hidden on mobile) -->
+      <nav class="tm-nav" aria-label="Main">${items}</nav>
 
-        <!-- Actions -->
-        <div class="flex flex-row items-center gap-3 shrink-0 whitespace-nowrap">
-          <!-- Theme toggle -->
-          <button type="button" class="tm-btn p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 transition-colors shrink-0 whitespace-nowrap" data-tm-theme-toggle aria-label="Toggle theme">
-            <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
-            <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+      <!-- Actions -->
+      <div class="tm-actions">
+        <!-- Theme toggle -->
+        <button type="button" class="tm-icon-btn" data-tm-theme-toggle aria-label="Toggle theme" title="Toggle theme">
+          ${icon('sun', 16, 'ico')}
+        </button>
+
+        <!-- Language toggle -->
+        <div class="tm-lang-wrapper" data-open="false">
+          <button type="button" class="tm-lang-trigger" data-tm-lang-btn aria-expanded="false" aria-haspopup="listbox" aria-label="${ui.common.language}">
+            <span class="w-5 h-5">${icon('globe', 16, 'ico')}</span>
+            <span class="font-medium text-sm">${currentCode}</span>
+            <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
-
-          <!-- Language toggle -->
-          <div class="relative tm-lang-btn shrink-0 whitespace-nowrap">
-            <button type="button" class="flex items-center gap-2 px-3 py-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 transition-colors shrink-0 whitespace-nowrap" data-tm-lang-btn aria-haspopup="dialog" aria-label="${ui.common.language}">
-              <span class="w-5 h-5">${icon('globe', 16, 'ico')}</span>
-              <span class="font-medium text-sm">${currentCode}</span>
-              <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-            </button>
-            <div data-tm-lang-dropdown class="hidden absolute right-0 z-50 mt-1 w-64 bg-gray-900/95 backdrop-blur-md border border-gray-700 rounded-lg shadow-2xl overflow-hidden">
-              <div class="flex flex-col gap-1 p-2">${langs}</div>
-            </div>
+          <div class="tm-lang-menu">
+            ${langs}
           </div>
         </div>
       </div>

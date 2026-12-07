@@ -133,6 +133,32 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .tm-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;font-size:1rem;cursor:pointer;transition:background-color 0.2s,border-color 0.2s,color 0.2s}
 .tm-btn:hover{background:var(--bg);border-color:var(--brand);color:var(--text)}
 .tm-lang-btn{position:relative;display:inline-flex;align-items:center}
+/* Skip link: accessible on Tab, zero layout shift */
+.skip-link{position:absolute;left:-9999px;top:0.75rem;z-index:100;padding:0.5rem 0.875rem;border-radius:0.5rem;background:var(--bg);color:var(--text);font-size:0.875rem;font-weight:600;text-decoration:none;border:1px solid var(--line)}
+.skip-link:focus{left:1rem}
+/* Main sticky header bar */
+.tm-header-inner{max-width:1200px;margin:0 auto;padding:0.75rem 1.25rem;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:1rem}
+/* Brand logo on the left */
+.tm-brand{display:inline-flex;align-items:center;gap:0.5rem;font-weight:800;font-size:1.125rem;white-space:nowrap;flex-shrink:0;text-decoration:none;color:inherit}
+/* Desktop nav links */
+.tm-nav{display:none}
+@media(min-width:768px){.tm-nav{display:flex;flex-direction:row;align-items:center;gap:1.25rem;flex-shrink:0}}
+.tm-nav a,.tm-nav button{display:inline-flex;align-items:center;gap:0.25rem;font-size:0.9375rem;font-weight:500;white-space:nowrap;flex-shrink:0;text-decoration:none;color:inherit}
+/* Right-side controls (theme toggle, language selector, mobile menu) */
+.tm-actions{display:flex;flex-direction:row;align-items:center;gap:0.5rem;flex-shrink:0}
+.tm-icon-btn,.tm-lang-trigger{display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:0.375rem;height:2.25rem;padding:0 0.625rem;border:1px solid var(--line);border-radius:0.5rem;background:transparent;font-size:0.875rem;font-weight:600;white-space:nowrap;flex-shrink:0;cursor:pointer;color:inherit}
+@media(min-width:768px){.tm-mobile-toggle{display:none}}
+/* Language switcher container + collapsed dropdown */
+.tm-lang-wrapper{position:relative;display:inline-flex;align-items:center;flex-shrink:0}
+.tm-lang-menu{display:none;position:absolute;right:0;top:calc(100% + 0.5rem);min-width:11rem;padding:0.375rem;border-radius:0.75rem;border:1px solid var(--line);background:var(--card);box-shadow:0 10px 25px rgba(0,0,0,0.4);z-index:60}
+.tm-lang-menu.is-open,.tm-lang-wrapper[data-open="true"] .tm-lang-menu,details[open]>.tm-lang-menu{display:flex;flex-direction:column;gap:0.125rem}
+.tm-lang-menu a{display:flex;align-items:center;justify-content:space-between;gap:0.5rem;padding:0.45rem 0.65rem;border-radius:0.5rem;font-size:0.875rem;white-space:nowrap;text-decoration:none;color:inherit}
+.tm-lang-menu a:hover{background:var(--line)}
+/* Nav links inside .tm-nav */
+.tm-nav-link{display:inline-flex;align-items:center;gap:0.25rem;font-size:0.9375rem;font-weight:500;white-space:nowrap;flex-shrink:0;text-decoration:none;color:inherit;padding:0.5rem 0.75rem;border-radius:0.5rem}
+.tm-nav-link:hover{background:var(--line);color:var(--text)}
+/* Language dropdown items (base styling comes from .tm-lang-menu a) */
+.tm-lang-item-active{background:var(--line);color:var(--text);border:1px solid var(--brand)}
 `;
 
 export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown close.
