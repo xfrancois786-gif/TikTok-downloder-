@@ -159,6 +159,19 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .tm-nav-link:hover{background:var(--line);color:var(--text)}
 /* Language dropdown items (base styling comes from .tm-lang-menu a) */
 .tm-lang-item-active{background:var(--line);color:var(--text);border:1px solid var(--brand)}
+/* Tools dropdown menu links */
+.tm-nav-menu-item{display:block;padding:0.5rem 0.75rem;font-size:0.875rem;color:var(--muted);text-decoration:none;border-radius:0.5rem}
+.tm-nav-menu-item:hover{background:var(--line);color:var(--text)}
+/* Language item parts */
+.tm-lang-code{color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:0.75rem;font-weight:600;min-width:24px}
+.tm-lang-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tm-lang-check{color:var(--brand)}
+/* Icon sizing */
+.tm-icon-sm{width:16px;height:16px}
+.tm-icon-md{width:20px;height:20px}
+/* Text colors */
+.tm-text-brand{color:var(--brand)}
+.tm-text-muted{color:var(--muted)}
 `;
 
 export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown close.
@@ -170,17 +183,15 @@ export const MAIN_JS = `// TiktMeta UI: theme toggle + language modal + dropdown
     document.documentElement.setAttribute('data-theme',next);
     try{localStorage.setItem('theme',next);}catch(e){}
   }); }
-  var popover=document.querySelector('[data-lang-popover]');
-  var openBtn=document.querySelector('[data-lang-open]');
-  if(popover&&openBtn){
-    var opts=[].slice.call(popover.querySelectorAll('.lang-item'));
-    var position = function(){}; // Popover positioned by CSS: top:100%; right:0 relative to header-inner
-    function open(){ popover.hidden=false; }
-    function close(){ popover.hidden=true; }
-    openBtn.addEventListener('click',function(e){ e.stopPropagation(); open(); });
-    popover.querySelectorAll('.lang-item').forEach(function(o){ o.addEventListener('click',close); });
-    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!popover.hidden)close(); });
-    document.addEventListener('click',function(e){ if(!popover.hidden&&!popover.contains(e.target)&&!openBtn.contains(e.target))close(); });
+  var langBtn=document.querySelector('.tm-lang-trigger');
+  var langMenu=document.querySelector('.tm-lang-menu');
+  if(langBtn&&langMenu){
+    function closeLang(){ langMenu.classList.remove('is-open'); langBtn.setAttribute('aria-expanded','false'); }
+    function openLang(){ langMenu.classList.add('is-open'); langBtn.setAttribute('aria-expanded','true'); }
+    langBtn.addEventListener('click',function(e){ e.stopPropagation(); if(langMenu.classList.contains('is-open')){closeLang();}else{openLang();} });
+    langMenu.querySelectorAll('a').forEach(function(o){ o.addEventListener('click',closeLang); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&langMenu.classList.contains('is-open')){closeLang();} });
+    document.addEventListener('click',function(e){ if(langMenu.classList.contains('is-open')&&!langMenu.contains(e.target)&&!langBtn.contains(e.target)){closeLang();} });
   }
   document.addEventListener('click',function(e){ document.querySelectorAll('.nav-drop').forEach(function(d){ if(!d.contains(e.target))d.removeAttribute('open'); }); });
   var menuBtn=document.querySelector('[data-menu-toggle]');
