@@ -118,8 +118,8 @@ export function renderHeader(locale, route) {
               <span class="font-medium text-sm">${currentCode}</span>
               <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
-            <div data-tm-lang-dropdown class="hidden absolute right-0 z-50 mt-1 w-72 bg-gray-900/95 backdrop-blur-md border border-gray-700 rounded-lg shadow-2xl overflow-hidden">
-              <div class="grid grid-cols-2 gap-2 p-3">${langs}</div>
+            <div data-tm-lang-dropdown class="hidden absolute right-0 z-50 mt-1 w-64 bg-gray-900/95 backdrop-blur-md border border-gray-700 rounded-lg shadow-2xl overflow-hidden">
+              <div class="flex flex-col gap-1 p-2">${langs}</div>
             </div>
           </div>
         </div>
