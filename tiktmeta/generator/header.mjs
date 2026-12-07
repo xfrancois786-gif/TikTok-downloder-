@@ -87,29 +87,33 @@ export function renderHeader(locale, route) {
     return `<a href="${href}" hreflang="${l.code}" data-tm-lang-item class="flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors ${isActive ? 'bg-gray-700 text-white border border-gray-500' : 'text-gray-400 hover:bg-gray-700 hover:text-white border border-transparent'}"><span class="text-gray-500 font-mono text-xs min-w-[24px]">${codeLabel}</span><span class="flex-1 min-w-0 truncate">${esc(l.label)}</span>${isActive ? '<span class="text-brand-500">✓</span>' : ''}</a>`;
   }).join('\n        ');
 
+  // Skip-to-content link (accessibility)
+  const skipLink = `<a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:text-white focus:bg-brand-500 focus:rounded">Skip to content</a>`;
+
   return `<header class="tm-header sticky top-0 z-50 border-b border-gray-800 bg-gray-900/90 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16 relative">
+      ${skipLink}
+      <div class="flex flex-row items-center justify-between h-16 relative">
         <!-- Brand -->
-        <a href="${home}" class="flex items-center gap-2 text-white font-bold text-xl">
+        <a href="${home}" class="flex items-center gap-2 text-white font-bold text-xl whitespace-nowrap shrink-0">
           <span class="text-brand-500">${icon('download', 20, 'ico')}</span>
           <span>${SITE}</span>
         </a>
 
         <!-- Nav (hidden on mobile) -->
-        <nav class="hidden md:flex items-center gap-4" aria-label="Main">${items}</nav>
+        <nav class="hidden md:flex items-center gap-4 whitespace-nowrap shrink-0" aria-label="Main">${items}</nav>
 
         <!-- Actions -->
-        <div class="flex items-center gap-3">
+        <div class="flex flex-row items-center gap-3 shrink-0 whitespace-nowrap">
           <!-- Theme toggle -->
-          <button type="button" class="tm-btn p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 transition-colors" data-tm-theme-toggle aria-label="Toggle theme">
+          <button type="button" class="tm-btn p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 transition-colors shrink-0 whitespace-nowrap" data-tm-theme-toggle aria-label="Toggle theme">
             <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
             <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
           </button>
 
           <!-- Language toggle -->
-          <div class="relative tm-lang-btn">
-            <button type="button" class="flex items-center gap-2 px-3 py-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 transition-colors" data-tm-lang-btn aria-haspopup="dialog" aria-label="${ui.common.language}">
+          <div class="relative tm-lang-btn shrink-0 whitespace-nowrap">
+            <button type="button" class="flex items-center gap-2 px-3 py-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 transition-colors shrink-0 whitespace-nowrap" data-tm-lang-btn aria-haspopup="dialog" aria-label="${ui.common.language}">
               <span class="w-5 h-5">${icon('globe', 16, 'ico')}</span>
               <span class="font-medium text-sm">${currentCode}</span>
               <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>

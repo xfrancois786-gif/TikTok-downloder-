@@ -219,7 +219,7 @@ function shell({ title, description, locale, makeUrl, jsonLd, body, script = tru
   return `${head({ title, description, locale, makeUrl, jsonLd, noindex })}
 <body>
   ${renderHeader(locale, route)}
-  <main class="wrap main">
+  <main id="main-content" class="wrap main">
     ${body}
   </main>
   ${footer(locale)}
