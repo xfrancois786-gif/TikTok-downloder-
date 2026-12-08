@@ -112,7 +112,7 @@ export function renderHeader(locale, route) {
 
         <!-- Language toggle -->
         <div class="tm-lang-wrapper">
-          <button type="button" class="tm-lang-trigger" data-tm-lang-btn aria-expanded="false" aria-haspopup="listbox" aria-label="${ui.common.language}">
+          <button type="button" class="tm-lang-trigger" data-tm-lang-btn aria-expanded="false" aria-haspopup="listbox" aria-label="${currentCode} - ${ui.common.language}">
             <span class="tm-icon-sm">${icon('globe', 16, 'ico')}</span>
             <span class="tm-lang-code">${currentCode}</span>
             <svg class="tm-icon-sm tm-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
