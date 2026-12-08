@@ -74,7 +74,9 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <meta name="twitter:description" content="${esc(metaDesc)}" />
   <meta name="twitter:image" content="${DOMAIN}/assets/img/og-image.jpg" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
+  <link rel="sitemap" type="application/xml" href="${DOMAIN}/sitemap.xml" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
   <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
   <style>${MIN_CSS}</style>
