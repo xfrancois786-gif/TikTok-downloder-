@@ -283,7 +283,7 @@ export function home(locale) {
   ${guide.sections.length ? `<article class="post-body section"><h2>${esc(guide.title)}</h2>${guide.lead ? `<p class="lead">${esc(guide.lead)}</p>` : ''}${guide.sections.map((s) => `<h3>${esc(s.h)}</h3><p>${esc(s.p)}</p>`).join('\n    ')}</article>` : ''}
   ${home.responsible ? `<section class="section"><div class="card"><p class="muted">${esc(home.responsible)}</p></div></section>` : ''}
   ${faq.items.length ? `<section class="section"><h2>${esc(faq.title)}</h2>${faq.lead ? `<p class="lead">${esc(faq.lead)}</p>` : ''}${faq.items.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</section>` : ''}
-  <section class="section"><div class="card cta"><h2 style="margin-top:0">${ui.cta.title}</h2><p class="muted">${ui.cta.text}</p><p><a class="dl-btn" href="#dl">${ui.common.getStarted}</a></p></div></section>`;
+  <section class="section"><div class="card cta"><h2 class="mt0">${ui.cta.title}</h2><p class="muted">${ui.cta.text}</p><p><a class="dl-btn" href="#dl">${ui.common.getStarted}</a></p></div></section>`;
   return shell({ title: ui.hero.title, description: ui.hero.subtitle, locale, makeUrl: (lc) => lp(lc, '/'), jsonLd: faqLd ? [ld, faqLd] : ld, body });
 }
 
@@ -361,7 +361,7 @@ export function toolPage(locale, tool) {
     ? `<section class="section"><h2>${esc(tp.compat.title)}</h2>${tp.compat.lead ? `<p class="lead">${esc(tp.compat.lead)}</p>` : ''}<div class="compat-grid">${(tp.compat.items || []).map((it) => `<div class="compat-item"><strong>${esc(it[0])}</strong><span>${esc(it[1])}</span></div>`).join('')}</div></section>`
     : '';
   const responsible = tp.responsible
-    ? `<section class="section"><div class="card"><h3 style="margin-top:0">${esc(ui.common.responsibleUse || 'Responsible Use')}</h3><p class="muted">${esc(tp.responsible)}</p></div></section>`
+    ? `<section class="section"><div class="card"><h3 class="mt0">${esc(ui.common.responsibleUse || 'Responsible Use')}</h3><p class="muted">${esc(tp.responsible)}</p></div></section>`
     : '';
   const body = `
   <div class="crumbs"><a href="${lp(locale, '/')}">${ui.nav.home}</a> / <a href="${lp(locale, '/tools')}">${ui.nav.tools}</a> / ${esc(tool.title)}</div>
@@ -390,7 +390,7 @@ export function toolPage(locale, tool) {
     }).join('')}</div>
   </section>
   ${relatedPagesHtml(tool.slug, 'tool', locale, ui)}
-  <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
+  <section class="section"><div class="card cta"><h2 class="mt0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
   return shell({ title: tool.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.toolSlugs || {})[tool.slug] || SHORT_SLUGS[tool.slug] || tool.slug; return lp(lc, '/tools/' + s); }, jsonLd: ld, body });
 }
 
@@ -435,7 +435,7 @@ export function alternativePage(locale, alt) {
   <section class="section"><h2>${ui.common.relatedTools || 'Related Tools'}</h2><p class="lead">${ui.common.otherToolsLead || 'Everything you can save from TikTok'}</p>
     <div class="grid tool-grid">${localizedTools(locale).slice(0, 8).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>
-  <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
+  <section class="section"><div class="card cta"><h2 class="mt0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
   return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: alt.noindex });
 }
 
@@ -527,7 +527,7 @@ export function infoPage(locale, page) {
     .map((f) => `<div class="card feature-card"><span class="feature-ico ico-wrap">${icon(f.icon, 22, 'ico')}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`)
     .join('\n      ');
   const cta = b.cta
-    ? `<section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(b.cta.title)}</h2><p class="muted">${esc(b.cta.text)}</p><p><a class="dl-btn" href="${lp(locale, '/')}">${esc(b.cta.label || ui.common.getStarted)}</a></p></div></section>`
+    ? `<section class="section"><div class="card cta"><h2 class="mt0">${esc(b.cta.title)}</h2><p class="muted">${esc(b.cta.text)}</p><p><a class="dl-btn" href="${lp(locale, '/')}">${esc(b.cta.label || ui.common.getStarted)}</a></p></div></section>`
     : '';
   const body = `
   <div class="crumbs"><a href="${lp(locale, '/')}">${ui.nav.home}</a> / ${esc(title)}</div>

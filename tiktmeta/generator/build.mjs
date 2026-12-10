@@ -209,6 +209,7 @@ function buildSlugMaps(locales) {
 
 async function writeRobotsAndSitemaps(locales) {
   await w('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${DOMAIN}/sitemap.xml\n`);
+  await w('llms.txt', `# TiktMeta\n\n> TiktMeta is a free online TikTok video downloader. Download TikTok videos without watermark in original quality. No registration required.\n\n## Main Features\n- Download TikTok videos without watermark\n- Save TikTok videos in original quality (no re-encoding)\n- Convert TikTok to MP3 audio\n- Download TikTok HD videos\n- Remove watermarks from TikTok videos\n\n## Pages\n- Home: ${DOMAIN}/\n- TikTok Downloader: ${DOMAIN}/tools/tiktok-downloader\n- No Watermark: ${DOMAIN}/tools/tiktok-no-watermark\n- HD Downloader: ${DOMAIN}/tools/tiktok-hd\n- To MP3: ${DOMAIN}/tools/tiktok-to-mp3\n- To MP4: ${DOMAIN}/tools/tiktok-to-mp4\n- Watermark Remover: ${DOMAIN}/tools/watermark-remover\n- Blog: ${DOMAIN}/blog\n- Sitemap: ${DOMAIN}/sitemap.xml\n`);
   const tools = [], blog = [], pages = [], redirects = [];
   const { toolsMap, blogMap, pagesMap } = buildSlugMaps(locales);
 

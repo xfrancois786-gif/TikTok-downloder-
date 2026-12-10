@@ -35,7 +35,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .tool-card .go{display:inline-block;margin-top:10px;color:var(--text);font-weight:700;font-size:14px}
 .step-num{display:inline-block;background:var(--brand);color:#fff;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;font-weight:700;margin-bottom:10px}
 .feature-ico{display:inline-flex;color:var(--brand);margin-bottom:10px}
-.feature-card h3{margin-top:0}
+.feature-card h3,.mt0{margin-top:0}
 .post-body h3{margin:22px 0 6px;font-size:18px}
 .stats-row{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0 6px}
 .stat{flex:1 1 120px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
