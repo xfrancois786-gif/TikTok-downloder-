@@ -2,7 +2,7 @@
 // Self-contained: exports renderHeader(locale, route) + headerJS.
 // All styling via .tm-* classes defined in assets.mjs CSS.
 
-import { LOCALES, DEFAULT_LOCALE, lp } from './i18n.mjs';
+import { LOCALES, DEFAULT_LOCALE, lp, hreflangTag } from './i18n.mjs';
 import { getContent, localizedPages } from './content.mjs';
 import { icon } from './icons.mjs';
 
@@ -85,7 +85,7 @@ export function renderHeader(locale, route) {
     const href = lp(l.code, '/' + (route === '/' ? '' : route.replace(/^\//, '')));
     const isActive = l.code === locale;
     const codeLabel = l.code.toUpperCase();
-    return `<a href="${href}" hreflang="${l.code}" class="tm-lang-item${isActive ? ' tm-lang-item-active' : ''}"><span class="tm-lang-code">${codeLabel}</span><span class="tm-lang-name">${esc(l.label)}</span>${isActive ? '<span class="tm-lang-check">✓</span>' : ''}</a>`;
+    return `<a href="${href}" hreflang="${hreflangTag(l.code)}" class="tm-lang-item${isActive ? ' tm-lang-item-active' : ''}"><span class="tm-lang-code">${codeLabel}</span><span class="tm-lang-name">${esc(l.label)}</span>${isActive ? '<span class="tm-lang-check">✓</span>' : ''}</a>`;
   }).join('\n        ');
 
   // Skip-to-content link (accessibility)

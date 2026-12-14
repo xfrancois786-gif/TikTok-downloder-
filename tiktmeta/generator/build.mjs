@@ -4,7 +4,7 @@ import { mkdir, writeFile, rm } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TOOLS, BLOG, PAGES, TOOL_CATEGORIES, BLOG_CATEGORIES, COUNTS, ROOT_LEVEL_BLOG_SLUGS } from './data.mjs';
-import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
+import { LOCALES, DEFAULT_LOCALE, lp, RTL, hreflangTag } from './i18n.mjs';
 import { localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import * as T from './templates.mjs';
 import { CSS, MAIN_JS, DL_JS, LOGO, OG, HERO, JPG_B64, MIN_CSS, MIN_MAIN_JS, MIN_DL_JS } from './assets.mjs';
@@ -66,9 +66,9 @@ async function buildLocale(locale) {
     const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(b.slug);
     const route = isRootLevel ? `/${b.urlSlug}` : `/blog/${b.urlSlug}`;
     if (isRootLevel) {
-      // Non-English alternative pages fall back to English rich content;
-      // noindex them until proper translations exist.
-      await w(p(route), T.alternativePage(locale, { ...b, noindex: locale !== DEFAULT_LOCALE }));
+      // Alternative pages have full localized rich content in every built
+      // locale (content/items/<locale>-blog-alt.json) — indexable everywhere.
+      await w(p(route), T.alternativePage(locale, b));
     } else {
       await w(p(route), T.blogPost(locale, b));
     }
@@ -173,7 +173,7 @@ function buildCanonicalEntries(makeUrl, locales) {
       `  <url>\n    <loc>${loc}</loc>\n${valid
         .map(
           (e) =>
-            `    <xhtml:link rel=\"alternate\" hreflang=\"${e.code}\" href=\"${e.loc}\" />`
+            `    <xhtml:link rel=\"alternate\" hreflang=\"${hreflangTag(e.code)}\" href=\"${e.loc}\" />`
         )
         .join('\n')}\n${xDefault}\n  </url>`
   );
@@ -234,8 +234,8 @@ async function writeRobotsAndSitemaps(locales) {
     const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(slug);
     const makeUrl = (lc) => {
       const s = slugMap.get(lc) || slug;
-      // Non-English alternative (root-level) pages are noindexed — exclude from sitemap.
-      if (isRootLevel && lc !== DEFAULT_LOCALE) return null;
+      // Alternative (root-level) pages are fully localized + indexable in
+      // every locale, so they are sitemapped like any other blog post.
       return url(isRootLevel ? `/${s}` : `/blog/${s}`, lc);
     };
     blog.push(...buildCanonicalEntries(makeUrl, locales));

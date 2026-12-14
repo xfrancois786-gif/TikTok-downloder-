@@ -72,26 +72,27 @@ for (const loc of LOCALES) {
   assert(descMatch && descMatch[1].length > 0, `${loc} homepage has non-empty description`);
 }
 
-// --- 4. Alternative pages: noindex for non-English ---
-console.log('\n=== 4. Alternative pages: noindex for non-English ===');
+// --- 4. Alternative pages: fully localized + indexable in every locale ---
+console.log('\n=== 4. Alternative pages: localized, indexable, country-code hreflang ===');
 const altSlugs = ['alternative-for-snaptik','alternative-for-tiksnap','alternative-for-savefrom','alternative-for-ssstik','alternative-for-tikmate','alternative-for-trendsee'];
+const HREFLANG_TAGS = { en: 'en', es: 'es-ES', fr: 'fr-FR', pt: 'pt-BR', de: 'de-DE', ar: 'ar-EG', hi: 'hi-IN', zh: 'zh-Hans', ja: 'ja-JP', ru: 'ru-RU' };
 for (const slug of altSlugs) {
   for (const loc of LOCALES) {
     const prefix = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
-    const path = join(ROOT, prefix, slug, 'index.html');
+    // Localized urlSlug from content/<loc>.json (blogSlugs), else English slug.
+    let urlSlug = slug;
+    try { urlSlug = JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8')).blogSlugs?.[slug] || slug; } catch {}
+    const path = join(ROOT, prefix, urlSlug, 'index.html');
+    assert(existsSync(path), `${loc} ${slug} exists at ${prefix}${urlSlug}/`);
     if (!existsSync(path)) continue;
     const html = readFileSync(path, 'utf8');
-    const isNoindex = html.includes('noindex');
-    const hasHreflang = html.includes('hreflang=');
-    if (loc === DEFAULT_LOCALE) {
-      assert(!isNoindex, `English ${slug} is indexable`);
-      assert(hasHreflang, `English ${slug} has hreflang`);
-    } else {
-      assert(isNoindex, `${loc} ${slug} is noindexed`);
-      // Non-English noindex pages should NOT have hreflang (except possibly x-default handled in code)
-      const hreflangCount = (html.match(/hreflang=/g) || []).length;
-      assert(hreflangCount <= 1, `${loc} ${slug} has no locale-specific hreflang (count=${hreflangCount})`);
-    }
+    const headSection = html.slice(0, html.indexOf('</head>'));
+    assert(!html.includes('noindex'), `${loc} ${slug} is indexable`);
+    assert(html.includes(`<html lang="${HREFLANG_TAGS[loc]}"`), `${loc} ${slug} html lang=${HREFLANG_TAGS[loc]}`);
+    const headHreflang = (headSection.match(/hreflang=/g) || []).length;
+    assert(headHreflang === 11, `${loc} ${slug} head hreflang cluster = 11 (10 locales + x-default, found ${headHreflang})`);
+    assert(headSection.includes('hreflang="pt-BR"') && headSection.includes('hreflang="es-ES"') && headSection.includes('hreflang="zh-Hans"'), `${loc} ${slug} uses country-code hreflang`);
+    assert(!headSection.includes('hreflang="pt"') && !headSection.includes('hreflang="es"'), `${loc} ${slug} has no bare-language hreflang`);
     const descMatch = html.match(/<meta name="description" content="([^"]*)"/);
     assert(descMatch && descMatch[1].length > 0, `${loc} ${slug} has non-empty description`);
   }
@@ -109,16 +110,21 @@ if (urlMatches) {
   }
 }
 assert(spaceUrls === 0, `Sitemap: 0 URLs with spaces (found ${spaceUrls})`);
-assert(urlMatches && urlMatches.length === 529, `Sitemap: 529 URLs (found ${urlMatches ? urlMatches.length : 0})`);
+assert(urlMatches && urlMatches.length === 583, `Sitemap: 583 URLs (found ${urlMatches ? urlMatches.length : 0})`);
 
-// Non-English alternative pages should NOT be in sitemap
+// Localized alternative pages ARE in sitemap, with country-code hreflang tags
 for (const slug of altSlugs) {
   for (const loc of LOCALES) {
-    if (loc === DEFAULT_LOCALE) continue;
-    const expected = `https://tiktmeta.com/${loc}/${slug}/`;
-    assert(!sitemap.includes(expected), `Sitemap excludes ${loc}/${slug}/`);
+    let urlSlug = slug;
+    try { urlSlug = JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8')).blogSlugs?.[slug] || slug; } catch {}
+    const expected = loc === DEFAULT_LOCALE ? `https://tiktmeta.com/${urlSlug}` : `https://tiktmeta.com/${loc}/${urlSlug}`;
+    assert(sitemap.includes(expected), `Sitemap includes ${loc}/${urlSlug}/`);
   }
 }
+assert(sitemap.includes('hreflang="pt-BR"'), 'Sitemap: pt-BR hreflang present');
+assert(sitemap.includes('hreflang="es-ES"'), 'Sitemap: es-ES hreflang present');
+assert(sitemap.includes('hreflang="zh-Hans"'), 'Sitemap: zh-Hans hreflang present');
+assert(!sitemap.includes('hreflang="pt"'), 'Sitemap: no bare pt hreflang');
 
 // --- 6. Redirect map: no self-redirects ---
 console.log('\n=== 6. Redirect map: no self-redirects ===');

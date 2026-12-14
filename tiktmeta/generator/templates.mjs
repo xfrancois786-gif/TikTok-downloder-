@@ -1,6 +1,6 @@
 // TiktMeta HTML templates (content-driven, per-locale with English fallback).
 import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP, RELATED_SIBLINGS, ROOT_LEVEL_BLOG_SLUGS, SHORT_SLUGS, SHORT_BLOG_SLUGS, SHORT_PAGE_SLUGS } from './data.mjs';
-import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
+import { LOCALES, DEFAULT_LOCALE, lp, RTL, hreflangTag } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
 import { MIN_CSS } from './assets.mjs';
 import { headerJS, renderHeader } from './header.mjs';
@@ -38,12 +38,11 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   let hreflangs = '';
   let xDefault = '';
   if (!noindex) {
-    // Cluster: all locales by default; restricted pages (e.g. English-only
-    // alternative pages whose other locales are noindexed) pass hreflangLocales
-    // so we never point hreflang at noindexed URLs (Google ignores those).
+    // Cluster: all locales by default; a restricted page may pass
+    // hreflangLocales so we never point hreflang at noindexed URLs.
     const codes = hreflangLocales || LOCALES.map((l) => l.code);
     hreflangs = codes.map(
-      (code) => `<link rel="alternate" hreflang="${code}" href="${DOMAIN + makeUrl(code)}" />`
+      (code) => `<link rel="alternate" hreflang="${hreflangTag(code)}" href="${DOMAIN + makeUrl(code)}" />`
     ).join('\n    ');
     xDefault = `<link rel="alternate" hreflang="x-default" href="${DOMAIN + makeUrl(DEFAULT_LOCALE)}" />`;
   }
@@ -53,7 +52,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   const graph = [ORG_LD, WEBSITE_LD, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
   const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
   return `<!doctype html>
-<html lang="${locale}" dir="${RTL.has(locale) ? 'rtl' : 'ltr'}">
+<html lang="${hreflangTag(locale)}" dir="${RTL.has(locale) ? 'rtl' : 'ltr'}">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -440,7 +439,7 @@ export function alternativePage(locale, alt) {
     <div class="grid tool-grid">${localizedTools(locale).slice(0, 8).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>
   <section class="section"><div class="card cta"><h2 class="mt0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: alt.noindex, hreflangLocales: [DEFAULT_LOCALE] });
+  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: alt.noindex });
 }
 
 export function blogIndex(locale) {

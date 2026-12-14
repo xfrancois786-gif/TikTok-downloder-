@@ -19,6 +19,26 @@ export const LOCALES = [
 
 export const RTL = new Set(['ar', 'ur', 'fa', 'he']);
 
+// Country/script-qualified hreflang tags (BCP 47). Locale codes above stay
+// bare for URL paths (/pt/, /es/); hreflang + <html lang> use these fuller
+// tags so Google can target e.g. pt-BR vs pt-PT audiences precisely.
+export const HREFLANG = {
+  en: 'en',
+  es: 'es-ES',
+  fr: 'fr-FR',
+  pt: 'pt-BR',
+  de: 'de-DE',
+  ar: 'ar-EG',
+  hi: 'hi-IN',
+  zh: 'zh-Hans',
+  ja: 'ja-JP',
+  ru: 'ru-RU',
+};
+
+export function hreflangTag(locale) {
+  return HREFLANG[locale] || locale;
+}
+
 // English UI strings (full). Other locales fall back to these until translated.
 export const UI = {
   en: {
