@@ -100,6 +100,11 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .badge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--muted)}
 .fineprint{color:var(--muted);font-size:13px;margin:4px 0}
 .footer-bottom{padding:20px;border-top:1px solid var(--line);display:flex;gap:20px;flex-wrap:wrap}
+.footer-bottom-right{margin-inline-start:auto;display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:end}
+.social-links{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.social-link{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;color:var(--muted)}
+.social-link:hover{color:var(--brand);border-color:var(--brand)}
+.social-link:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .muted{color:var(--muted)}
 .btn-menu{display:none}
 .nav-mobile{display:none}

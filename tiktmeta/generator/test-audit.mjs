@@ -319,6 +319,43 @@ for (const loc of LOCALES) {
   assert(!bottom.includes(c.independent), `${loc} footer-bottom has no duplicated disclaimer`);
 }
 
+// --- 17. Footer right side: Made with + social row under it (≥5 platforms configured) ---
+console.log('\n=== 17. Footer right-side social block ===');
+{
+  const tpl = readFileSync(join(process.cwd(), 'templates.mjs'), 'utf8');
+  const socialBlock = tpl.match(/const SOCIALS = \[([\s\S]*?)\n\];/)?.[1] || '';
+  const platforms = [...socialBlock.matchAll(/name: '([^']+)'/g)].map((m) => m[1]);
+  const configuredUrls = [...socialBlock.matchAll(/url: '(https:[^']*)'/g)].map((m) => m[1]);
+  assert(platforms.length >= 5, `SOCIALS config has at least 5 platforms (found ${platforms.length}: ${platforms.join(', ')})`);
+  assert(new Set(platforms).size === platforms.length, 'SOCIALS platforms are unique');
+  assert(!configuredUrls.some((u) => /tiksnap|leon4rdo|0xleon4rdo/i.test(u)), 'SOCIALS never links to TikSnap.es accounts');
+  assert(!socialBlock.includes("url: '#'") && !socialBlock.includes('url: "#"'), 'SOCIALS has no placeholder # URLs');
+  for (const loc of LOCALES) {
+    const pre = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
+    const html = readFileSync(join(ROOT, pre, 'index.html'), 'utf8');
+    const bottomRight = html.match(/<div class="footer-bottom-right">([\s\S]*?)<\/div>\s*<\/div>\s*<\/footer>/)?.[1] || '';
+    assert(!!bottomRight, `${loc} footer-bottom-right (right side) present`);
+    const locData = JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8'));
+    const c = locData.ui?.common || {};
+    assert(!!c.madeWith && bottomRight.includes(c.madeWith), `${loc} right side shows localized Made with line`);
+    assert(!!c.madeIn && bottomRight.includes(c.madeIn), `${loc} right side shows localized made-in place`);
+    const socialAnchors = [...bottomRight.matchAll(/<a class="social-link" href="([^"]+)"([^>]*)>/g)];
+    assert(socialAnchors.length === configuredUrls.length, `${loc} renders exactly the configured social links (${socialAnchors.length} rendered / ${configuredUrls.length} configured)`);
+    for (const [, href, attrs] of socialAnchors) {
+      assert(/^https:\/\//.test(href), `${loc} social link is https (${href})`);
+      assert(attrs.includes('target="_blank"') && attrs.includes('rel="noopener"'), `${loc} social link ${href} target=_blank rel=noopener`);
+      assert(/aria-label="TiktMeta [^"]+"/.test(attrs), `${loc} social link has TiktMeta aria-label`);
+    }
+    if (configuredUrls.length >= 5) {
+      assert(socialAnchors.length >= 5, `${loc} shows at least 5 social icons once URLs are configured`);
+      // Social row sits under the Made with line inside the right-side block
+      assert(bottomRight.indexOf('social-links') > bottomRight.indexOf(c.madeWith), `${loc} social row is under Made with line`);
+    }
+    assert(!bottomRight.includes('href="#"'), `${loc} right side has no dead # links`);
+    assert(!/tiksnap|leon4rdo|0xleon4rdo/i.test(bottomRight), `${loc} right side does not link TikSnap.es accounts`);
+  }
+}
+
 // --- Summary ---
 console.log(`\n=== RESULTS: ${passed} passed, ${failed} failed ===`);
 if (failed > 0) {
