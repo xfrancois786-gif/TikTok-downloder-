@@ -246,7 +246,8 @@ export function home(locale) {
   // SoftwareApplication: only fields backed by visible page content.
   // No aggregateRating — there is no real user-rating system, and Google
   // treats fabricated ratings as structured-data spam (field is optional).
-  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'], browserRequirements: 'Requires JavaScript. Requires HTML5.', isAccessibleForFree: true, publisher: { '@id': DOMAIN + '/#organization' }, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: ui.hero.subtitle, featureList: (home.features || []).map((f) => f.title).filter(Boolean) };
+  const metaDescription = ui.metaDescription || ui.hero.subtitle;
+  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'], browserRequirements: 'Requires JavaScript. Requires HTML5.', isAccessibleForFree: true, publisher: { '@id': DOMAIN + '/#organization' }, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: metaDescription, featureList: (home.features || []).map((f) => f.title).filter(Boolean) };
   const steps = c.catCopy.video.steps;
   const features = (home.features || [])
     .map((f) => `<div class="card feature-card"><span class="feature-ico ico-wrap">${icon(f.icon, 22, 'ico')}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`)
@@ -289,7 +290,7 @@ export function home(locale) {
   ${home.responsible ? `<section class="section"><div class="card"><p class="muted">${esc(home.responsible)}</p></div></section>` : ''}
   ${faq.items.length ? `<section class="section"><h2>${esc(faq.title)}</h2>${faq.lead ? `<p class="lead">${esc(faq.lead)}</p>` : ''}${faq.items.map((f) => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</section>` : ''}
   <section class="section"><div class="card cta"><h2 class="mt0">${ui.cta.title}</h2><p class="muted">${ui.cta.text}</p><p><a class="dl-btn" href="#dl">${ui.common.getStarted}</a></p></div></section>`;
-  return shell({ title: ui.hero.title, description: ui.hero.subtitle, locale, makeUrl: (lc) => lp(lc, '/'), jsonLd: faqLd ? [ld, faqLd] : ld, body });
+  return shell({ title: ui.hero.title, description: metaDescription, locale, makeUrl: (lc) => lp(lc, '/'), jsonLd: faqLd ? [ld, faqLd] : ld, body });
 }
 
 export function toolsIndex(locale) {

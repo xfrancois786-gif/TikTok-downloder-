@@ -265,6 +265,19 @@ console.log('\n=== 14. SoftwareApplication schema integrity ===');
   }
 }
 
+// --- 15. Homepage meta description: dedicated, complete, ≤155 chars (no truncation) ---
+console.log('\n=== 15. Homepage meta description quality ===');
+for (const loc of LOCALES) {
+  const pre = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
+  const homeHtml = readFileSync(join(ROOT, pre, 'index.html'), 'utf8');
+  const meta = homeHtml.match(/<meta name="description" content="([^"]*)"/)?.[1] || '';
+  assert(meta.length > 0 && meta.length <= 155, `${loc} homepage meta description length ${meta.length} (must be 1..155)`);
+  assert(!meta.endsWith('...'), `${loc} homepage meta description not truncated`);
+  const locData = JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8'));
+  assert(!!locData.ui?.metaDescription, `${loc}.json defines ui.metaDescription`);
+  assert(locData.ui.metaDescription.length <= 155, `${loc} ui.metaDescription length ${locData.ui.metaDescription.length} <= 155`);
+}
+
 // --- Summary ---
 console.log(`\n=== RESULTS: ${passed} passed, ${failed} failed ===`);
 if (failed > 0) {
