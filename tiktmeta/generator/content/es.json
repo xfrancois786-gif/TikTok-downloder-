@@ -99,7 +99,13 @@
       "hdOriginal": "HD · Calidad original",
       "coverAlt": "portada"
     },
-    "metaDescription": "Descargador de TikTok gratis: guarda videos sin marca de agua en HD/calidad original, más MP3, fotos e historias. Sin registro ni app: pega un enlace."
+    "metaDescription": "Descargador de TikTok gratis: guarda videos sin marca de agua en HD/calidad original, más MP3, fotos e historias. Sin registro ni app: pega un enlace.",
+    "orgKnowsAbout": [
+      "TikTok",
+      "Descarga de videos",
+      "Formatos de video y audio",
+      "Derechos de autor de los creadores"
+    ]
   },
   "categoryLabels": {
     "video": "Video",

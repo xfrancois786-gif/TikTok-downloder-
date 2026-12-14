@@ -99,7 +99,13 @@
       "hdOriginal": "HD · Qualité originale",
       "coverAlt": "couverture"
     },
-    "metaDescription": "Téléchargeur TikTok gratuit : enregistrez des vidéos sans filigrane en HD/qualité originale, plus MP3, photos et stories. Sans inscription ni appli."
+    "metaDescription": "Téléchargeur TikTok gratuit : enregistrez des vidéos sans filigrane en HD/qualité originale, plus MP3, photos et stories. Sans inscription ni appli.",
+    "orgKnowsAbout": [
+      "TikTok",
+      "Téléchargement de vidéos",
+      "Formats vidéo et audio",
+      "Droits d'auteur des créateurs"
+    ]
   },
   "categoryLabels": {
     "video": "Vidéo",

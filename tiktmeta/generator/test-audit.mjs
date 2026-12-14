@@ -246,7 +246,10 @@ console.log('\n=== 14. SoftwareApplication schema integrity ===');
   assert(!/['"]reviewRating['"]\s*:/.test(schemaSrc), 'No reviewRating property emitted (no fabricated ratings)');
   const parseLd = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
     .flatMap((m) => { try { const j = JSON.parse(m[1]); return j['@graph'] || [j]; } catch { return []; } })
-    .filter((e) => e['@type'] === 'SoftwareApplication');
+    .filter((e) => (Array.isArray(e['@type']) ? e['@type'].includes('SoftwareApplication') : e['@type'] === 'SoftwareApplication'));
+  const parseOrg = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .flatMap((m) => { try { const j = JSON.parse(m[1]); return j['@graph'] || [j]; } catch { return []; } })
+    .filter((e) => e['@type'] === 'Organization');
   for (const loc of ['en', 'es', 'zh']) {
     const pre = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
     const homeHtml = readFileSync(join(ROOT, pre, 'index.html'), 'utf8');
@@ -254,6 +257,15 @@ console.log('\n=== 14. SoftwareApplication schema integrity ===');
     assert(apps.length >= 1, `${loc} homepage has SoftwareApplication schema`);
     if (apps.length) {
       assert(Array.isArray(apps[0].featureList) && apps[0].featureList.length > 0, `${loc} homepage SoftwareApplication has featureList`);
+      assert(apps[0].featureList[0].length > 40, `${loc} homepage featureList uses full descriptive sentences`);
+      assert(typeof apps[0]['@id'] === 'string' && apps[0]['@id'].endsWith('#webapp'), `${loc} homepage SoftwareApplication @id #webapp`);
+      assert(Array.isArray(apps[0]['@type']) && apps[0]['@type'].includes('WebApplication'), `${loc} homepage SoftwareApplication also WebApplication`);
+      assert(typeof apps[0].screenshot === 'string' && apps[0].screenshot.endsWith('/assets/img/og-image.svg'), `${loc} homepage SoftwareApplication screenshot`);
+      assert(apps[0].softwareHelp && apps[0].softwareHelp['@type'] === 'CreativeWork' && apps[0].softwareHelp.url, `${loc} homepage SoftwareApplication softwareHelp`);
+      const orgs = parseOrg(homeHtml);
+      assert(orgs.length >= 1 && !!orgs[0].description, `${loc} Organization has description`);
+      assert(Array.isArray(orgs[0].knowsAbout) && orgs[0].knowsAbout.length >= 4, `${loc} Organization knowsAbout`);
+      assert(orgs[0].contactPoint && Array.isArray(orgs[0].contactPoint.availableLanguage) && orgs[0].contactPoint.availableLanguage.length >= 10, `${loc} Organization contactPoint availableLanguage`);
       assert(!!apps[0].url, `${loc} homepage SoftwareApplication has url`);
       assert(!!apps[0].inLanguage, `${loc} homepage SoftwareApplication has inLanguage`);
       assert(Array.isArray(apps[0].operatingSystem) && apps[0].operatingSystem.includes('iOS') && apps[0].operatingSystem.includes('Windows'), `${loc} homepage SoftwareApplication operatingSystem list`);

@@ -14,7 +14,22 @@ const ASSET_V = process.env.ASSET_V || 'v1';
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const ORG_LD = { '@context': 'https://schema.org', '@id': DOMAIN + '/#organization', '@type': 'Organization', name: SITE, url: DOMAIN + '/', logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/logo.svg', width: 64, height: 64 } };
+const SITE_LANGUAGES = ['English', 'Spanish', 'French', 'Portuguese', 'German', 'Arabic', 'Hindi', 'Chinese', 'Japanese', 'Russian'];
+function orgLd(locale) {
+  const ui = getContent(locale).ui;
+  return {
+    '@context': 'https://schema.org',
+    '@id': DOMAIN + '/#organization',
+    '@type': 'Organization',
+    name: SITE,
+    url: DOMAIN + '/',
+    logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/logo.svg', width: 64, height: 64 },
+    description: ui.footer?.tagline || '',
+    knowsAbout: ui.orgKnowsAbout || ['TikTok', 'Video downloading', 'Video and audio formats', 'Copyright for creators'],
+    contactPoint: { '@type': 'ContactPoint', contactType: 'Customer Support', availableLanguage: SITE_LANGUAGES },
+  };
+}
+const firstSentence = (s) => { const p = String(s || '').split(/\.\s+/)[0]; return p && !p.endsWith('.') ? p + '.' : p; };
 const WEBSITE_LD = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -49,7 +64,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   const robots = noindex
     ? '<meta name="robots" content="noindex, follow" />'
     : '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />';
-  const graph = [ORG_LD, WEBSITE_LD, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
+  const graph = [orgLd(locale), WEBSITE_LD, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
   const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
   return `<!doctype html>
 <html lang="${hreflangTag(locale)}" dir="${RTL.has(locale) ? 'rtl' : 'ltr'}">
@@ -247,7 +262,7 @@ export function home(locale) {
   // No aggregateRating — there is no real user-rating system, and Google
   // treats fabricated ratings as structured-data spam (field is optional).
   const metaDescription = ui.metaDescription || ui.hero.subtitle;
-  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'], browserRequirements: 'Requires JavaScript. Requires HTML5.', isAccessibleForFree: true, publisher: { '@id': DOMAIN + '/#organization' }, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: metaDescription, featureList: (home.features || []).map((f) => f.title).filter(Boolean) };
+  const ld = { '@context': 'https://schema.org', '@id': DOMAIN + lp(locale, '/') + '#webapp', '@type': ['SoftwareApplication', 'WebApplication'], name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'], browserRequirements: 'Requires JavaScript. Requires HTML5.', isAccessibleForFree: true, screenshot: DOMAIN + '/assets/img/og-image.svg', softwareHelp: { '@type': 'CreativeWork', url: DOMAIN + lp(locale, '/') }, publisher: { '@id': DOMAIN + '/#organization' }, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: metaDescription, featureList: (home.features || []).map((f) => `${f.title}: ${firstSentence(f.text)}`).filter((s) => s.length > 3) };
   const steps = c.catCopy.video.steps;
   const features = (home.features || [])
     .map((f) => `<div class="card feature-card"><span class="feature-ico ico-wrap">${icon(f.icon, 22, 'ico')}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`)
@@ -346,7 +361,7 @@ export function toolPage(locale, tool) {
     tool: { name: h1, description: intro, canonicalUrl },
     breadcrumbs,
     faqs: faqItems,
-    features: ((c.toolPage || {}).features || []).map((f) => f.label).filter(Boolean),
+    features: ((c.toolPage || {}).features || []).map((f) => `${f.label}: ${firstSentence(f.text)}`).filter((s) => s.length > 3),
   });
 
   // Optional HowTo schema for device tools (kept separate from the core three schemas).

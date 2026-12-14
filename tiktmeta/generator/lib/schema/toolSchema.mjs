@@ -9,7 +9,8 @@ export function buildToolJsonLd({ locale, origin, tool, breadcrumbs, faqs, featu
   // ratings violate Google's structured-data spam policy (field is optional).
   graph.push({
     '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
+    '@id': tool.canonicalUrl + '#webapp',
+    '@type': ['SoftwareApplication', 'WebApplication'],
     name: tool.name,
     description: tool.description,
     url: tool.canonicalUrl,
@@ -18,6 +19,8 @@ export function buildToolJsonLd({ locale, origin, tool, breadcrumbs, faqs, featu
     operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'],
     browserRequirements: 'Requires JavaScript. Requires HTML5.',
     isAccessibleForFree: true,
+    screenshot: origin + '/assets/img/og-image.svg',
+    softwareHelp: { '@type': 'CreativeWork', url: locale && locale !== 'en' ? `${origin}/${locale}/` : `${origin}/` },
     publisher: { '@id': origin + '/#organization' },
     offers: {
       '@type': 'Offer',

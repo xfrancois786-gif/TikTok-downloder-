@@ -99,7 +99,13 @@
       "hdOriginal": "HD · Original quality",
       "coverAlt": "cover"
     },
-    "metaDescription": "Free TikTok downloader — save videos without watermark in HD/original quality, plus MP3, photos and stories. No sign-up or app; paste a link to download."
+    "metaDescription": "Free TikTok downloader — save videos without watermark in HD/original quality, plus MP3, photos and stories. No sign-up or app; paste a link to download.",
+    "orgKnowsAbout": [
+      "TikTok",
+      "Video downloading",
+      "Video and audio formats",
+      "Copyright for creators"
+    ]
   },
   "categoryLabels": {
     "video": "Video",

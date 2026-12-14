@@ -76,6 +76,7 @@ export const UI = {
       coverImage: 'Cover image', standardQuality: 'Standard quality', hdOriginal: 'HD · Original quality', coverAlt: 'cover',
     },
     footer: { tagline: 'The fastest and safest way to download TikTok videos, photos and stories without watermark. 100% free, no sign-up.' },
+    orgKnowsAbout: ['TikTok', 'Video downloading', 'Video and audio formats', 'Copyright for creators'],
     steps: { title: 'Download in 3 Steps', lead: 'Three steps. It will take you less than 10 seconds.' },
   },
 };
