@@ -1,65 +1,358 @@
 {
   "ui": {
-    "nav": { "home": "Home", "tools": "Mga Tool", "blog": "Blog", "howto": "Paano Gamitin", "about": "Tungkol", "contact": "Makipag-ugnayan", "faq": "FAQ" },
+    "nav": {
+      "home": "Home",
+      "tools": "Mga Tool",
+      "blog": "Blog",
+      "howto": "Paano Gamitin",
+      "about": "Tungkol",
+      "contact": "Makipag-ugnayan",
+      "faq": "FAQ"
+    },
     "hero": {
       "title": "TikTok Downloader — Mag-download ng mga Video nang Walang Watermark · Libre",
       "subtitle": "I-paste ang link at mag-download sa loob ng 3 segundo. Video sa orihinal na kalidad ng creator, walang watermark at walang re-encoding — isang libreng online TikTok saver na walang sign-up at walang app."
     },
-    "cta": { "title": "Handa nang Mag-download?", "text": "Simulan ang pag-download ng iyong mga paboritong TikTok video nang walang watermark sa orihinal nilang kalidad. Walang kailangang registration o installation.", "btn": "Magsimula" },
-    "common": {
-      "safePrivate": "Ligtas at Pribado", "noReg": "Walang Kailangang Registration", "quickLinks": "Mabilisang Link", "legal": "Legal", "tools": "Mga Tool",
-      "rights": "Nakalaan ang lahat ng karapatan.", "freeForever": "Mabilis mag-download. Libre magpakailanman.",
-      "independent": "ay isang independiyenteng serbisyo at hindi kaakibat, sinusuportahan, o kaugnay ng TikTok o ByteDance Ltd.",
-      "madeWith": "Ginawa gamit ang", "otherTools": "Higit pang tool", "otherToolsLead": "Lahat ng maaari mong i-save mula sa TikTok, bawat format ay may sarili nitong dedikadong tool.",
-      "getStarted": "Magsimula", "search": "Maghanap", "paste": "Mag-paste ng TikTok link", "download": "I-download", "open": "Buksan"
+    "cta": {
+      "title": "Handa nang Mag-download?",
+      "text": "Simulan ang pag-download ng iyong mga paboritong TikTok video nang walang watermark sa orihinal nilang kalidad. Walang kailangang registration o installation.",
+      "btn": "Magsimula"
     },
-    "footer": { "tagline": "Ang pinakamabilis at pinakaligtas na paraan para mag-download ng mga TikTok video, litrato at kuwento nang walang watermark. 100% libre, walang sign-up." },
-    "steps": { "title": "Mag-download sa 3 Hakbang", "lead": "Tatlong hakbang. Aabutin ka nito ng wala pang 10 segundo." },
-    "notFound": { "title": "404 — Hindi natagpuan ang pahina", "text": "Ang hinahanap mong pahina ay wala na o lumipat na.", "back": "Bumalik sa home", "popular": "Mga sikat na tool" }
+    "common": {
+      "safePrivate": "Ligtas at Pribado",
+      "noReg": "Walang Kailangang Registration",
+      "quickLinks": "Mabilisang Link",
+      "legal": "Legal",
+      "tools": "Mga Tool",
+      "rights": "Nakalaan ang lahat ng karapatan.",
+      "freeForever": "Mabilis mag-download. Libre magpakailanman.",
+      "independent": "ay isang independiyenteng serbisyo at hindi kaakibat, sinusuportahan, o kaugnay ng TikTok o ByteDance Ltd.",
+      "madeWith": "Ginawa gamit ang",
+      "otherTools": "Higit pang tool",
+      "otherToolsLead": "Lahat ng maaari mong i-save mula sa TikTok, bawat format ay may sarili nitong dedikadong tool.",
+      "getStarted": "Magsimula",
+      "search": "Maghanap",
+      "paste": "Mag-paste ng TikTok link",
+      "download": "I-download",
+      "open": "Buksan",
+      "pasteBtn": "I-paste"
+    },
+    "footer": {
+      "tagline": "Ang pinakamabilis at pinakaligtas na paraan para mag-download ng mga TikTok video, litrato at kuwento nang walang watermark. 100% libre, walang sign-up."
+    },
+    "steps": {
+      "title": "Mag-download sa 3 Hakbang",
+      "lead": "Tatlong hakbang. Aabutin ka nito ng wala pang 10 segundo."
+    },
+    "notFound": {
+      "title": "404 — Hindi natagpuan ang pahina",
+      "text": "Ang hinahanap mong pahina ay wala na o lumipat na.",
+      "back": "Bumalik sa home",
+      "popular": "Mga sikat na tool"
+    }
   },
-  "categoryLabels": { "video": "Video", "converter": "Converter", "photo": "Litrato", "audio": "Audio", "text": "Teksto", "device": "Device", "pro": "Mga Pro Tool" },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Converter",
+    "photo": "Litrato",
+    "audio": "Audio",
+    "text": "Teksto",
+    "device": "Device",
+    "pro": "Mga Pro Tool"
+  },
   "catCopy": {
-    "video": { "intro": "I-save ang kahit anong TikTok video gamit ang {t} — orihinal na kalidad, walang watermark, direkta mula sa mga server ng TikTok papunta sa iyong device.", "steps": [["Buksan ang TikTok", "Hanapin ang video na gusto mong i-save sa app o sa tiktok.com."], ["Kopyahin ang link", "I-tap ang Share → Copy link. Gumagana rin ang maiikling vm.tiktok.com at vt.tiktok.com na link."], ["I-paste at i-download", "I-paste ang link sa itaas at pindutin ang Search, pagkatapos ay piliin ang iyong format."]] },
-    "converter": { "intro": "I-convert ang TikTok sa format na kailangan mo gamit ang {t}. Walang re-encoding sa amin — kinukuha namin ang orihinal na file at ipinapadala ito sa target na format.", "steps": [["Kopyahin ang TikTok link", "Gamitin ang Share → Copy link mula sa app o sa address bar."], ["I-paste at i-convert", "I-paste ang link sa itaas at pindutin ang Search para suriin ang post."], ["I-download", "Piliin ang output na format at ang file ay diretso nang mapupunta sa iyong device."]] },
-    "photo": { "intro": "I-download ang mga TikTok photo, carousel at cover sa mataas na resolusyon gamit ang {t}. Ang bawat larawan ay ipinapadala bilang JPG na buo ang kalidad.", "steps": [["Hanapin ang post", "Buksan ang litrato, carousel o slideshow na gusto mong i-save."], ["Kopyahin ang link", "I-tap ang Share → Copy link."], ["I-paste at i-download", "I-paste sa itaas, pindutin ang Search, at i-save ang bawat larawan nang isa-isa."]] },
-    "audio": { "intro": "I-extract at i-save ang TikTok audio gamit ang {t} — musika, mga boses, at orihinal na tunog na ipinapadala bilang MP3.", "steps": [["Kopyahin ang video link", "Share → Copy link sa video na gusto mo ang tunog."], ["I-paste at i-extract", "I-paste sa itaas at pindutin ang Search."], ["I-download ang audio", "Piliin ang MP3 at ang tunog ay ma-i-save sa iyong device."]] },
-    "text": { "intro": "Kumuha ng mga caption, transcript at iba pa mula sa kahit anong TikTok video gamit ang {t}. Kopyahin ang teksto o i-download ito bilang TXT o SRT.", "steps": [["Kopyahin ang video link", "Share → Copy link."], ["I-paste at bumuo", "I-paste sa itaas at pindutin ang Search."], ["Kopyahin o i-download", "Kopyahin ang teksto o i-download ito bilang TXT / SRT na may timestamp."]] },
-    "device": { "intro": "{t} — sunud-sunuring mga tagubilin para mag-download ng mga TikTok video sa iyong device, kasama kung saan napupunta ang bawat file at kung paano ayusin ang mga karaniwang problema.", "steps": [["Buksan ang TikTok", "Hanapin ang video na gusto mong i-save."], ["Kopyahin ang link", "I-tap ang Share → Copy link."], ["I-paste at i-download", "I-paste sa itaas, pindutin ang Search, at i-save ang file sa iyong device."]] },
-    "pro": { "intro": "{t} — isang libreng utility na batay sa browser. Walang install, walang sign-up, gumagana sa kahit anong modernong browser.", "steps": [["Buksan ang tool", "Walang kailangang installation — tumatakbo ito sa iyong browser."], ["Idagdag ang iyong source", "Mag-paste ng TikTok link o gamitin ang mga ibinigay na kontrol."], ["Kunin ang resulta", "Ang resulta ay nabubuo agad at handa nang gamitin."]] }
+    "video": {
+      "intro": "I-save ang kahit anong TikTok video gamit ang {t} — orihinal na kalidad, walang watermark, direkta mula sa mga server ng TikTok papunta sa iyong device.",
+      "steps": [
+        [
+          "Buksan ang TikTok",
+          "Hanapin ang video na gusto mong i-save sa app o sa tiktok.com."
+        ],
+        [
+          "Kopyahin ang link",
+          "I-tap ang Share → Copy link. Gumagana rin ang maiikling vm.tiktok.com at vt.tiktok.com na link."
+        ],
+        [
+          "I-paste at i-download",
+          "I-paste ang link sa itaas at pindutin ang Search, pagkatapos ay piliin ang iyong format."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "I-convert ang TikTok sa format na kailangan mo gamit ang {t}. Walang re-encoding sa amin — kinukuha namin ang orihinal na file at ipinapadala ito sa target na format.",
+      "steps": [
+        [
+          "Kopyahin ang TikTok link",
+          "Gamitin ang Share → Copy link mula sa app o sa address bar."
+        ],
+        [
+          "I-paste at i-convert",
+          "I-paste ang link sa itaas at pindutin ang Search para suriin ang post."
+        ],
+        [
+          "I-download",
+          "Piliin ang output na format at ang file ay diretso nang mapupunta sa iyong device."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "I-download ang mga TikTok photo, carousel at cover sa mataas na resolusyon gamit ang {t}. Ang bawat larawan ay ipinapadala bilang JPG na buo ang kalidad.",
+      "steps": [
+        [
+          "Hanapin ang post",
+          "Buksan ang litrato, carousel o slideshow na gusto mong i-save."
+        ],
+        [
+          "Kopyahin ang link",
+          "I-tap ang Share → Copy link."
+        ],
+        [
+          "I-paste at i-download",
+          "I-paste sa itaas, pindutin ang Search, at i-save ang bawat larawan nang isa-isa."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "I-extract at i-save ang TikTok audio gamit ang {t} — musika, mga boses, at orihinal na tunog na ipinapadala bilang MP3.",
+      "steps": [
+        [
+          "Kopyahin ang video link",
+          "Share → Copy link sa video na gusto mo ang tunog."
+        ],
+        [
+          "I-paste at i-extract",
+          "I-paste sa itaas at pindutin ang Search."
+        ],
+        [
+          "I-download ang audio",
+          "Piliin ang MP3 at ang tunog ay ma-i-save sa iyong device."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Kumuha ng mga caption, transcript at iba pa mula sa kahit anong TikTok video gamit ang {t}. Kopyahin ang teksto o i-download ito bilang TXT o SRT.",
+      "steps": [
+        [
+          "Kopyahin ang video link",
+          "Share → Copy link."
+        ],
+        [
+          "I-paste at bumuo",
+          "I-paste sa itaas at pindutin ang Search."
+        ],
+        [
+          "Kopyahin o i-download",
+          "Kopyahin ang teksto o i-download ito bilang TXT / SRT na may timestamp."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — sunud-sunuring mga tagubilin para mag-download ng mga TikTok video sa iyong device, kasama kung saan napupunta ang bawat file at kung paano ayusin ang mga karaniwang problema.",
+      "steps": [
+        [
+          "Buksan ang TikTok",
+          "Hanapin ang video na gusto mong i-save."
+        ],
+        [
+          "Kopyahin ang link",
+          "I-tap ang Share → Copy link."
+        ],
+        [
+          "I-paste at i-download",
+          "I-paste sa itaas, pindutin ang Search, at i-save ang file sa iyong device."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — isang libreng utility na batay sa browser. Walang install, walang sign-up, gumagana sa kahit anong modernong browser.",
+      "steps": [
+        [
+          "Buksan ang tool",
+          "Walang kailangang installation — tumatakbo ito sa iyong browser."
+        ],
+        [
+          "Idagdag ang iyong source",
+          "Mag-paste ng TikTok link o gamitin ang mga ibinigay na kontrol."
+        ],
+        [
+          "Kunin ang resulta",
+          "Ang resulta ay nabubuo agad at handa nang gamitin."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["Libre ba ang {t}?", "Oo. 100% libre, walang sign-up, walang subscription."],
-    ["Kailangan ko bang mag-install ng kahit ano?", "Hindi. Gumagana ito sa kahit anong modernong browser sa iPhone, Android, Windows, Mac at Linux."],
-    ["Anong kalidad ang makukuha ko?", "Alinman ang ini-upload ng creator — hindi na higit pa, hindi rin kulang. Hindi kami kailanman nagre-recompress o nag-a-upscale."],
-    ["Ligtas ba ito?", "Wala kaming itinatagong kahit ano sa iyong dina-download. Ang mga file ay diretso mula sa TikTok papunta sa iyong device."]
+    [
+      "Libre ba ang {t}?",
+      "Oo. 100% libre, walang sign-up, walang subscription."
+    ],
+    [
+      "Kailangan ko bang mag-install ng kahit ano?",
+      "Hindi. Gumagana ito sa kahit anong modernong browser sa iPhone, Android, Windows, Mac at Linux."
+    ],
+    [
+      "Anong kalidad ang makukuha ko?",
+      "Alinman ang ini-upload ng creator — hindi na higit pa, hindi rin kulang. Hindi kami kailanman nagre-recompress o nag-a-upscale."
+    ],
+    [
+      "Ligtas ba ito?",
+      "Wala kaming itinatagong kahit ano sa iyong dina-download. Ang mga file ay diretso mula sa TikTok papunta sa iyong device."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — isang malinaw at praktikal na gabay. Lahat ng kailangan mong malaman, walang labis.",
     "sections": [
-      ["Pangkalahatang-tanaw", "Saklaw ng gabay na ito ang {t} sa mga simpleng hakbang na maaari mong sundan sa kahit anong device."],
-      ["Hakbang-hakbang", "Magsimula sa pagkopya ng TikTok link na gusto mong gamitan (Share → Copy link). I-paste ito sa tool sa itaas at pindutin ang Search."],
-      ["Mga Tip", "Gamitin ang orihinal na app link kapag maaari, panatilihing pampubliko ang video, at bigyan ng kredito ang creator kapag nagbahagi ka."],
-      ["FAQ", "Kung hindi magsimula ang pag-download, tiyaking pampubliko ang video at ang link ay tumuturo sa isang tiyak na post, hindi sa isang profile."]
+      [
+        "Pangkalahatang-tanaw",
+        "Saklaw ng gabay na ito ang {t} sa mga simpleng hakbang na maaari mong sundan sa kahit anong device."
+      ],
+      [
+        "Hakbang-hakbang",
+        "Magsimula sa pagkopya ng TikTok link na gusto mong gamitan (Share → Copy link). I-paste ito sa tool sa itaas at pindutin ang Search."
+      ],
+      [
+        "Mga Tip",
+        "Gamitin ang orihinal na app link kapag maaari, panatilihing pampubliko ang video, at bigyan ng kredito ang creator kapag nagbahagi ka."
+      ],
+      [
+        "FAQ",
+        "Kung hindi magsimula ang pag-download, tiyaking pampubliko ang video at ang link ay tumuturo sa isang tiyak na post, hindi sa isang profile."
+      ]
     ],
     "updated": "Na-update noong Nobyembre 27, 2026",
     "by": "Ni"
   },
   "pageBody": {
-    "howto": { "intro": "Mag-download ng mga TikTok video nang walang watermark sa tatlong simpleng hakbang — sa iPhone, Android at PC.", "sections": [["1. Kopyahin ang link", "I-tap ang Share → Copy link sa TikTok app."], ["2. I-paste at maghanap", "I-paste ang link sa itaas at pindutin ang Search."], ["3. I-download", "Piliin ang HD Video, MP3 o mga larawan at ang file ay mapupunta sa iyong device."]] },
-    "about": { "intro": "Ang {site} ay isang libreng, independiyenteng TikTok downloader. Pinapadali namin ang pag-save ng pampublikong content sa orihinal na kalidad.", "sections": [["Ang aming misyon", "Bigyan ang lahat ng mabilis, pribado, at libreng paraan para i-save ang sarili nilang content at mga pampublikong video na may pahintulot ng creator."], ["Pribasiya", "Wala kaming itinatagong kahit ano sa iyong dina-download."]] },
-    "contact": { "intro": "Mga tanong, feedback o DMCA request? Makipag-ugnayan sa {site} team.", "sections": [["Email", "support@tiktmeta.com"], ["Oras ng pagtugon", "Karaniwan kaming sumasagot sa loob ng 1–2 araw ng trabaho."]] },
-    "faq": { "intro": "Mga sagot sa mga pinakakaraniwang tanong tungkol sa pag-download ng TikTok nang walang watermark.", "sections": [["Legal ba ito?", "Ang pag-download ng pampublikong content para sa personal na gamit ay karaniwang ayos lang; igalang ang copyright at bigyan ng kredito."], ["Libre ba ito?", "Oo — walang account, walang subscription."]] },
-    "privacy-policy": { "intro": "Iginalang ng {site} ang iyong pribasiya. Ipinaliliwanag ng patakarang ito kung ano ang kinokolekta at hindi namin kinokolekta.", "sections": [["Data", "Hindi namin itinatago ang mga video, kasaysayan o paghahanap."], ["Cookies", "Gumagamit lamang kami ng mga essential cookie."]] },
-    "terms-of-service": { "intro": "Sa paggamit ng {site}, sumasang-ayon ka sa mga tuntuning ito.", "sections": [["Paggamit", "Gamitin ang serbisyo para lamang sa content na may karapatan kang i-download."], ["Paninindigan", "Ang serbisyo ay ibinibigay nang gaya na lamang ito."]] },
-    "dmca": { "intro": "Iginalang ng {site} ang mga karapatang-ari at tumutugon sa mga wastong DMCA notice.", "sections": [["Pagsusumite", "I-email ang support@tiktmeta.com kasama ang URL at patunay ng pagmamay-ari."], ["Pag-alis", "Agad naming inaalis ang mga lumalabag na link."]] },
-    "cookie-policy": { "intro": "Gumagamit ang {site} ng mga cookie para manatiling gumagana at ligtas ang site.", "sections": [["Essential", "Kailangan para gumana ang site."], ["Kontrol", "Maaari mong i-disable ang mga cookie sa iyong browser."]] }
+    "howto": {
+      "intro": "Mag-download ng mga TikTok video nang walang watermark sa tatlong simpleng hakbang — sa iPhone, Android at PC.",
+      "sections": [
+        [
+          "1. Kopyahin ang link",
+          "I-tap ang Share → Copy link sa TikTok app."
+        ],
+        [
+          "2. I-paste at maghanap",
+          "I-paste ang link sa itaas at pindutin ang Search."
+        ],
+        [
+          "3. I-download",
+          "Piliin ang HD Video, MP3 o mga larawan at ang file ay mapupunta sa iyong device."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "Ang {site} ay isang libreng, independiyenteng TikTok downloader. Pinapadali namin ang pag-save ng pampublikong content sa orihinal na kalidad.",
+      "sections": [
+        [
+          "Ang aming misyon",
+          "Bigyan ang lahat ng mabilis, pribado, at libreng paraan para i-save ang sarili nilang content at mga pampublikong video na may pahintulot ng creator."
+        ],
+        [
+          "Pribasiya",
+          "Wala kaming itinatagong kahit ano sa iyong dina-download."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Mga tanong, feedback o DMCA request? Makipag-ugnayan sa {site} team.",
+      "sections": [
+        [
+          "Email",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Oras ng pagtugon",
+          "Karaniwan kaming sumasagot sa loob ng 1–2 araw ng trabaho."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Mga sagot sa mga pinakakaraniwang tanong tungkol sa pag-download ng TikTok nang walang watermark.",
+      "sections": [
+        [
+          "Legal ba ito?",
+          "Ang pag-download ng pampublikong content para sa personal na gamit ay karaniwang ayos lang; igalang ang copyright at bigyan ng kredito."
+        ],
+        [
+          "Libre ba ito?",
+          "Oo — walang account, walang subscription."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "Iginalang ng {site} ang iyong pribasiya. Ipinaliliwanag ng patakarang ito kung ano ang kinokolekta at hindi namin kinokolekta.",
+      "sections": [
+        [
+          "Data",
+          "Hindi namin itinatago ang mga video, kasaysayan o paghahanap."
+        ],
+        [
+          "Cookies",
+          "Gumagamit lamang kami ng mga essential cookie."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Sa paggamit ng {site}, sumasang-ayon ka sa mga tuntuning ito.",
+      "sections": [
+        [
+          "Paggamit",
+          "Gamitin ang serbisyo para lamang sa content na may karapatan kang i-download."
+        ],
+        [
+          "Paninindigan",
+          "Ang serbisyo ay ibinibigay nang gaya na lamang ito."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "Iginalang ng {site} ang mga karapatang-ari at tumutugon sa mga wastong DMCA notice.",
+      "sections": [
+        [
+          "Pagsusumite",
+          "I-email ang support@tiktmeta.com kasama ang URL at patunay ng pagmamay-ari."
+        ],
+        [
+          "Pag-alis",
+          "Agad naming inaalis ang mga lumalabag na link."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "Gumagamit ang {site} ng mga cookie para manatiling gumagana at ligtas ang site.",
+      "sections": [
+        [
+          "Essential",
+          "Kailangan para gumana ang site."
+        ],
+        [
+          "Kontrol",
+          "Maaari mong i-disable ang mga cookie sa iyong browser."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["Libre bang mag-download ng mga TikTok video?", "Oo. Ang TiktMeta ay 100% libre, walang sign-up at walang subscription."],
-    ["Kailangan ko bang mag-install ng app?", "Hindi. Gumagana ito sa kahit anong modernong browser sa iPhone, Android, Windows, Mac at Linux."],
-    ["Anong kalidad ang makukuha ko?", "Alinman ang ini-upload ng creator — hindi kami kailanman nagre-recompress o nag-a-upscale."],
-    ["Ligtas at pribado ba ito?", "Wala kaming itinatagong kahit ano sa iyong dina-download; ang mga file ay diretso mula sa TikTok papunta sa iyong device."],
-    ["Maaari ko bang i-download ang mga pribado o na-delete na video?", "Hindi. Tinitingnan lamang namin ang content na ipinapakita ng TikTok sa publiko."]
+    [
+      "Libre bang mag-download ng mga TikTok video?",
+      "Oo. Ang TiktMeta ay 100% libre, walang sign-up at walang subscription."
+    ],
+    [
+      "Kailangan ko bang mag-install ng app?",
+      "Hindi. Gumagana ito sa kahit anong modernong browser sa iPhone, Android, Windows, Mac at Linux."
+    ],
+    [
+      "Anong kalidad ang makukuha ko?",
+      "Alinman ang ini-upload ng creator — hindi kami kailanman nagre-recompress o nag-a-upscale."
+    ],
+    [
+      "Ligtas at pribado ba ito?",
+      "Wala kaming itinatagong kahit ano sa iyong dina-download; ang mga file ay diretso mula sa TikTok papunta sa iyong device."
+    ],
+    [
+      "Maaari ko bang i-download ang mga pribado o na-delete na video?",
+      "Hindi. Tinitingnan lamang namin ang content na ipinapakita ng TikTok sa publiko."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "Taga-download ng TikTok Video",

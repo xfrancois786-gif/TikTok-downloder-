@@ -1,66 +1,360 @@
 {
   "ui": {
-    "nav": { "home": "Strona główna", "tools": "Narzędzia", "blog": "Blog", "howto": "Jak używać", "about": "O nas", "contact": "Kontakt", "faq": "FAQ" },
+    "nav": {
+      "home": "Strona główna",
+      "tools": "Narzędzia",
+      "blog": "Blog",
+      "howto": "Jak używać",
+      "about": "O nas",
+      "contact": "Kontakt",
+      "faq": "FAQ"
+    },
     "hero": {
       "title": "Pobieracz TikTok — Pobieraj wideo bez znaku wodnego · Za darmo",
       "subtitle": "Wklej link i pobierz w 3 sekundy. Wideo w oryginalnej jakości twórcy, bez znaku wodnego i bez przekodowania — darmowy online'owy pobieracz TikTok bez rejestracji i bez aplikacji."
     },
-    "cta": { "title": "Gotowy do pobierania?", "text": "Zacznij pobierać swoje ulubione wideo z TikTok bez znaku wodnego w ich oryginalnej jakości. Bez rejestracji ani instalacji.", "btn": "Rozpocznij" },
-    "common": {
-      "safePrivate": "Bezpieczne i prywatne", "noReg": "Bez rejestracji", "quickLinks": "Szybkie linki", "legal": "Informacje prawne", "tools": "Narzędzia",
-      "rights": "Wszelkie prawa zastrzeżone.", "freeForever": "Pobieraj szybko. Za darmo na zawsze.",
-      "independent": "jest niezależną usługą i nie jest powiązana, sponsorowana ani stowarzyszona z TikTok ani ByteDance Ltd.",
-      "madeWith": "Stworzone z", "otherTools": "Więcej narzędzi", "otherToolsLead": "Wszystko, co możesz zapisać z TikTok, każdy format z własnym dedykowanym narzędziem.",
-      "getStarted": "Rozpocznij", "search": "Szukaj", "paste": "Wklej link do TikTok", "download": "Pobierz", "open": "Otwórz",
-      "language": "Język", "searchLanguage": "Szukaj języka…"
+    "cta": {
+      "title": "Gotowy do pobierania?",
+      "text": "Zacznij pobierać swoje ulubione wideo z TikTok bez znaku wodnego w ich oryginalnej jakości. Bez rejestracji ani instalacji.",
+      "btn": "Rozpocznij"
     },
-    "footer": { "tagline": "Najszybszy i najbezpieczniejszy sposób na pobieranie wideo, zdjęć i historii z TikTok bez znaku wodnego. 100% za darmo, bez rejestracji." },
-    "steps": { "title": "Pobieranie w 3 krokach", "lead": "Trzy kroki. Zajmie Ci to mniej niż 10 sekund." },
-    "notFound": { "title": "404 — Strona nie znaleziona", "text": "Szukana strona nie istnieje lub została przeniesiona.", "back": "Powrót na stronę główną", "popular": "Popularne narzędzia" }
+    "common": {
+      "safePrivate": "Bezpieczne i prywatne",
+      "noReg": "Bez rejestracji",
+      "quickLinks": "Szybkie linki",
+      "legal": "Informacje prawne",
+      "tools": "Narzędzia",
+      "rights": "Wszelkie prawa zastrzeżone.",
+      "freeForever": "Pobieraj szybko. Za darmo na zawsze.",
+      "independent": "jest niezależną usługą i nie jest powiązana, sponsorowana ani stowarzyszona z TikTok ani ByteDance Ltd.",
+      "madeWith": "Stworzone z",
+      "otherTools": "Więcej narzędzi",
+      "otherToolsLead": "Wszystko, co możesz zapisać z TikTok, każdy format z własnym dedykowanym narzędziem.",
+      "getStarted": "Rozpocznij",
+      "search": "Szukaj",
+      "paste": "Wklej link do TikTok",
+      "download": "Pobierz",
+      "open": "Otwórz",
+      "language": "Język",
+      "searchLanguage": "Szukaj języka…",
+      "pasteBtn": "Wklej"
+    },
+    "footer": {
+      "tagline": "Najszybszy i najbezpieczniejszy sposób na pobieranie wideo, zdjęć i historii z TikTok bez znaku wodnego. 100% za darmo, bez rejestracji."
+    },
+    "steps": {
+      "title": "Pobieranie w 3 krokach",
+      "lead": "Trzy kroki. Zajmie Ci to mniej niż 10 sekund."
+    },
+    "notFound": {
+      "title": "404 — Strona nie znaleziona",
+      "text": "Szukana strona nie istnieje lub została przeniesiona.",
+      "back": "Powrót na stronę główną",
+      "popular": "Popularne narzędzia"
+    }
   },
-  "categoryLabels": { "video": "Wideo", "converter": "Konwerter", "photo": "Zdjęcie", "audio": "Audio", "text": "Tekst", "device": "Urządzenie", "pro": "Narzędzia Pro" },
+  "categoryLabels": {
+    "video": "Wideo",
+    "converter": "Konwerter",
+    "photo": "Zdjęcie",
+    "audio": "Audio",
+    "text": "Tekst",
+    "device": "Urządzenie",
+    "pro": "Narzędzia Pro"
+  },
   "catCopy": {
-    "video": { "intro": "Zapisz dowolne wideo TikTok za pomocą {t} — oryginalna jakość, bez znaku wodnego, prosto z serwerów TikTok na Twoje urządzenie.", "steps": [["Otwórz TikTok", "Znajdź wideo, które chcesz zapisać w aplikacji lub na tiktok.com."], ["Skopiuj link", "Kliknij Udostępnij → Skopiuj link. Krótkie linki vm.tiktok.com i vt.tiktok.com też działają."], ["Wklej i pobierz", "Wklej link powyżej i naciśnij Szukaj, potem wybierz swój format."]] },
-    "converter": { "intro": "Konwertuj TikTok na potrzebny format za pomocą {t}. Bez przekodowania z naszej strony — pobieramy oryginalny plik i dostarczamy go w docelowym formacie.", "steps": [["Skopiuj link do TikTok", "Użyj Udostępnij → Skopiuj link z aplikacji lub z paska adresu."], ["Wklej i konwertuj", "Wklej link powyżej i naciśnij Szukaj, by przeanalizować post."], ["Pobierz", "Wybierz format wyjściowy i plik trafi prosto na Twoje urządzenie."]] },
-    "photo": { "intro": "Pobieraj zdjęcia TikTok, karuzele i miniatury w wysokiej rozdzielczości za pomocą {t}. Każde obraz dostarczany jest jako JPG w pełnej jakości.", "steps": [["Znajdź post", "Otwórz zdjęcie, karuzelę lub pokaz slajdów, który chcesz zapisać."], ["Skopiuj link", "Kliknij Udostępnij → Skopiuj link."], ["Wklej i pobierz", "Wklej powyżej, naciśnij Szukaj i zapisz każde zdjęcie osobno."]] },
-    "audio": { "intro": "Wyodrębnij i zapisz dźwięk z TikTok za pomocą {t} — muzyka, głosy i oryginalne dźwięki dostarczane jako MP3.", "steps": [["Skopiuj link do wideo", "Udostępnij → Skopiuj link na wideo, którego dźwięk chcesz."], ["Wklej i wyodrębnij", "Wklej powyżej i naciśnij Szukaj."], ["Pobierz audio", "Wybierz MP3 i dźwięk zostanie zapisany na Twoim urządzeniu."]] },
-    "text": { "intro": "Pobierz opisy, transkrypcje i więcej z dowolnego wideo TikTok za pomocą {t}. Skopiuj tekst lub pobierz jako TXT lub SRT.", "steps": [["Skopiuj link do wideo", "Udostępnij → Skopiuj link."], ["Wklej i wygeneruj", "Wklej powyżej i naciśnij Szukaj."], ["Skopiuj lub pobierz", "Skopiuj tekst lub pobierz jako TXT / SRT z znacznikami czasu."]] },
-    "device": { "intro": "{t} — instrukcje krok po kroku, jak pobierać wideo TikTok na swoim urządzeniu, gdzie pliki się zapisują i jak rozwiązać typowe problemy.", "steps": [["Otwórz TikTok", "Znajdź wideo, które chcesz zapisać."], ["Skopiuj link", "Kliknij Udostępnij → Skopiuj link."], ["Wklej i pobierz", "Wklej powyżej, naciśnij Szukaj i zapisz plik na swoim urządzeniu."]] },
-    "pro": { "intro": "{t} — darmowe, przeglądarkowe narzędzie. Bez instalacji, bez rejestracji, działa na każdej nowoczesnej przeglądarce.", "steps": [["Otwórz narzędzie", "Nie wymaga instalacji — działa w Twojej przeglądarce."], ["Dodaj źródło", "Wklej link do TikTok lub użyj dostarczonych kontrolek."], ["Otrzymaj wynik", "Wynik generowany natychmiast i gotowy do użycia."]] }
+    "video": {
+      "intro": "Zapisz dowolne wideo TikTok za pomocą {t} — oryginalna jakość, bez znaku wodnego, prosto z serwerów TikTok na Twoje urządzenie.",
+      "steps": [
+        [
+          "Otwórz TikTok",
+          "Znajdź wideo, które chcesz zapisać w aplikacji lub na tiktok.com."
+        ],
+        [
+          "Skopiuj link",
+          "Kliknij Udostępnij → Skopiuj link. Krótkie linki vm.tiktok.com i vt.tiktok.com też działają."
+        ],
+        [
+          "Wklej i pobierz",
+          "Wklej link powyżej i naciśnij Szukaj, potem wybierz swój format."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Konwertuj TikTok na potrzebny format za pomocą {t}. Bez przekodowania z naszej strony — pobieramy oryginalny plik i dostarczamy go w docelowym formacie.",
+      "steps": [
+        [
+          "Skopiuj link do TikTok",
+          "Użyj Udostępnij → Skopiuj link z aplikacji lub z paska adresu."
+        ],
+        [
+          "Wklej i konwertuj",
+          "Wklej link powyżej i naciśnij Szukaj, by przeanalizować post."
+        ],
+        [
+          "Pobierz",
+          "Wybierz format wyjściowy i plik trafi prosto na Twoje urządzenie."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Pobieraj zdjęcia TikTok, karuzele i miniatury w wysokiej rozdzielczości za pomocą {t}. Każde obraz dostarczany jest jako JPG w pełnej jakości.",
+      "steps": [
+        [
+          "Znajdź post",
+          "Otwórz zdjęcie, karuzelę lub pokaz slajdów, który chcesz zapisać."
+        ],
+        [
+          "Skopiuj link",
+          "Kliknij Udostępnij → Skopiuj link."
+        ],
+        [
+          "Wklej i pobierz",
+          "Wklej powyżej, naciśnij Szukaj i zapisz każde zdjęcie osobno."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Wyodrębnij i zapisz dźwięk z TikTok za pomocą {t} — muzyka, głosy i oryginalne dźwięki dostarczane jako MP3.",
+      "steps": [
+        [
+          "Skopiuj link do wideo",
+          "Udostępnij → Skopiuj link na wideo, którego dźwięk chcesz."
+        ],
+        [
+          "Wklej i wyodrębnij",
+          "Wklej powyżej i naciśnij Szukaj."
+        ],
+        [
+          "Pobierz audio",
+          "Wybierz MP3 i dźwięk zostanie zapisany na Twoim urządzeniu."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Pobierz opisy, transkrypcje i więcej z dowolnego wideo TikTok za pomocą {t}. Skopiuj tekst lub pobierz jako TXT lub SRT.",
+      "steps": [
+        [
+          "Skopiuj link do wideo",
+          "Udostępnij → Skopiuj link."
+        ],
+        [
+          "Wklej i wygeneruj",
+          "Wklej powyżej i naciśnij Szukaj."
+        ],
+        [
+          "Skopiuj lub pobierz",
+          "Skopiuj tekst lub pobierz jako TXT / SRT z znacznikami czasu."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — instrukcje krok po kroku, jak pobierać wideo TikTok na swoim urządzeniu, gdzie pliki się zapisują i jak rozwiązać typowe problemy.",
+      "steps": [
+        [
+          "Otwórz TikTok",
+          "Znajdź wideo, które chcesz zapisać."
+        ],
+        [
+          "Skopiuj link",
+          "Kliknij Udostępnij → Skopiuj link."
+        ],
+        [
+          "Wklej i pobierz",
+          "Wklej powyżej, naciśnij Szukaj i zapisz plik na swoim urządzeniu."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — darmowe, przeglądarkowe narzędzie. Bez instalacji, bez rejestracji, działa na każdej nowoczesnej przeglądarce.",
+      "steps": [
+        [
+          "Otwórz narzędzie",
+          "Nie wymaga instalacji — działa w Twojej przeglądarce."
+        ],
+        [
+          "Dodaj źródło",
+          "Wklej link do TikTok lub użyj dostarczonych kontrolek."
+        ],
+        [
+          "Otrzymaj wynik",
+          "Wynik generowany natychmiast i gotowy do użycia."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["Czy {t} jest darmowe?", "Tak. 100% darmowe, bez rejestracji, bez subskrypcji."],
-    ["Czy muszę coś instalować?", "Nie. Działa w każdej nowoczesnej przeglądarce na iPhone, Android, Windows, Mac i Linux."],
-    ["Jaką jakość otrzymam?", "Taką, jaką przesłał twórca — nie więcej, nie mniej. Nigdy nie rekompresujemy ani nie upskalujemy."],
-    ["Czy to bezpieczne?", "Nie przechowujemy niczego, co pobierasz. Pliki idą prosto z TikTok na Twoje urządzenie."]
+    [
+      "Czy {t} jest darmowe?",
+      "Tak. 100% darmowe, bez rejestracji, bez subskrypcji."
+    ],
+    [
+      "Czy muszę coś instalować?",
+      "Nie. Działa w każdej nowoczesnej przeglądarce na iPhone, Android, Windows, Mac i Linux."
+    ],
+    [
+      "Jaką jakość otrzymam?",
+      "Taką, jaką przesłał twórca — nie więcej, nie mniej. Nigdy nie rekompresujemy ani nie upskalujemy."
+    ],
+    [
+      "Czy to bezpieczne?",
+      "Nie przechowujemy niczego, co pobierasz. Pliki idą prosto z TikTok na Twoje urządzenie."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — przejrzysty, praktyczny poradnik. Wszystko, co musisz wiedzieć, bez lania wody.",
     "sections": [
-      ["Przegląd", "Ten poradnik omawia {t} w prostych krokach, których możesz követować na każdym urządzeniu."],
-      ["Krok po kroku", "Zacznij od skopiowania linku do TikTok, z którym chcesz pracować (Udostępnij → Skopiuj link). Wklej go do narzędzia powyżej i naciśnij Szukaj."],
-      ["Wskazówki", "Używaj oryginalnego linku z aplikacji, gdy to możliwe, trzymaj wideo publiczne i podawaj autora, gdy udostępniasz."],
-      ["FAQ", "Jeśli pobieranie się nie uruchamia, upewnij się, że wideo jest publiczne, a link wskazuje na konkretny post, a nie na profil."]
+      [
+        "Przegląd",
+        "Ten poradnik omawia {t} w prostych krokach, których możesz követować na każdym urządzeniu."
+      ],
+      [
+        "Krok po kroku",
+        "Zacznij od skopiowania linku do TikTok, z którym chcesz pracować (Udostępnij → Skopiuj link). Wklej go do narzędzia powyżej i naciśnij Szukaj."
+      ],
+      [
+        "Wskazówki",
+        "Używaj oryginalnego linku z aplikacji, gdy to możliwe, trzymaj wideo publiczne i podawaj autora, gdy udostępniasz."
+      ],
+      [
+        "FAQ",
+        "Jeśli pobieranie się nie uruchamia, upewnij się, że wideo jest publiczne, a link wskazuje na konkretny post, a nie na profil."
+      ]
     ],
     "updated": "Zaktualizowano 27 listopada 2026",
     "by": "Autor"
   },
   "pageBody": {
-    "howto": { "intro": "Pobieraj wideo z TikTok bez znaku wodnego w trzech prostych krokach — na iPhone, Android i PC.", "sections": [["1. Skopiuj link", "Kliknij Udostępnij → Skopiuj link w aplikacji TikTok."], ["2. Wklej i szukaj", "Wklej link powyżej i naciśnij Szukaj."], ["3. Pobierz", "Wybierz Wideo HD, MP3 lub zdjęcia i plik trafi na Twoje urządzenie."]] },
-    "about": { "intro": "{site} to darmowy, niezależny pobieracz TikTok. Ułatwiamy zapisywanie treści publicznych w oryginalnej jakości.", "sections": [["Nasza misja", "Daj każdemu szybki, prywatny, darmowy sposób na zapisywanie własnych treści i publicznych wideo z zgody twórcy."], ["Prywatność", "Nie przechowujemy niczego, co pobierasz."]] },
-    "contact": { "intro": "Pytania, uwagi czy zgłoszenie DMCA? Skontaktuj się z zespołem {site}.", "sections": [["E-mail", "support@tiktmeta.com"], ["Czas odpowiedzi", "Zazwyczaj odpisujemy w ciągu 1–2 dni roboczych."]] },
-    "faq": { "intro": "Odpowiedzi na najczęstsze pytania o pobieranie TikTok bez znaku wodnego.", "sections": [["Czy to legalne?", "Pobieranie treści publicznych do użytku prywatnego jest zazwyczaj dozwolone; szanuj prawo autorskie i podawaj autora."], ["Czy to darmowe?", "Tak — bez kont, bez subskrypcji."]] },
-    "privacy-policy": { "intro": "{site} szanuje Twoją prywatność. Ta polityka wyjaśnia, co zbieramy, a co nie.", "sections": [["Dane", "Nie przechowujemy wideo, historii ani wyszukiwań."], ["Ciasteczka", "Używamy tylko niezbędnych ciasteczek."]] },
-    "terms-of-service": { "intro": "Korzystając z {site}, akceptujesz te warunki.", "sections": [["Użytkowanie", "Używaj usługi tylko do treści, do których masz prawo pobrać."], ["Odpowiedzialność", "Usługa dostarczana jest w stanie takim, w jakim jest."]] },
-    "dmca": { "intro": "{site} szanuje prawa własności intelektualnej i reaguje na ważne zgłoszenia DMCA.", "sections": [["Zgłaszanie", "Wyślij e-mail na support@tiktmeta.com z URL-em i dowodem własności."], ["Usuwanie", "Usuwamy naruszające linki niezwłocznie."]] },
-    "cookie-policy": { "intro": "{site} używa ciasteczek, by strona działała i była bezpieczna.", "sections": [["Niezbędne", "Wymagane do działania strony."], ["Kontrola", "Możesz wyłączyć ciasteczka w swojej przeglądarce."]] }
+    "howto": {
+      "intro": "Pobieraj wideo z TikTok bez znaku wodnego w trzech prostych krokach — na iPhone, Android i PC.",
+      "sections": [
+        [
+          "1. Skopiuj link",
+          "Kliknij Udostępnij → Skopiuj link w aplikacji TikTok."
+        ],
+        [
+          "2. Wklej i szukaj",
+          "Wklej link powyżej i naciśnij Szukaj."
+        ],
+        [
+          "3. Pobierz",
+          "Wybierz Wideo HD, MP3 lub zdjęcia i plik trafi na Twoje urządzenie."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} to darmowy, niezależny pobieracz TikTok. Ułatwiamy zapisywanie treści publicznych w oryginalnej jakości.",
+      "sections": [
+        [
+          "Nasza misja",
+          "Daj każdemu szybki, prywatny, darmowy sposób na zapisywanie własnych treści i publicznych wideo z zgody twórcy."
+        ],
+        [
+          "Prywatność",
+          "Nie przechowujemy niczego, co pobierasz."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Pytania, uwagi czy zgłoszenie DMCA? Skontaktuj się z zespołem {site}.",
+      "sections": [
+        [
+          "E-mail",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Czas odpowiedzi",
+          "Zazwyczaj odpisujemy w ciągu 1–2 dni roboczych."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Odpowiedzi na najczęstsze pytania o pobieranie TikTok bez znaku wodnego.",
+      "sections": [
+        [
+          "Czy to legalne?",
+          "Pobieranie treści publicznych do użytku prywatnego jest zazwyczaj dozwolone; szanuj prawo autorskie i podawaj autora."
+        ],
+        [
+          "Czy to darmowe?",
+          "Tak — bez kont, bez subskrypcji."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} szanuje Twoją prywatność. Ta polityka wyjaśnia, co zbieramy, a co nie.",
+      "sections": [
+        [
+          "Dane",
+          "Nie przechowujemy wideo, historii ani wyszukiwań."
+        ],
+        [
+          "Ciasteczka",
+          "Używamy tylko niezbędnych ciasteczek."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Korzystając z {site}, akceptujesz te warunki.",
+      "sections": [
+        [
+          "Użytkowanie",
+          "Używaj usługi tylko do treści, do których masz prawo pobrać."
+        ],
+        [
+          "Odpowiedzialność",
+          "Usługa dostarczana jest w stanie takim, w jakim jest."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} szanuje prawa własności intelektualnej i reaguje na ważne zgłoszenia DMCA.",
+      "sections": [
+        [
+          "Zgłaszanie",
+          "Wyślij e-mail na support@tiktmeta.com z URL-em i dowodem własności."
+        ],
+        [
+          "Usuwanie",
+          "Usuwamy naruszające linki niezwłocznie."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} używa ciasteczek, by strona działała i była bezpieczna.",
+      "sections": [
+        [
+          "Niezbędne",
+          "Wymagane do działania strony."
+        ],
+        [
+          "Kontrola",
+          "Możesz wyłączyć ciasteczka w swojej przeglądarce."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["Czy pobieranie wideo z TikTok jest darmowe?", "Tak. TiktMeta jest 100% darmowe, bez rejestracji i bez subskrypcji."],
-    ["Czy muszę instalować aplikację?", "Nie. Działa w każdej nowoczesnej przeglądarce na iPhone, Android, Windows, Mac i Linux."],
-    ["Jaką jakość otrzymam?", "Taką, jaką przesłał twórca — nigdy nie rekompresujemy ani nie upskalujemy."],
-    ["Czy to bezpieczne i prywatne?", "Nie przechowujemy niczego, co pobierasz; pliki idą prosto z TikTok na Twoje urządzenie."],
-    ["Czy mogę pobrać prywatne lub usunięte wideo?", "Nie. Mamy dostęp tylko do treści, które TikTok udostępnia publicznie."]
+    [
+      "Czy pobieranie wideo z TikTok jest darmowe?",
+      "Tak. TiktMeta jest 100% darmowe, bez rejestracji i bez subskrypcji."
+    ],
+    [
+      "Czy muszę instalować aplikację?",
+      "Nie. Działa w każdej nowoczesnej przeglądarce na iPhone, Android, Windows, Mac i Linux."
+    ],
+    [
+      "Jaką jakość otrzymam?",
+      "Taką, jaką przesłał twórca — nigdy nie rekompresujemy ani nie upskalujemy."
+    ],
+    [
+      "Czy to bezpieczne i prywatne?",
+      "Nie przechowujemy niczego, co pobierasz; pliki idą prosto z TikTok na Twoje urządzenie."
+    ],
+    [
+      "Czy mogę pobrać prywatne lub usunięte wideo?",
+      "Nie. Mamy dostęp tylko do treści, które TikTok udostępnia publicznie."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "Pobieracz wideo TikTok",

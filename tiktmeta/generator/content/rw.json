@@ -1,65 +1,358 @@
 {
   "ui": {
-    "nav": { "home": "Ahabanza", "tools": "Ibikoresho", "blog": "Inyandiko", "howto": "Uko Bikorwa", "about": "Kubyerekeye", "contact": "Twandikire", "faq": "Ibibazo" },
+    "nav": {
+      "home": "Ahabanza",
+      "tools": "Ibikoresho",
+      "blog": "Inyandiko",
+      "howto": "Uko Bikorwa",
+      "about": "Kubyerekeye",
+      "contact": "Twandikire",
+      "faq": "Ibibazo"
+    },
     "hero": {
       "title": "Gukurura TikTok — Kurura Amashusho Nta Akamenyetso · Bwite",
       "subtitle": "Shyira urubuto hanyuma ukure mu isegonda 3. Ishusho mu bwiza bw'umuhanzi ko kare, nta kamera nta gusobanura bushya — gukurura TikTok ku buntu kuri interineti nta kwiyandikisha nta porogaramu."
     },
-    "cta": { "title": "Witeguye Gukurura?", "text": "Tangira gukurura amashusho yawe ukunda ya TikTok nta akamenyetso mu bwiza bw'umwimeri. Nta kwiyandikisha nta gushyiraho bikenewe.", "btn": "Tangira" },
-    "common": {
-      "safePrivate": "Bikomeye kandi By'ibanga", "noReg": "Nta Kwiyandikisha Bikenewe", "quickLinks": "Amahuzu Yihuse", "legal": "Amategeko", "tools": "Ibikoresho",
-      "rights": "Uburenganzira bwose bwabitswe.", "freeForever": "Kurura vuba. Bwite iteka.",
-      "independent": "ni serivisi yigenga kandi nta mibanire, nta gusezereza, cyangwa nta isano na TikTok cyangwa ByteDance Ltd.",
-      "madeWith": "Byakozwe na", "otherTools": "Ibikoresho Byinshi", "otherToolsLead": "Ibyo wese ushobora kubika gukur TikTok, buri bwoko bufite igikoresho cabo bwite.",
-      "getStarted": "Tangira", "search": "Shakisha", "paste": "Shyiramo urubuto rwa TikTok", "download": "Kurura", "open": "Gukura"
+    "cta": {
+      "title": "Witeguye Gukurura?",
+      "text": "Tangira gukurura amashusho yawe ukunda ya TikTok nta akamenyetso mu bwiza bw'umwimeri. Nta kwiyandikisha nta gushyiraho bikenewe.",
+      "btn": "Tangira"
     },
-    "footer": { "tagline": "Uburyo bwihuse kandi butekanye bwo gukurura amashusho, amafoto, n'inkuru za TikTok nta akamenyetso. 100% bwite, nta kwiyandikisha." },
-    "steps": { "title": "Kurura mu Nyito 3", "lead": "Intambwe eshatu. Bizakugendera akanya gatari arenga amasegonda 10." },
-    "notFound": { "title": "404 — Urupapuro ntirubonetse", "text": "Urupapuro urashakisha ntirubaho cyangwa rwahinduwe.", "back": "Subira Ahabanza", "popular": "Ibikoresho Bizwi" }
+    "common": {
+      "safePrivate": "Bikomeye kandi By'ibanga",
+      "noReg": "Nta Kwiyandikisha Bikenewe",
+      "quickLinks": "Amahuzu Yihuse",
+      "legal": "Amategeko",
+      "tools": "Ibikoresho",
+      "rights": "Uburenganzira bwose bwabitswe.",
+      "freeForever": "Kurura vuba. Bwite iteka.",
+      "independent": "ni serivisi yigenga kandi nta mibanire, nta gusezereza, cyangwa nta isano na TikTok cyangwa ByteDance Ltd.",
+      "madeWith": "Byakozwe na",
+      "otherTools": "Ibikoresho Byinshi",
+      "otherToolsLead": "Ibyo wese ushobora kubika gukur TikTok, buri bwoko bufite igikoresho cabo bwite.",
+      "getStarted": "Tangira",
+      "search": "Shakisha",
+      "paste": "Shyiramo urubuto rwa TikTok",
+      "download": "Kurura",
+      "open": "Gukura",
+      "pasteBtn": "Shyira"
+    },
+    "footer": {
+      "tagline": "Uburyo bwihuse kandi butekanye bwo gukurura amashusho, amafoto, n'inkuru za TikTok nta akamenyetso. 100% bwite, nta kwiyandikisha."
+    },
+    "steps": {
+      "title": "Kurura mu Nyito 3",
+      "lead": "Intambwe eshatu. Bizakugendera akanya gatari arenga amasegonda 10."
+    },
+    "notFound": {
+      "title": "404 — Urupapuro ntirubonetse",
+      "text": "Urupapuro urashakisha ntirubaho cyangwa rwahinduwe.",
+      "back": "Subira Ahabanza",
+      "popular": "Ibikoresho Bizwi"
+    }
   },
-  "categoryLabels": { "video": "Ishusho", "converter": "Guhindura", "photo": "Ifoto", "audio": "Ijwi", "text": "Inyandiko", "device": "Ibiranga", "pro": "Ibikoresho Bya Pro" },
+  "categoryLabels": {
+    "video": "Ishusho",
+    "converter": "Guhindura",
+    "photo": "Ifoto",
+    "audio": "Ijwi",
+    "text": "Inyandiko",
+    "device": "Ibiranga",
+    "pro": "Ibikoresho Bya Pro"
+  },
   "catCopy": {
-    "video": { "intro": "Bika iyo ari yo yose ishusho ya TikTok ukoresheje {t} — ubwiza bw'umwimeri, nta akamenyetso, bivuye kuri seriveri za TikTok bijya kuri device yawe.", "steps": [["Fungura TikTok", "Shaka ishusho ushaka kubika muri porogaramu cyangwa kuri tiktok.com."], ["Koporora urubuto", "Kanda Share → Copy link. Amahuza make ya vm.tiktok.com na vt.tiktok.com na yo akora."], ["Shyira & kurura", "Shyira urubuto hejuru hanyuma ukande Search, ubwongo hitamo ubwoko bwawe."]] },
-    "converter": { "intro": "Hindura TikTok mu bwoko ukeneye ukoresheje {t}. Nta gusobanura bushya nkurw'e — dukura dosiye y'umwimeri tuyikugeza mu bwoko bwatoranijwe.", "steps": [["Koporora urubuto rwa TikTok", "Koresha Share → Copy link muri porogaramu cyangwa kuri aderesi."], ["Shyira & hindura", "Shyira urubuto hejuru hanyuma ukande Search kugira ngo usuzume icyegeranyo."], ["Kurura", "Hitamo ubwoko bwo kwegeranya hanyuma dosiye ijya kuri device yawe."]] },
-    "photo": { "intro": "Kurura amafoto, ama-carousel, n'ibikupu bya TikTok mu bwiza buhanitse ukoresheje {t}. Buri shusho itangwa nk'ubwoko JPG bwuzuye.", "steps": [["Shaka icyegeranyo", "Fungura ifoto, carousel cyangwa slideshow ushaka kubika."], ["Koporora urubuto", "Kanda Share → Copy link."], ["Shyira & kurura", "Shyira hejuru, ukande Search, ubike buri shusho ku giti cyayo."]] },
-    "audio": { "intro": "Kuramo kandi ubike ijwi rya TikTok ukoresheje {t} — umuziki, amajwi, n'amajwi y'umwimeri yatanzwe nk'MP3.", "steps": [["Koporora urubuto rw'ishusho", "Share → Copy link kuri ishusho ufite ijwi ushaka."], ["Shyira & kuramo", "Shyira hejuru hanyuma ukande Search."], ["Kurura ijwi", "Hitamo MP3 hanyuma ijwi ribikwa kuri device yawe."]] },
-    "text": { "intro": "Bona imyandikire, ibisobanuro, n'ibindi ku ishusho iyo ari yo yose ya TikTok ukoresheje {t}. Koporora inyandiko cyangwa ukure nk'ubwoko TXT cyangwa SRT.", "steps": [["Koporora urubuto rw'ishusho", "Share → Copy link."], ["Shyira & kurema", "Shyira hejuru hanyuma ukande Search."], ["Koporora cyangwa Kurura", "Koporora inyandiko cyangwa ukure nk'ubwoko TXT / SRT bufite amasegonda."]] },
-    "device": { "intro": "{t} — amabwiriza intambwe ku ntambwe yo gukurura amashusho ya TikTok kuri device yawe, hamwe n'aho buri dosiye igenda n'uko wakemura ibibazo bisanzwe.", "steps": [["Fungura TikTok", "Shaka ishusho ushaka kubika."], ["Koporora urubuto", "Kanda Share → Copy link."], ["Shyira & kurura", "Shyira hejuru, ukande Search, ubike dosiye kuri device yawe."]] },
-    "pro": { "intro": "{t} — igikoresho gikoresha browser, bwite. Nta gushyiraho, nta kwiyandikisha, gikora kuri buri browser nziza.", "steps": [["Fungura igikoresho", "Nta gushyiraho bikenewe — gikora muri browser yawe."], ["Ongeraho isoko ryawe", "Shyira urubuto rwa TikTok cyangwa koresha amabuto yatanzwe."], ["Bona igisubizo", "Igisubizo gikorwa ako kanya kandi kigiteguye gukoreshwa."]] }
+    "video": {
+      "intro": "Bika iyo ari yo yose ishusho ya TikTok ukoresheje {t} — ubwiza bw'umwimeri, nta akamenyetso, bivuye kuri seriveri za TikTok bijya kuri device yawe.",
+      "steps": [
+        [
+          "Fungura TikTok",
+          "Shaka ishusho ushaka kubika muri porogaramu cyangwa kuri tiktok.com."
+        ],
+        [
+          "Koporora urubuto",
+          "Kanda Share → Copy link. Amahuza make ya vm.tiktok.com na vt.tiktok.com na yo akora."
+        ],
+        [
+          "Shyira & kurura",
+          "Shyira urubuto hejuru hanyuma ukande Search, ubwongo hitamo ubwoko bwawe."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Hindura TikTok mu bwoko ukeneye ukoresheje {t}. Nta gusobanura bushya nkurw'e — dukura dosiye y'umwimeri tuyikugeza mu bwoko bwatoranijwe.",
+      "steps": [
+        [
+          "Koporora urubuto rwa TikTok",
+          "Koresha Share → Copy link muri porogaramu cyangwa kuri aderesi."
+        ],
+        [
+          "Shyira & hindura",
+          "Shyira urubuto hejuru hanyuma ukande Search kugira ngo usuzume icyegeranyo."
+        ],
+        [
+          "Kurura",
+          "Hitamo ubwoko bwo kwegeranya hanyuma dosiye ijya kuri device yawe."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Kurura amafoto, ama-carousel, n'ibikupu bya TikTok mu bwiza buhanitse ukoresheje {t}. Buri shusho itangwa nk'ubwoko JPG bwuzuye.",
+      "steps": [
+        [
+          "Shaka icyegeranyo",
+          "Fungura ifoto, carousel cyangwa slideshow ushaka kubika."
+        ],
+        [
+          "Koporora urubuto",
+          "Kanda Share → Copy link."
+        ],
+        [
+          "Shyira & kurura",
+          "Shyira hejuru, ukande Search, ubike buri shusho ku giti cyayo."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Kuramo kandi ubike ijwi rya TikTok ukoresheje {t} — umuziki, amajwi, n'amajwi y'umwimeri yatanzwe nk'MP3.",
+      "steps": [
+        [
+          "Koporora urubuto rw'ishusho",
+          "Share → Copy link kuri ishusho ufite ijwi ushaka."
+        ],
+        [
+          "Shyira & kuramo",
+          "Shyira hejuru hanyuma ukande Search."
+        ],
+        [
+          "Kurura ijwi",
+          "Hitamo MP3 hanyuma ijwi ribikwa kuri device yawe."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Bona imyandikire, ibisobanuro, n'ibindi ku ishusho iyo ari yo yose ya TikTok ukoresheje {t}. Koporora inyandiko cyangwa ukure nk'ubwoko TXT cyangwa SRT.",
+      "steps": [
+        [
+          "Koporora urubuto rw'ishusho",
+          "Share → Copy link."
+        ],
+        [
+          "Shyira & kurema",
+          "Shyira hejuru hanyuma ukande Search."
+        ],
+        [
+          "Koporora cyangwa Kurura",
+          "Koporora inyandiko cyangwa ukure nk'ubwoko TXT / SRT bufite amasegonda."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — amabwiriza intambwe ku ntambwe yo gukurura amashusho ya TikTok kuri device yawe, hamwe n'aho buri dosiye igenda n'uko wakemura ibibazo bisanzwe.",
+      "steps": [
+        [
+          "Fungura TikTok",
+          "Shaka ishusho ushaka kubika."
+        ],
+        [
+          "Koporora urubuto",
+          "Kanda Share → Copy link."
+        ],
+        [
+          "Shyira & kurura",
+          "Shyira hejuru, ukande Search, ubike dosiye kuri device yawe."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — igikoresho gikoresha browser, bwite. Nta gushyiraho, nta kwiyandikisha, gikora kuri buri browser nziza.",
+      "steps": [
+        [
+          "Fungura igikoresho",
+          "Nta gushyiraho bikenewe — gikora muri browser yawe."
+        ],
+        [
+          "Ongeraho isoko ryawe",
+          "Shyira urubuto rwa TikTok cyangwa koresha amabuto yatanzwe."
+        ],
+        [
+          "Bona igisubizo",
+          "Igisubizo gikorwa ako kanya kandi kigiteguye gukoreshwa."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["{t} ni bwite?", "Yego. 100% bwite, nta kwiyandikisha, nta kwiyandikisha kenshi."],
-    ["Nkeneye gushyiraho ikintu?", "Oya. Gikora kuri buri browser nziza kuri iPhone, Android, Windows, Mac na Linux."],
-    ["Nobona ubwiza bwaki?", "Icyo uyihe umuhanzi — ntarenga, ntarenga. Ntarahuzu cyangwa twongere ubwiza."],
-    ["Ni butekane?", "Ntabwo tubika icyo ukura. Dosiye zijya bivuye kuri TikTok zijya kuri device yawe."]
+    [
+      "{t} ni bwite?",
+      "Yego. 100% bwite, nta kwiyandikisha, nta kwiyandikisha kenshi."
+    ],
+    [
+      "Nkeneye gushyiraho ikintu?",
+      "Oya. Gikora kuri buri browser nziza kuri iPhone, Android, Windows, Mac na Linux."
+    ],
+    [
+      "Nobona ubwiza bwaki?",
+      "Icyo uyihe umuhanzi — ntarenga, ntarenga. Ntarahuzu cyangwa twongere ubwiza."
+    ],
+    [
+      "Ni butekane?",
+      "Ntabwo tubika icyo ukura. Dosiye zijya bivuye kuri TikTok zijya kuri device yawe."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — umurongo mwiza, ukora. Ibyo ukeneye kumenya byose, nta magambo adasobanutse.",
     "sections": [
-      ["Incamake", "Uyu murongo usobanura {t} mu ntambwe zoroshye ushobora gukurikira kuri buri device."],
-      ["Intambwe ku ntambwe", "Tangira ukoporora urubuto rwa TikTok ushaka gukoresha (Share → Copy link). Rushyire muri porogaramu hejuru hanyuma ukande Search."],
-      ["Inama", "Koresha urubuto rwa porogaramu bw'umwimeri igihe ubishoboye, gumeza ishusho ku mugaragaro, kandi umuhe umuhanzi agaciro mu gihe wayisangira."],
-      ["Ibibazo", "Niba gukurura bitatangiye, menya ko ishusho iherereye ku mugaragaro kandi ko urubuto rugarukira ku kintu runaka, atari ku mwirondoro."]
+      [
+        "Incamake",
+        "Uyu murongo usobanura {t} mu ntambwe zoroshye ushobora gukurikira kuri buri device."
+      ],
+      [
+        "Intambwe ku ntambwe",
+        "Tangira ukoporora urubuto rwa TikTok ushaka gukoresha (Share → Copy link). Rushyire muri porogaramu hejuru hanyuma ukande Search."
+      ],
+      [
+        "Inama",
+        "Koresha urubuto rwa porogaramu bw'umwimeri igihe ubishoboye, gumeza ishusho ku mugaragaro, kandi umuhe umuhanzi agaciro mu gihe wayisangira."
+      ],
+      [
+        "Ibibazo",
+        "Niba gukurura bitatangiye, menya ko ishusho iherereye ku mugaragaro kandi ko urubuto rugarukira ku kintu runaka, atari ku mwirondoro."
+      ]
     ],
     "updated": "Byavuguruwe ku wa 27 Ugushyingo 2026",
     "by": "Bya"
   },
   "pageBody": {
-    "howto": { "intro": "Kurura amashusho ya TikTok nta akamenyetso mu ntambwe eshatu zoroshye — kuri iPhone, Android na PC.", "sections": [["1. Koporora urubuto", "Kanda Share → Copy link muri porogaramu ya TikTok."], ["2. Shyira & shakisha", "Shyira urubuto hejuru hanyuma ukande Search."], ["3. Kurura", "Hitamo HD Video, MP3 cyangwa amashusho hanyuma dosiye ijya kuri device yawe."]] },
-    "about": { "intro": "{site} ni gukurura TikTok bwite kandi gidengenga. Dukora ko kubika ibintu byo ku mugaragaro mu bwiza bw'umwimeri byoroshye.", "sections": [["Inshingano yacu", "Guha buri wese uburyo bwihuse, bw'ibanga, bwite bwo kubika ibikoresho byye n'amashusho yo ku mugaragaro, n'emeza ryo."], ["Ibanga", "Ntabwo tubika icyo ukura."]] },
-    "contact": { "intro": "Ibibazo, ibitekerezo cyangwa icyifuzo cya DMCA? Vugana n'itsinda rya {site}.", "sections": [["Email", "support@tiktmeta.com"], ["Igihe cyo gusubiza", "Kenshi dusubiza mu minsi 1–2 y'akazi."]] },
-    "faq": { "intro": "Ibisubizo ku bibazo bisanzwe ku gukurura TikTok nta akamenyetso.", "sections": [["Ni byemewe?", "Gukurura ibintu byo ku mugaragaro kugira ngo bikoreshwe bwite birahwitse; wubaha copyright hanyuma umuhe umuhanzi agaciro."], ["Ni bwite?", "Yego — nta konti, nta kwiyandikisha."]] },
-    "privacy-policy": { "intro": "{site} ihabwa ibanga ryawe agaciro. Uyu mutwe usobanura ibyo dukora n'ibyo tudakora.", "sections": [["Amakuru", "Ntabwo tubika amashusho, amateka cyangwa ubushakashatsi."], ["Cookies", "Tukoresha cookies z'ingenzi gusa."]] },
-    "terms-of-service": { "intro": "Koresha {site} bivuze ko wemera ibi bisobanuro.", "sections": [["Ikoreshwa", "Koresha serivisi gusa ku bikoresho ufite uburenganzira bwo kubika."], ["Inshingano", "Serivisi itangwa uko iri."]] },
-    "dmca": { "intro": "{site} ihabwa uburenganzira bwa intelectuel hanyuma isubiza ku byitetewe bya DMCA byemewe.", "sections": [["Kubika", "Ohereza kuri support@tiktmeta.com hamwe na URL n'ikimenyetso cy'ukuri kw'ubwite."], ["Gukura", "Dukura amahuza y'ubukore bwa vuba."]] },
-    "cookie-policy": { "intro": "{site} ikoresha cookies kugira ngo urupapuro rukomeze gukora kandi rukomeye.", "sections": [["Bikenewe", "Bikenewe kugira ngo urupapuro rukore."], ["Igenzura", "Ushobora kuzima cookies muri browser yawe."]] }
+    "howto": {
+      "intro": "Kurura amashusho ya TikTok nta akamenyetso mu ntambwe eshatu zoroshye — kuri iPhone, Android na PC.",
+      "sections": [
+        [
+          "1. Koporora urubuto",
+          "Kanda Share → Copy link muri porogaramu ya TikTok."
+        ],
+        [
+          "2. Shyira & shakisha",
+          "Shyira urubuto hejuru hanyuma ukande Search."
+        ],
+        [
+          "3. Kurura",
+          "Hitamo HD Video, MP3 cyangwa amashusho hanyuma dosiye ijya kuri device yawe."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} ni gukurura TikTok bwite kandi gidengenga. Dukora ko kubika ibintu byo ku mugaragaro mu bwiza bw'umwimeri byoroshye.",
+      "sections": [
+        [
+          "Inshingano yacu",
+          "Guha buri wese uburyo bwihuse, bw'ibanga, bwite bwo kubika ibikoresho byye n'amashusho yo ku mugaragaro, n'emeza ryo."
+        ],
+        [
+          "Ibanga",
+          "Ntabwo tubika icyo ukura."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Ibibazo, ibitekerezo cyangwa icyifuzo cya DMCA? Vugana n'itsinda rya {site}.",
+      "sections": [
+        [
+          "Email",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Igihe cyo gusubiza",
+          "Kenshi dusubiza mu minsi 1–2 y'akazi."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Ibisubizo ku bibazo bisanzwe ku gukurura TikTok nta akamenyetso.",
+      "sections": [
+        [
+          "Ni byemewe?",
+          "Gukurura ibintu byo ku mugaragaro kugira ngo bikoreshwe bwite birahwitse; wubaha copyright hanyuma umuhe umuhanzi agaciro."
+        ],
+        [
+          "Ni bwite?",
+          "Yego — nta konti, nta kwiyandikisha."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} ihabwa ibanga ryawe agaciro. Uyu mutwe usobanura ibyo dukora n'ibyo tudakora.",
+      "sections": [
+        [
+          "Amakuru",
+          "Ntabwo tubika amashusho, amateka cyangwa ubushakashatsi."
+        ],
+        [
+          "Cookies",
+          "Tukoresha cookies z'ingenzi gusa."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Koresha {site} bivuze ko wemera ibi bisobanuro.",
+      "sections": [
+        [
+          "Ikoreshwa",
+          "Koresha serivisi gusa ku bikoresho ufite uburenganzira bwo kubika."
+        ],
+        [
+          "Inshingano",
+          "Serivisi itangwa uko iri."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} ihabwa uburenganzira bwa intelectuel hanyuma isubiza ku byitetewe bya DMCA byemewe.",
+      "sections": [
+        [
+          "Kubika",
+          "Ohereza kuri support@tiktmeta.com hamwe na URL n'ikimenyetso cy'ukuri kw'ubwite."
+        ],
+        [
+          "Gukura",
+          "Dukura amahuza y'ubukore bwa vuba."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} ikoresha cookies kugira ngo urupapuro rukomeze gukora kandi rukomeye.",
+      "sections": [
+        [
+          "Bikenewe",
+          "Bikenewe kugira ngo urupapuro rukore."
+        ],
+        [
+          "Igenzura",
+          "Ushobora kuzima cookies muri browser yawe."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["Gukurura amashusho ya TikTok ni bwite?", "Yego. TiktMeta ni 100% bwite nta kwiyandikisha nta kwiyandikisha."],
-    ["Nkeneye gushyiraho porogaramu?", "Oya. Gikora kuri buri browser nziza kuri iPhone, Android, Windows, Mac na Linux."],
-    ["Nobona ubwiza bwaki?", "Icyo uyihe umuhanzi — ntarahuzu cyangwa twongere ubwiza."],
-    ["Ni butekane kandi ni bw'ibanga?", "Ntabwo tubika icyo ukura; dosiye zijya bivuye kuri TikTok zijya kuri device yawe."],
-    ["Nshobora gukurura amashusho y'ibanga cyangwa yakuwe?", "Oya. Dukoresha ibintu TikTok itanga ku mugaragaro gusa."]
+    [
+      "Gukurura amashusho ya TikTok ni bwite?",
+      "Yego. TiktMeta ni 100% bwite nta kwiyandikisha nta kwiyandikisha."
+    ],
+    [
+      "Nkeneye gushyiraho porogaramu?",
+      "Oya. Gikora kuri buri browser nziza kuri iPhone, Android, Windows, Mac na Linux."
+    ],
+    [
+      "Nobona ubwiza bwaki?",
+      "Icyo uyihe umuhanzi — ntarahuzu cyangwa twongere ubwiza."
+    ],
+    [
+      "Ni butekane kandi ni bw'ibanga?",
+      "Ntabwo tubika icyo ukura; dosiye zijya bivuye kuri TikTok zijya kuri device yawe."
+    ],
+    [
+      "Nshobora gukurura amashusho y'ibanga cyangwa yakuwe?",
+      "Oya. Dukoresha ibintu TikTok itanga ku mugaragaro gusa."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "Gukurura Amashusho ya TikTok",

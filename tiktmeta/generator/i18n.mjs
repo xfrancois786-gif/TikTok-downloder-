@@ -39,7 +39,7 @@ export const UI = {
       independent: 'is an independent service and is not affiliated, sponsored by, or associated with TikTok or ByteDance Ltd.',
       madeWith: 'Made with', otherTools: 'More tools', otherToolsLead: 'Everything you can save from TikTok, each format with its own dedicated tool.',
       getStarted: 'Get Started', search: 'Search', paste: 'Paste a TikTok link',
-      download: 'Download', open: 'Open',
+      download: 'Download', open: 'Open', pasteBtn: 'Paste',
     },
     footer: { tagline: 'The fastest and safest way to download TikTok videos, photos and stories without watermark. 100% free, no sign-up.' },
     steps: { title: 'Download in 3 Steps', lead: 'Three steps. It will take you less than 10 seconds.' },

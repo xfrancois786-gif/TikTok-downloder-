@@ -1,65 +1,358 @@
 {
   "ui": {
-    "nav": { "home": "Ana Sayfa", "tools": "Araçlar", "blog": "Blog", "howto": "Nasıl Kullanılır", "about": "Hakkında", "contact": "İletişim", "faq": "SSS" },
+    "nav": {
+      "home": "Ana Sayfa",
+      "tools": "Araçlar",
+      "blog": "Blog",
+      "howto": "Nasıl Kullanılır",
+      "about": "Hakkında",
+      "contact": "İletişim",
+      "faq": "SSS"
+    },
     "hero": {
       "title": "TikTok İndirici — Filigransız Video İndir · Ücretsiz",
       "subtitle": "Bağlantıyı yapıştırın, 3 saniyede indirin. Orijinal kalitede, filigransız ve yeniden kodlama olmadan video — ücretsiz çevrimiçi TikTok kaydedici, kayıt veya uygulama gerekmez."
     },
-    "cta": { "title": "İndirmeye Hazır mısınız?", "text": "En sevdiğiniz TikTok videolarını filigransız ve orijinal kalitede indirmeye başlayın. Kayıt veya kurulum gerekmez.", "btn": "Başla" },
-    "common": {
-      "safePrivate": "Güvenli ve Gizli", "noReg": "Kayıt Gerekmez", "quickLinks": "Hızlı Bağlantılar", "legal": "Yasal", "tools": "Araçlar",
-      "rights": "Tüm hakları saklıdır.", "freeForever": "Hızlı indir. Sonsuza kadar ücretsiz.",
-      "independent": "bağımsız bir hizmettir ve TikTok veya ByteDance Ltd. ile bağlantılı, sponsorlu veya ilişkili değildir.",
-      "madeWith": "ile yapıldı", "otherTools": "Diğer araçlar", "otherToolsLead": "TikTok'tan kaydedebileceğiniz her format, her biri için ayrılmış aracılığıyla.",
-      "getStarted": "Başla", "search": "Ara", "paste": "TikTok bağlantısı yapıştır", "download": "İndir", "open": "Aç"
+    "cta": {
+      "title": "İndirmeye Hazır mısınız?",
+      "text": "En sevdiğiniz TikTok videolarını filigransız ve orijinal kalitede indirmeye başlayın. Kayıt veya kurulum gerekmez.",
+      "btn": "Başla"
     },
-    "footer": { "tagline": "TikTok videolarını, fotoğraflarını ve hikayelerini filigransız indirmenin en hızlı ve en güvenli yolu. %100 ücretsiz, kayıt yok." },
-    "steps": { "title": "3 Adımda İndir", "lead": "Üç adım. 10 saniyeden az sürer." },
-    "notFound": { "title": "404 — Sayfa bulunamadı", "text": "Aradığınız sayfa mevcut değil veya taşınmış.", "back": "Ana sayfaya dön", "popular": "Popüler araçlar" }
+    "common": {
+      "safePrivate": "Güvenli ve Gizli",
+      "noReg": "Kayıt Gerekmez",
+      "quickLinks": "Hızlı Bağlantılar",
+      "legal": "Yasal",
+      "tools": "Araçlar",
+      "rights": "Tüm hakları saklıdır.",
+      "freeForever": "Hızlı indir. Sonsuza kadar ücretsiz.",
+      "independent": "bağımsız bir hizmettir ve TikTok veya ByteDance Ltd. ile bağlantılı, sponsorlu veya ilişkili değildir.",
+      "madeWith": "ile yapıldı",
+      "otherTools": "Diğer araçlar",
+      "otherToolsLead": "TikTok'tan kaydedebileceğiniz her format, her biri için ayrılmış aracılığıyla.",
+      "getStarted": "Başla",
+      "search": "Ara",
+      "paste": "TikTok bağlantısı yapıştır",
+      "download": "İndir",
+      "open": "Aç",
+      "pasteBtn": "Yapıştır"
+    },
+    "footer": {
+      "tagline": "TikTok videolarını, fotoğraflarını ve hikayelerini filigransız indirmenin en hızlı ve en güvenli yolu. %100 ücretsiz, kayıt yok."
+    },
+    "steps": {
+      "title": "3 Adımda İndir",
+      "lead": "Üç adım. 10 saniyeden az sürer."
+    },
+    "notFound": {
+      "title": "404 — Sayfa bulunamadı",
+      "text": "Aradığınız sayfa mevcut değil veya taşınmış.",
+      "back": "Ana sayfaya dön",
+      "popular": "Popüler araçlar"
+    }
   },
-  "categoryLabels": { "video": "Video", "converter": "Dönüştürücü", "photo": "Fotoğraf", "audio": "Ses", "text": "Metin", "device": "Cihaz", "pro": "Pro Araçlar" },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Dönüştürücü",
+    "photo": "Fotoğraf",
+    "audio": "Ses",
+    "text": "Metin",
+    "device": "Cihaz",
+    "pro": "Pro Araçlar"
+  },
   "catCopy": {
-    "video": { "intro": "{t} ile herhangi bir TikTok videosunu kaydedin — orijinal kalite, filigransız, doğrudan TikTok sunucularından cihazınıza.", "steps": [["TikTok'u açın", "Uygulamada veya tiktok.com'da kaydetmek istediğiniz videoyu bulun."], ["Bağlantıyı kopyalayın", "Paylaş → Bağlantıyı kopyala'ya dokunun. Kısa vm.tiktok.com ve vt.tiktok.com bağlantıları da çalışır."], ["Yapıştır ve indir", "Bağlantıyı yukarıya yapıştırın ve Ara'ya basın, ardından formatınızı seçin."]] },
-    "converter": { "intro": "{t} ile TikTok'u ihtiyacınız olan formata dönüştürün. Bizim tarafımızdan yeniden kodlama yok — orijinal dosyayı alır ve hedef formatta sunarız.", "steps": [["TikTok bağlantısını kopyalayın", "Uygulamadan veya adres çubuğundan Paylaş → Bağlantıyı kopyala kullanın."], ["Yapıştır ve dönüştür", "Bağlantıyı yukarıya yapıştırın ve gönderiyi analiz etmek için Ara'ya basın."], ["İndir", "Çıktı formatını seçin, dosya doğrudan cihazınıza gider."]] },
-    "photo": { "intro": "{t} ile TikTok fotoğraflarını, karusellerini ve kapaklarını yüksek çözünürlükte indirin. Her görüntü tam kaliteli JPG olarak sunulur.", "steps": [["Gönderiyi bulun", "Kaydetmek istediğiniz fotoğrafı, karuseli veya slayt gösterisini açın."], ["Bağlantıyı kopyalayın", "Paylaş → Bağlantıyı kopyala'ya dokunun."], ["Yapıştır ve indir", "Yukarıya yapıştırın, Ara'ya basın ve her görüntüyü ayrı ayrı kaydedin."]] },
-    "audio": { "intro": "{t} ile TikTok sesini çıkarın ve kaydedin — müzik, sesler ve orijinal sesler MP3 olarak sunulur.", "steps": [["Video bağlantısını kopyalayın", "Sesini istediğiniz videoda Paylaş → Bağlantıyı kopyala."], ["Yapıştır ve çıkar", "Yukarıya yapıştırın ve Ara'ya basın."], ["Sesi indir", "MP3'ü seçin, ses cihazınıza kaydedilir."]] },
-    "text": { "intro": "{t} ile herhangi bir TikTok videosundan altyazı, transkript ve daha fazlasını alın. Metni kopyalayın veya TXT/SRT olarak indirin.", "steps": [["Video bağlantısını kopyalayın", "Paylaş → Bağlantıyı kopyala."], ["Yapıştır ve oluştur", "Yukarıya yapıştırın ve Ara'ya basın."], ["Kopyala veya indir", "Metni kopyalayın veya zaman damgalarıyla TXT / SRT olarak indirin."]] },
-    "device": { "intro": "{t} — cihazınızda TikTok videolarını indirmek için adım adım talimatlar, dosyaların nereye gittiği ve yaygın sorunların nasıl çözüleceği.", "steps": [["TikTok'u açın", "Kaydetmek istediğiniz videoyu bulun."], ["Bağlantıyı kopyalayın", "Paylaş → Bağlantıyı kopyala'ya dokunun."], ["Yapıştır ve indir", "Yukarıya yapıştırın, Ara'ya basın ve dosyayı cihazınıza kaydedin."]] },
-    "pro": { "intro": "{t} — ücretsiz, tarayıcı tabanlı bir yardımcı. Kurulum yok, kayıt yok, modern herhangi bir tarayıcıda çalışır.", "steps": [["Aracı açın", "Kurulum gerekmez — tarayıcınızda çalışır."], ["Kaynağınızı ekleyin", "Bir TikTok bağlantısı yapıştırın veya sağlanan kontrolleri kullanın."], ["Sonucu alın", "Sonuç anında oluşturulur ve kullanıma hazırdır."]] }
+    "video": {
+      "intro": "{t} ile herhangi bir TikTok videosunu kaydedin — orijinal kalite, filigransız, doğrudan TikTok sunucularından cihazınıza.",
+      "steps": [
+        [
+          "TikTok'u açın",
+          "Uygulamada veya tiktok.com'da kaydetmek istediğiniz videoyu bulun."
+        ],
+        [
+          "Bağlantıyı kopyalayın",
+          "Paylaş → Bağlantıyı kopyala'ya dokunun. Kısa vm.tiktok.com ve vt.tiktok.com bağlantıları da çalışır."
+        ],
+        [
+          "Yapıştır ve indir",
+          "Bağlantıyı yukarıya yapıştırın ve Ara'ya basın, ardından formatınızı seçin."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "{t} ile TikTok'u ihtiyacınız olan formata dönüştürün. Bizim tarafımızdan yeniden kodlama yok — orijinal dosyayı alır ve hedef formatta sunarız.",
+      "steps": [
+        [
+          "TikTok bağlantısını kopyalayın",
+          "Uygulamadan veya adres çubuğundan Paylaş → Bağlantıyı kopyala kullanın."
+        ],
+        [
+          "Yapıştır ve dönüştür",
+          "Bağlantıyı yukarıya yapıştırın ve gönderiyi analiz etmek için Ara'ya basın."
+        ],
+        [
+          "İndir",
+          "Çıktı formatını seçin, dosya doğrudan cihazınıza gider."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "{t} ile TikTok fotoğraflarını, karusellerini ve kapaklarını yüksek çözünürlükte indirin. Her görüntü tam kaliteli JPG olarak sunulur.",
+      "steps": [
+        [
+          "Gönderiyi bulun",
+          "Kaydetmek istediğiniz fotoğrafı, karuseli veya slayt gösterisini açın."
+        ],
+        [
+          "Bağlantıyı kopyalayın",
+          "Paylaş → Bağlantıyı kopyala'ya dokunun."
+        ],
+        [
+          "Yapıştır ve indir",
+          "Yukarıya yapıştırın, Ara'ya basın ve her görüntüyü ayrı ayrı kaydedin."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "{t} ile TikTok sesini çıkarın ve kaydedin — müzik, sesler ve orijinal sesler MP3 olarak sunulur.",
+      "steps": [
+        [
+          "Video bağlantısını kopyalayın",
+          "Sesini istediğiniz videoda Paylaş → Bağlantıyı kopyala."
+        ],
+        [
+          "Yapıştır ve çıkar",
+          "Yukarıya yapıştırın ve Ara'ya basın."
+        ],
+        [
+          "Sesi indir",
+          "MP3'ü seçin, ses cihazınıza kaydedilir."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "{t} ile herhangi bir TikTok videosundan altyazı, transkript ve daha fazlasını alın. Metni kopyalayın veya TXT/SRT olarak indirin.",
+      "steps": [
+        [
+          "Video bağlantısını kopyalayın",
+          "Paylaş → Bağlantıyı kopyala."
+        ],
+        [
+          "Yapıştır ve oluştur",
+          "Yukarıya yapıştırın ve Ara'ya basın."
+        ],
+        [
+          "Kopyala veya indir",
+          "Metni kopyalayın veya zaman damgalarıyla TXT / SRT olarak indirin."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — cihazınızda TikTok videolarını indirmek için adım adım talimatlar, dosyaların nereye gittiği ve yaygın sorunların nasıl çözüleceği.",
+      "steps": [
+        [
+          "TikTok'u açın",
+          "Kaydetmek istediğiniz videoyu bulun."
+        ],
+        [
+          "Bağlantıyı kopyalayın",
+          "Paylaş → Bağlantıyı kopyala'ya dokunun."
+        ],
+        [
+          "Yapıştır ve indir",
+          "Yukarıya yapıştırın, Ara'ya basın ve dosyayı cihazınıza kaydedin."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — ücretsiz, tarayıcı tabanlı bir yardımcı. Kurulum yok, kayıt yok, modern herhangi bir tarayıcıda çalışır.",
+      "steps": [
+        [
+          "Aracı açın",
+          "Kurulum gerekmez — tarayıcınızda çalışır."
+        ],
+        [
+          "Kaynağınızı ekleyin",
+          "Bir TikTok bağlantısı yapıştırın veya sağlanan kontrolleri kullanın."
+        ],
+        [
+          "Sonucu alın",
+          "Sonuç anında oluşturulur ve kullanıma hazırdır."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["{t} ücretsiz mi?", "Evet. %100 ücretsiz, kayıt yok, abonelik yok."],
-    ["Bir şey kurmam gerekiyor mu?", "Hayır. iPhone, Android, Windows, Mac ve Linux'ta modern herhangi bir tarayıcıda çalışır."],
-    ["Ne kalitede alırım?", "Yükleyenin yüklediği kadar — ne daha az ne daha fazla. Asla yeniden sıkıştırmaz veya yükseltmeyiz."],
-    ["Güvenli mi?", "İndirdiğiniz hiçbir şeyi saklamayız. Dosyalar doğrudan TikTok'tan cihazınıza gider."]
+    [
+      "{t} ücretsiz mi?",
+      "Evet. %100 ücretsiz, kayıt yok, abonelik yok."
+    ],
+    [
+      "Bir şey kurmam gerekiyor mu?",
+      "Hayır. iPhone, Android, Windows, Mac ve Linux'ta modern herhangi bir tarayıcıda çalışır."
+    ],
+    [
+      "Ne kalitede alırım?",
+      "Yükleyenin yüklediği kadar — ne daha az ne daha fazla. Asla yeniden sıkıştırmaz veya yükseltmeyiz."
+    ],
+    [
+      "Güvenli mi?",
+      "İndirdiğiniz hiçbir şeyi saklamayız. Dosyalar doğrudan TikTok'tan cihazınıza gider."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — net, pratik bir rehber. İhtiyacınız olan her şey, gereksiz laf kalabalığı yok.",
     "sections": [
-      ["Genel bakış", "Bu rehber {t} konusunu her cihazda takip edebileceğiniz sade adımlarla ele alır."],
-      ["Adım adım", "Çalışmak istediğiniz TikTok bağlantısını kopyalayarak başlayın (Paylaş → Bağlantıyı kopyala). Yukarıdaki araca yapıştırın ve Ara'ya basın."],
-      ["İpuçları", "Mümkün olduğunda orijinal uygulama bağlantısını kullanın, videoyu herkese açık tutun ve paylaştığınızda içerik üreticisine kredi verin."],
-      ["SSS", "Bir indirme başlamazsa, videonun herkese açık olduğunu ve bağlantının bir profil değil belirli bir gönderiye işaret ettiğini doğrulayın."]
+      [
+        "Genel bakış",
+        "Bu rehber {t} konusunu her cihazda takip edebileceğiniz sade adımlarla ele alır."
+      ],
+      [
+        "Adım adım",
+        "Çalışmak istediğiniz TikTok bağlantısını kopyalayarak başlayın (Paylaş → Bağlantıyı kopyala). Yukarıdaki araca yapıştırın ve Ara'ya basın."
+      ],
+      [
+        "İpuçları",
+        "Mümkün olduğunda orijinal uygulama bağlantısını kullanın, videoyu herkese açık tutun ve paylaştığınızda içerik üreticisine kredi verin."
+      ],
+      [
+        "SSS",
+        "Bir indirme başlamazsa, videonun herkese açık olduğunu ve bağlantının bir profil değil belirli bir gönderiye işaret ettiğini doğrulayın."
+      ]
     ],
     "updated": "27 Kasım 2026'da güncellendi",
     "by": "Yazan"
   },
   "pageBody": {
-    "howto": { "intro": "TikTok videolarını filigransız üç basit adımda indirin — iPhone, Android ve PC'de.", "sections": [["1. Bağlantıyı kopyalayın", "TikTok uygulamasında Paylaş → Bağlantıyı kopyala'ya dokunun."], ["2. Yapıştır ve ara", "Bağlantıyı yukarıya yapıştırın ve Ara'ya basın."], ["3. İndir", "HD Video, MP3 veya görselleri seçin, dosya cihazınıza gider."]] },
-    "about": { "intro": "{site} ücretsiz, bağımsız bir TikTok indiricidir. Herkese açık içeriği orijinal kalitede kaydetmeyi kolaylaştırıyoruz.", "sections": [["Misyonumuz", "Herkes için hızlı, gizli ve ücretsiz bir yol sunmak — kendi içeriğini ve içerik üreticisinin izniyle herkese açık videoları kaydetmek."], ["Gizlilik", "İndirdiğiniz hiçbir şeyi saklamayız."]] },
-    "contact": { "intro": "Sorular, geri bildirim veya DMCA talebi mi var? {site} ekibine ulaşın.", "sections": [["E-posta", "support@tiktmeta.com"], ["Yanıt süresi", "Genellikle 1–2 iş günü içinde yanıtlıyoruz."]] },
-    "faq": { "intro": "Filigransız TikTok indirme hakkında en sık sorulan soruların yanıtları.", "sections": [["Yasal mı?", "Kişisel kullanım için herkese açık içeriği indirmek genellikle uygundur; telif hakkına saygı gösterin ve kredi verin."], ["Ücretsiz mi?", "Evet — hesap yok, abonelik yok."]] },
-    "privacy-policy": { "intro": "{site} gizliliğinize saygı duyar. Bu politika ne topladığımızı ve toplamadığımızı açıklar.", "sections": [["Veri", "Videoları, geçmişi veya aramaları saklamayız."], ["Çerezler", "Yalnızca temel çerezleri kullanıyoruz."]] },
-    "terms-of-service": { "intro": "{site} kullanarak bu şartları kabul etmiş olursunuz.", "sections": [["Kullanım", "Hizmeti yalnızca indirme hakkına sahip olduğunuz içerik için kullanın."], ["Sorumluluk", "Hizmet olduğu gibi sunulmaktadır."]] },
-    "dmca": { "intro": "{site} fikri mülkiyet haklarına saygı duyar ve geçerli DMCA bildirimlerine yanıt verir.", "sections": [["Başvuru", "URL ve mülkiyet kanıtıyla support@tiktmeta.com adresine e-posta gönderin."], ["Kaldırma", "İhlal eden bağlantıları derhal kaldırıyoruz."]] },
-    "cookie-policy": { "intro": "{site} siteyi çalışır ve güvenli tutmak için çerezler kullanır.", "sections": [["Temel", "Sitenin çalışması için gereklidir."], ["Kontrol", "Tarayıcınızda çerezleri devre dışı bırakabilirsiniz."]] }
+    "howto": {
+      "intro": "TikTok videolarını filigransız üç basit adımda indirin — iPhone, Android ve PC'de.",
+      "sections": [
+        [
+          "1. Bağlantıyı kopyalayın",
+          "TikTok uygulamasında Paylaş → Bağlantıyı kopyala'ya dokunun."
+        ],
+        [
+          "2. Yapıştır ve ara",
+          "Bağlantıyı yukarıya yapıştırın ve Ara'ya basın."
+        ],
+        [
+          "3. İndir",
+          "HD Video, MP3 veya görselleri seçin, dosya cihazınıza gider."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} ücretsiz, bağımsız bir TikTok indiricidir. Herkese açık içeriği orijinal kalitede kaydetmeyi kolaylaştırıyoruz.",
+      "sections": [
+        [
+          "Misyonumuz",
+          "Herkes için hızlı, gizli ve ücretsiz bir yol sunmak — kendi içeriğini ve içerik üreticisinin izniyle herkese açık videoları kaydetmek."
+        ],
+        [
+          "Gizlilik",
+          "İndirdiğiniz hiçbir şeyi saklamayız."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Sorular, geri bildirim veya DMCA talebi mi var? {site} ekibine ulaşın.",
+      "sections": [
+        [
+          "E-posta",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Yanıt süresi",
+          "Genellikle 1–2 iş günü içinde yanıtlıyoruz."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Filigransız TikTok indirme hakkında en sık sorulan soruların yanıtları.",
+      "sections": [
+        [
+          "Yasal mı?",
+          "Kişisel kullanım için herkese açık içeriği indirmek genellikle uygundur; telif hakkına saygı gösterin ve kredi verin."
+        ],
+        [
+          "Ücretsiz mi?",
+          "Evet — hesap yok, abonelik yok."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} gizliliğinize saygı duyar. Bu politika ne topladığımızı ve toplamadığımızı açıklar.",
+      "sections": [
+        [
+          "Veri",
+          "Videoları, geçmişi veya aramaları saklamayız."
+        ],
+        [
+          "Çerezler",
+          "Yalnızca temel çerezleri kullanıyoruz."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "{site} kullanarak bu şartları kabul etmiş olursunuz.",
+      "sections": [
+        [
+          "Kullanım",
+          "Hizmeti yalnızca indirme hakkına sahip olduğunuz içerik için kullanın."
+        ],
+        [
+          "Sorumluluk",
+          "Hizmet olduğu gibi sunulmaktadır."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} fikri mülkiyet haklarına saygı duyar ve geçerli DMCA bildirimlerine yanıt verir.",
+      "sections": [
+        [
+          "Başvuru",
+          "URL ve mülkiyet kanıtıyla support@tiktmeta.com adresine e-posta gönderin."
+        ],
+        [
+          "Kaldırma",
+          "İhlal eden bağlantıları derhal kaldırıyoruz."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} siteyi çalışır ve güvenli tutmak için çerezler kullanır.",
+      "sections": [
+        [
+          "Temel",
+          "Sitenin çalışması için gereklidir."
+        ],
+        [
+          "Kontrol",
+          "Tarayıcınızda çerezleri devre dışı bırakabilirsiniz."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["TikTok videolarını indirmek ücretsiz mi?", "Evet. TiktMeta %100 ücretsizdir, kayıt ve abonelik yoktur."],
-    ["Bir uygulama kurmam gerekiyor mu?", "Hayır. iPhone, Android, Windows, Mac ve Linux'ta modern herhangi bir tarayıcıda çalışır."],
-    ["Ne kalitede alırım?", "Yükleyenin yüklediği kadar — asla yeniden sıkıştırmaz veya yükseltmeyiz."],
-    ["Güvenli ve gizli mi?", "İndirdiğiniz hiçbir şeyi saklamayız; dosyalar doğrudan TikTok'tan cihazınıza gider."],
-    ["Özel veya silinmiş videoları indirebilir miyim?", "Hayır. Yalnızca TikTok'un herkese açık sunduğu içeriğe erişiriz."]
+    [
+      "TikTok videolarını indirmek ücretsiz mi?",
+      "Evet. TiktMeta %100 ücretsizdir, kayıt ve abonelik yoktur."
+    ],
+    [
+      "Bir uygulama kurmam gerekiyor mu?",
+      "Hayır. iPhone, Android, Windows, Mac ve Linux'ta modern herhangi bir tarayıcıda çalışır."
+    ],
+    [
+      "Ne kalitede alırım?",
+      "Yükleyenin yüklediği kadar — asla yeniden sıkıştırmaz veya yükseltmeyiz."
+    ],
+    [
+      "Güvenli ve gizli mi?",
+      "İndirdiğiniz hiçbir şeyi saklamayız; dosyalar doğrudan TikTok'tan cihazınıza gider."
+    ],
+    [
+      "Özel veya silinmiş videoları indirebilir miyim?",
+      "Hayır. Yalnızca TikTok'un herkese açık sunduğu içeriğe erişiriz."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "TikTok Video İndirici",

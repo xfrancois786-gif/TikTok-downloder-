@@ -135,8 +135,8 @@ function footer(locale) {
 function form(locale, kind = 'video') {
   const ui = getContent(locale).ui;
   return `<form id="dl" class="dl-form" data-locale="${locale}" data-kind="${kind}">
-    <input type="text" id="url" name="url" placeholder="${ui.common.paste}" autocomplete="off" required />
-    <button type="submit" class="dl-btn">${icon('search', 18, 'ico')}${ui.common.search}</button>
+    <input type="text" id="url" name="url" placeholder="${esc(ui.common.paste)}" autocomplete="off" inputmode="url" required />
+    <button type="button" class="dl-paste-btn" aria-label="${esc(ui.common.pasteBtn || 'Paste')}">${icon('clipboard-paste', 20, 'ico')}</button>
   </form>
   <div id="result" class="dl-result" hidden></div>`;
 }

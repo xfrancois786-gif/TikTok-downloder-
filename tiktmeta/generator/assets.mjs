@@ -19,10 +19,13 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .hero{text-align:center;padding:40px 0 20px}
 .hero h1{font-size:clamp(28px,5vw,46px);line-height:1.15;margin:0 0 14px}
 .hero p{color:var(--muted);max-width:720px;margin:0 auto 22px}
-.dl-form{display:flex;gap:10px;max-width:620px;margin:0 auto}
-.dl-form input{flex:1;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
+.dl-form{position:relative;max-width:620px;margin:0 auto}
+.dl-form input{width:100%;padding:14px 16px;padding-inline-end:56px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
 .dl-form input::placeholder{color:var(--muted)}
 .dl-btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer}
+.dl-paste-btn{position:absolute;top:50%;inset-inline-end:6px;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);cursor:pointer}
+.dl-paste-btn:hover{color:var(--text);background:var(--sel)}
+.dl-paste-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .dl-result{max-width:620px;margin:16px auto 0;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
 .section{margin:40px 0}.section h2{font-size:clamp(22px,3vw,30px);margin:0 0 8px}
 .lead{color:var(--muted);margin:0 0 20px}
@@ -342,6 +345,18 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
     var cd=e.clipboardData||window.clipboardData; var text=cd?cd.getData('text'):'';
     var found=findUrl(text); if(found){ e.preventDefault(); input.value=found; analyze(); }
   });
+  var pasteBtn=form.querySelector('.dl-paste-btn');
+  if(pasteBtn){ pasteBtn.addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.readText){
+      navigator.clipboard.readText().then(function(t){ var f=findUrl(t||''); if(f){ input.value=f; analyze(); } else { input.focus(); } }).catch(function(){ input.focus(); });
+    } else { input.focus(); }
+  });}
+  var deb=null;
+  input.addEventListener('input',function(){
+    clearTimeout(deb);
+    deb=setTimeout(function(){ var f=findUrl(input.value||''); if(f&&isTikTok(f)){ input.value=f; analyze(); } },350);
+  });
+  input.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); analyze(); } });
   function fromClipboard(){
     if(!navigator.clipboard||!navigator.clipboard.readText)return;
     navigator.clipboard.readText().then(function(t){

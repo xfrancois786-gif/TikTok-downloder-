@@ -1,65 +1,358 @@
 {
   "ui": {
-    "nav": { "home": "Nyumbani", "tools": "Zana", "blog": "Blogi", "howto": "Jinsi ya Kutumia", "about": "Kuhusu", "contact": "Wasiliana", "faq": "Maswali Yanayoulizwa Mara kwa Mara" },
+    "nav": {
+      "home": "Nyumbani",
+      "tools": "Zana",
+      "blog": "Blogi",
+      "howto": "Jinsi ya Kutumia",
+      "about": "Kuhusu",
+      "contact": "Wasiliana",
+      "faq": "Maswali Yanayoulizwa Mara kwa Mara"
+    },
     "hero": {
       "title": "Pakua Video za TikTok — Pakua Video Bila Watermark · Bure",
       "subtitle": "Bandika kiungo na upakue kwa sekunde 3. Video kwa ubora wa asili wa mtayarishaji, bila watermark na bila kuweka upya — kihifadhi cha TikTok mtandaoni bure bila kujisajili wala programu."
     },
-    "cta": { "title": "Uko Tayari Kupakua?", "text": "Anza kupakua video zako pendwa za TikTok bila watermark kwa ubora wa asili. Hakuna usajili au usakinishaji unaohitajika.", "btn": "Anza" },
-    "common": {
-      "safePrivate": "Salama na Faragha", "noReg": "Hakuna Usajili Unaohitajika", "quickLinks": "Viungo vya Haraka", "legal": "Kisheria", "tools": "Zana",
-      "rights": "Haki zote zimehifadhiwa.", "freeForever": "Pakua haraka. Bure milele.",
-      "independent": "ni huduma huru na haina uhusiano, udhamini au ushirikiano na TikTok au ByteDance Ltd.",
-      "madeWith": "Imetengenezwa kwa", "otherTools": "Zana nyingine", "otherToolsLead": "Kila kitu unachoweza kuhifadhi kutoka TikTok, kila umbizo kwa zana yake maalum.",
-      "getStarted": "Anza", "search": "Tafuta", "paste": "Bandika kiungo cha TikTok", "download": "Pakua", "open": "Fungua"
+    "cta": {
+      "title": "Uko Tayari Kupakua?",
+      "text": "Anza kupakua video zako pendwa za TikTok bila watermark kwa ubora wa asili. Hakuna usajili au usakinishaji unaohitajika.",
+      "btn": "Anza"
     },
-    "footer": { "tagline": "Njia ya haraka na salama zaidi ya kupakua video, picha na hadithi za TikTok bila watermark. 100% bure, bila kujisajili." },
-    "steps": { "title": "Pakua kwa Hatua 3", "lead": "Hatua tatu. Itakuchukua chini ya sekunde 10." },
-    "notFound": { "title": "404 — Ukurasa haujapatikana", "text": "Ukurasa unaotafuta haupo au umeondolewa.", "back": "Rudi nyumbani", "popular": "Zana maarufu" }
+    "common": {
+      "safePrivate": "Salama na Faragha",
+      "noReg": "Hakuna Usajili Unaohitajika",
+      "quickLinks": "Viungo vya Haraka",
+      "legal": "Kisheria",
+      "tools": "Zana",
+      "rights": "Haki zote zimehifadhiwa.",
+      "freeForever": "Pakua haraka. Bure milele.",
+      "independent": "ni huduma huru na haina uhusiano, udhamini au ushirikiano na TikTok au ByteDance Ltd.",
+      "madeWith": "Imetengenezwa kwa",
+      "otherTools": "Zana nyingine",
+      "otherToolsLead": "Kila kitu unachoweza kuhifadhi kutoka TikTok, kila umbizo kwa zana yake maalum.",
+      "getStarted": "Anza",
+      "search": "Tafuta",
+      "paste": "Bandika kiungo cha TikTok",
+      "download": "Pakua",
+      "open": "Fungua",
+      "pasteBtn": "Bandika"
+    },
+    "footer": {
+      "tagline": "Njia ya haraka na salama zaidi ya kupakua video, picha na hadithi za TikTok bila watermark. 100% bure, bila kujisajili."
+    },
+    "steps": {
+      "title": "Pakua kwa Hatua 3",
+      "lead": "Hatua tatu. Itakuchukua chini ya sekunde 10."
+    },
+    "notFound": {
+      "title": "404 — Ukurasa haujapatikana",
+      "text": "Ukurasa unaotafuta haupo au umeondolewa.",
+      "back": "Rudi nyumbani",
+      "popular": "Zana maarufu"
+    }
   },
-  "categoryLabels": { "video": "Video", "converter": "Kibadilishaji", "photo": "Picha", "audio": "Sauti", "text": "Maandishi", "device": "Kifaa", "pro": "Zana za Pro" },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Kibadilishaji",
+    "photo": "Picha",
+    "audio": "Sauti",
+    "text": "Maandishi",
+    "device": "Kifaa",
+    "pro": "Zana za Pro"
+  },
   "catCopy": {
-    "video": { "intro": "Hifadhi video yoyote ya TikTok kwa {t} — ubora wa asili, bila watermark, moja kwa moja kutoka kwa seva za TikTok kwenye kifaa chako.", "steps": [["Fungua TikTok", "Tafuta video unayotaka kuhifadhi kwenye programu au tiktok.com."], ["Nakili kiungo", "Gusa Shiriki → Nakili kiungo. Viungo vifupi vya vm.tiktok.com na vt.tiktok.com pia vinafanya kazi."], ["Bandika na pakua", "Bandika kiungo hapo juu na bonyeza Tafuta, kisha chagua umbizo lako."]] },
-    "converter": { "intro": "Badilisha TikTok kuwa umbizo unalohitaji kwa {t}. Hakuna kuweka upya kwa upande wetu — tunachukua faili ya asili na kuikuletea kwa umbizo lengwa.", "steps": [["Nakili kiungo cha TikTok", "Tumia Shiriki → Nakili kiungo kutoka programu au sehemu ya anwani."], ["Bandika na badilisha", "Bandika kiungo hapo juu na bonyeza Tafuta kuchanganua chapisho."], ["Pakua", "Chagua umbizo la matokeo na faili huenda moja kwa moja kwenye kifaa chako."]] },
-    "photo": { "intro": "Pakua picha, makaruseli na jalada za TikTok kwa ubora wa juu kwa {t}. Kila picha inakulewa kama JPG ya ubora kamili.", "steps": [["Tafuta chapisho", "Fungua picha, karuseli au slideshow unayotaka kuhifadhi."], ["Nakili kiungo", "Gusa Shiriki → Nakili kiungo."], ["Bandika na pakua", "Bandika hapo juu, bonyeza Tafuta, na hifadhi kila picha kwa mtu mmoja."]] },
-    "audio": { "intro": "Chomoa na hifadhi sauti za TikTok kwa {t} — muziki, sauti na sauti za asili zinakulewa kama MP3.", "steps": [["Nakili kiungo cha video", "Shiriki → Nakili kiungo kwenye video ambayo sauti yake unayotaka."], ["Bandika na chomoa", "Bandika hapo juu na bonyeza Tafuta."], ["Pakua sauti", "Chagua MP3 na sauti huhifadhiwa kwenye kifaa chako."]] },
-    "text": { "intro": "Pata maelezo, transkripti na zaidi kutoka video yoyote ya TikTok kwa {t}. Nakili maandishi au yapakue kama TXT au SRT.", "steps": [["Nakili kiungo cha video", "Shiriki → Nakili kiungo."], ["Bandika na tengeneza", "Bandika hapo juu na bonyeza Tafuta."], ["Nakili au pakua", "Nakili maandishi au yapakue kama TXT / SRT na muda."]] },
-    "device": { "intro": "{t} — maelekezo ya hatua kwa hatua ya kupakua video za TikTok kwenye kifaa chako, pamoja na faili inapoishia na jinsi ya kurekebisha matatizo ya kawaida.", "steps": [["Fungua TikTok", "Tafuta video unayotaka kuhifadhi."], ["Nakili kiungo", "Gusa Shiriki → Nakili kiungo."], ["Bandika na pakua", "Bandika hapo juu, bonyeza Tafuta, na hifadhi faili kwenye kifaa chako."]] },
-    "pro": { "intro": "{t} — zana ya bure inayotumika kwenye kivinjari. Hakuna usakinishaji, hakuna usajili, inafanya kazi kwenye kivinjari chochote cha kisasa.", "steps": [["Fungua zana", "Hakuna usakinishaji unaohitajika — inafanya kazi kwenye kivinjari chako."], ["Ongeza chanzo chako", "Bandika kiungo cha TikTok au tumia vidhibiti vilivyotolewa."], ["Pata matokeo", "Matokeo hutengenezwa papo hapo na yako tayari kutumika."]] }
+    "video": {
+      "intro": "Hifadhi video yoyote ya TikTok kwa {t} — ubora wa asili, bila watermark, moja kwa moja kutoka kwa seva za TikTok kwenye kifaa chako.",
+      "steps": [
+        [
+          "Fungua TikTok",
+          "Tafuta video unayotaka kuhifadhi kwenye programu au tiktok.com."
+        ],
+        [
+          "Nakili kiungo",
+          "Gusa Shiriki → Nakili kiungo. Viungo vifupi vya vm.tiktok.com na vt.tiktok.com pia vinafanya kazi."
+        ],
+        [
+          "Bandika na pakua",
+          "Bandika kiungo hapo juu na bonyeza Tafuta, kisha chagua umbizo lako."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Badilisha TikTok kuwa umbizo unalohitaji kwa {t}. Hakuna kuweka upya kwa upande wetu — tunachukua faili ya asili na kuikuletea kwa umbizo lengwa.",
+      "steps": [
+        [
+          "Nakili kiungo cha TikTok",
+          "Tumia Shiriki → Nakili kiungo kutoka programu au sehemu ya anwani."
+        ],
+        [
+          "Bandika na badilisha",
+          "Bandika kiungo hapo juu na bonyeza Tafuta kuchanganua chapisho."
+        ],
+        [
+          "Pakua",
+          "Chagua umbizo la matokeo na faili huenda moja kwa moja kwenye kifaa chako."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Pakua picha, makaruseli na jalada za TikTok kwa ubora wa juu kwa {t}. Kila picha inakulewa kama JPG ya ubora kamili.",
+      "steps": [
+        [
+          "Tafuta chapisho",
+          "Fungua picha, karuseli au slideshow unayotaka kuhifadhi."
+        ],
+        [
+          "Nakili kiungo",
+          "Gusa Shiriki → Nakili kiungo."
+        ],
+        [
+          "Bandika na pakua",
+          "Bandika hapo juu, bonyeza Tafuta, na hifadhi kila picha kwa mtu mmoja."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Chomoa na hifadhi sauti za TikTok kwa {t} — muziki, sauti na sauti za asili zinakulewa kama MP3.",
+      "steps": [
+        [
+          "Nakili kiungo cha video",
+          "Shiriki → Nakili kiungo kwenye video ambayo sauti yake unayotaka."
+        ],
+        [
+          "Bandika na chomoa",
+          "Bandika hapo juu na bonyeza Tafuta."
+        ],
+        [
+          "Pakua sauti",
+          "Chagua MP3 na sauti huhifadhiwa kwenye kifaa chako."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Pata maelezo, transkripti na zaidi kutoka video yoyote ya TikTok kwa {t}. Nakili maandishi au yapakue kama TXT au SRT.",
+      "steps": [
+        [
+          "Nakili kiungo cha video",
+          "Shiriki → Nakili kiungo."
+        ],
+        [
+          "Bandika na tengeneza",
+          "Bandika hapo juu na bonyeza Tafuta."
+        ],
+        [
+          "Nakili au pakua",
+          "Nakili maandishi au yapakue kama TXT / SRT na muda."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — maelekezo ya hatua kwa hatua ya kupakua video za TikTok kwenye kifaa chako, pamoja na faili inapoishia na jinsi ya kurekebisha matatizo ya kawaida.",
+      "steps": [
+        [
+          "Fungua TikTok",
+          "Tafuta video unayotaka kuhifadhi."
+        ],
+        [
+          "Nakili kiungo",
+          "Gusa Shiriki → Nakili kiungo."
+        ],
+        [
+          "Bandika na pakua",
+          "Bandika hapo juu, bonyeza Tafuta, na hifadhi faili kwenye kifaa chako."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — zana ya bure inayotumika kwenye kivinjari. Hakuna usakinishaji, hakuna usajili, inafanya kazi kwenye kivinjari chochote cha kisasa.",
+      "steps": [
+        [
+          "Fungua zana",
+          "Hakuna usakinishaji unaohitajika — inafanya kazi kwenye kivinjari chako."
+        ],
+        [
+          "Ongeza chanzo chako",
+          "Bandika kiungo cha TikTok au tumia vidhibiti vilivyotolewa."
+        ],
+        [
+          "Pata matokeo",
+          "Matokeo hutengenezwa papo hapo na yako tayari kutumika."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["Je, {t} ni bure?", "Ndiyo. 100% bure, bila usajili, bila usajili wa malipo."],
-    ["Je, ninahitaji kusakinisha chochote?", "Hapana. Inafanya kazi kwenye kivinjari chochote cha kisasa kwenye iPhone, Android, Windows, Mac na Linux."],
-    ["Je, ninapata ubora gani?", "Chochole mtayarishaji alichopakia — si zaidi, si pungufu. Hatuwezi kuweka upya au kukuza."],
-    ["Je, ni salama?", "Hatuhifadhi chochote unachopakua. Faili huenda moja kwa moja kutoka TikTok kwenye kifaa chako."]
+    [
+      "Je, {t} ni bure?",
+      "Ndiyo. 100% bure, bila usajili, bila usajili wa malipo."
+    ],
+    [
+      "Je, ninahitaji kusakinisha chochote?",
+      "Hapana. Inafanya kazi kwenye kivinjari chochote cha kisasa kwenye iPhone, Android, Windows, Mac na Linux."
+    ],
+    [
+      "Je, ninapata ubora gani?",
+      "Chochole mtayarishaji alichopakia — si zaidi, si pungufu. Hatuwezi kuweka upya au kukuza."
+    ],
+    [
+      "Je, ni salama?",
+      "Hatuhifadhi chochote unachopakua. Faili huenda moja kwa moja kutoka TikTok kwenye kifaa chako."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — mwongozo wazi na wa vitendo. Kila kitu unachohitaji kujua, bila maneno mengi.",
     "sections": [
-      ["Muhtasari", "Mwongozo huu unashughulikia {t} kwa hatua rahisi unazoweza kufuata kwenye kifaa chochote."],
-      ["Hatua kwa hatua", "Anza kwa kunakili kiungo cha TikTok unayotaka kufanyia kazi (Shiriki → Nakili kiungo). Kibandike kwenye zana hapo juu na bonyeza Tafuta."],
-      ["Vidokezo", "Tumia kiungo cha programu ya asili inapowezekana, weka video kuwa ya umma, na mpe sifa mtayarishaji unaposhiriki."],
-      ["Maswali", "Ikiwa upakuaji hauanzi, thibitisha video ni ya umma na kiungo kinaelekeza kwenye chapisho maalum, si wasifu."]
+      [
+        "Muhtasari",
+        "Mwongozo huu unashughulikia {t} kwa hatua rahisi unazoweza kufuata kwenye kifaa chochote."
+      ],
+      [
+        "Hatua kwa hatua",
+        "Anza kwa kunakili kiungo cha TikTok unayotaka kufanyia kazi (Shiriki → Nakili kiungo). Kibandike kwenye zana hapo juu na bonyeza Tafuta."
+      ],
+      [
+        "Vidokezo",
+        "Tumia kiungo cha programu ya asili inapowezekana, weka video kuwa ya umma, na mpe sifa mtayarishaji unaposhiriki."
+      ],
+      [
+        "Maswali",
+        "Ikiwa upakuaji hauanzi, thibitisha video ni ya umma na kiungo kinaelekeza kwenye chapisho maalum, si wasifu."
+      ]
     ],
     "updated": "Imesasishwa Novemba 27, 2026",
     "by": "Na"
   },
   "pageBody": {
-    "howto": { "intro": "Pakua video za TikTok bila watermark kwa hatua tatu rahisi — kwenye iPhone, Android na PC.", "sections": [["1. Nakili kiungo", "Gusa Shiriki → Nakili kiungo kwenye programu ya TikTok."], ["2. Bandika na tafuta", "Bandika kiungo hapo juu na bonyeza Tafuta."], ["3. Pakua", "Chagua HD Video, MP3 au picha na faili huenda kwenye kifaa chako."]] },
-    "about": { "intro": "{site} ni kihifadhi cha TikTok bure na huru. Tunafanya iwe rahisi kuhifadhi maudhui ya umma kwa ubora wa asili.", "sections": [["Dhamira yetu", "Kumpa kila mtu njia ya haraka, faragha na bure ya kuhifadhi maudhui yake na video za umma kwa ruhusa ya mtayarishaji."], ["Faragha", "Hatuhifadhi chochote unachopakua."]] },
-    "contact": { "intro": "Maswali, maoni au ombi la DMCA? Wasiliana na timu ya {site}.", "sections": [["Barua pepe", "support@tiktmeta.com"], ["Muda wa majibu", "Kawaida tunajibu ndani ya siku 1–2 za kazi."]] },
-    "faq": { "intro": "Majibu ya maswali yanayoulizwa mara kwa mara kuhusu kupakua TikTok bila watermark.", "sections": [["Je, ni halali?", "Kupakua maudhui ya umma kwa matumizi binafsi kwa ujumla ni sawa; heshimu hakimiliki na mpe sifa mtayarishaji."], ["Je, ni bure?", "Ndiyo — hakuna akaunti, hakuna usajili wa malipo."]] },
-    "privacy-policy": { "intro": "{site} inaheshimu faragha yako. Sera hii inaeleza tunachofanya na tunachokosa kukusanya.", "sections": [["Data", "Hatuhifadhi video, historia au utafutaji."], ["Vidakuzi", "Tunatumia vidakuzi muhimu tu."]] },
-    "terms-of-service": { "intro": "Kwa kutumia {site} unakubali masharti haya.", "sections": [["Matumizi", "Tumia huduma tu kwa maudhui unayohaki kupakua."], ["Uwajibikaji", "Huduma inatolewa kama ilivyo."]] },
-    "dmca": { "intro": "{site} inaheshimu haki za mali zisizoonekana na inajibu notisi halali za DMCA.", "sections": [["Kufungua", "Tuma barua pepe support@tiktmeta.com na URL na uthibitisho wa umiliki."], ["Kuondoa", "Tunaondoa viungo vya ukiukaji haraka."]] },
-    "cookie-policy": { "intro": "{site} inatumia vidakuzi ili kuweka tovuti ikiendelea kufanya kazi na kuwa salama.", "sections": [["Muhtasari", "Inahitajika kwa tovuti kufanya kazi."], ["Udhibiti", "Unaweza kuzima vidakuzi kwenye kivinjari chako."]] }
+    "howto": {
+      "intro": "Pakua video za TikTok bila watermark kwa hatua tatu rahisi — kwenye iPhone, Android na PC.",
+      "sections": [
+        [
+          "1. Nakili kiungo",
+          "Gusa Shiriki → Nakili kiungo kwenye programu ya TikTok."
+        ],
+        [
+          "2. Bandika na tafuta",
+          "Bandika kiungo hapo juu na bonyeza Tafuta."
+        ],
+        [
+          "3. Pakua",
+          "Chagua HD Video, MP3 au picha na faili huenda kwenye kifaa chako."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} ni kihifadhi cha TikTok bure na huru. Tunafanya iwe rahisi kuhifadhi maudhui ya umma kwa ubora wa asili.",
+      "sections": [
+        [
+          "Dhamira yetu",
+          "Kumpa kila mtu njia ya haraka, faragha na bure ya kuhifadhi maudhui yake na video za umma kwa ruhusa ya mtayarishaji."
+        ],
+        [
+          "Faragha",
+          "Hatuhifadhi chochote unachopakua."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Maswali, maoni au ombi la DMCA? Wasiliana na timu ya {site}.",
+      "sections": [
+        [
+          "Barua pepe",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Muda wa majibu",
+          "Kawaida tunajibu ndani ya siku 1–2 za kazi."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Majibu ya maswali yanayoulizwa mara kwa mara kuhusu kupakua TikTok bila watermark.",
+      "sections": [
+        [
+          "Je, ni halali?",
+          "Kupakua maudhui ya umma kwa matumizi binafsi kwa ujumla ni sawa; heshimu hakimiliki na mpe sifa mtayarishaji."
+        ],
+        [
+          "Je, ni bure?",
+          "Ndiyo — hakuna akaunti, hakuna usajili wa malipo."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} inaheshimu faragha yako. Sera hii inaeleza tunachofanya na tunachokosa kukusanya.",
+      "sections": [
+        [
+          "Data",
+          "Hatuhifadhi video, historia au utafutaji."
+        ],
+        [
+          "Vidakuzi",
+          "Tunatumia vidakuzi muhimu tu."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Kwa kutumia {site} unakubali masharti haya.",
+      "sections": [
+        [
+          "Matumizi",
+          "Tumia huduma tu kwa maudhui unayohaki kupakua."
+        ],
+        [
+          "Uwajibikaji",
+          "Huduma inatolewa kama ilivyo."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} inaheshimu haki za mali zisizoonekana na inajibu notisi halali za DMCA.",
+      "sections": [
+        [
+          "Kufungua",
+          "Tuma barua pepe support@tiktmeta.com na URL na uthibitisho wa umiliki."
+        ],
+        [
+          "Kuondoa",
+          "Tunaondoa viungo vya ukiukaji haraka."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} inatumia vidakuzi ili kuweka tovuti ikiendelea kufanya kazi na kuwa salama.",
+      "sections": [
+        [
+          "Muhtasari",
+          "Inahitajika kwa tovuti kufanya kazi."
+        ],
+        [
+          "Udhibiti",
+          "Unaweza kuzima vidakuzi kwenye kivinjari chako."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["Je, ni bure kupakua video za TikTok?", "Ndiyo. TiktMeta ni 100% bure bila usajili na bila usajili wa malipo."],
-    ["Je, nahitaji kusakinisha programu?", "Hapana. Inafanya kazi kwenye kivinjari chochote cha kisasa kwenye iPhone, Android, Windows, Mac na Linux."],
-    ["Je, ninapata ubora gani?", "Chochole mtayarishaji alichopakia — hatuwezi kuweka upya au kukuza."],
-    ["Je, ni salama na faragha?", "Hatuhifadhi chochote unachopakua; faili huenda moja kwa moja kutoka TikTok kwenye kifaa chako."],
-    ["Je, naweza kupakua video za faragha au zilizofutwa?", "Hapana. Tunafikia tu maudhui TikTok inayohudumia kwa umma."]
+    [
+      "Je, ni bure kupakua video za TikTok?",
+      "Ndiyo. TiktMeta ni 100% bure bila usajili na bila usajili wa malipo."
+    ],
+    [
+      "Je, nahitaji kusakinisha programu?",
+      "Hapana. Inafanya kazi kwenye kivinjari chochote cha kisasa kwenye iPhone, Android, Windows, Mac na Linux."
+    ],
+    [
+      "Je, ninapata ubora gani?",
+      "Chochole mtayarishaji alichopakia — hatuwezi kuweka upya au kukuza."
+    ],
+    [
+      "Je, ni salama na faragha?",
+      "Hatuhifadhi chochote unachopakua; faili huenda moja kwa moja kutoka TikTok kwenye kifaa chako."
+    ],
+    [
+      "Je, naweza kupakua video za faragha au zilizofutwa?",
+      "Hapana. Tunafikia tu maudhui TikTok inayohudumia kwa umma."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "Kipakua Video cha TikTok",

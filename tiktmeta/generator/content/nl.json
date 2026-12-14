@@ -1,65 +1,358 @@
 {
   "ui": {
-    "nav": { "home": "Home", "tools": "Tools", "blog": "Blog", "howto": "Hoe te gebruiken", "about": "Over ons", "contact": "Contact", "faq": "FAQ" },
+    "nav": {
+      "home": "Home",
+      "tools": "Tools",
+      "blog": "Blog",
+      "howto": "Hoe te gebruiken",
+      "about": "Over ons",
+      "contact": "Contact",
+      "faq": "FAQ"
+    },
     "hero": {
       "title": "TikTok Downloader — Download video's zonder watermerk · Gratis",
       "subtitle": "Plak de link en download in 3 seconden. Video in de originele kwaliteit van de maker, zonder watermerk en zonder opnieuw coderen — een gratis online TikTok-saver zonder registratie en zonder app."
     },
-    "cta": { "title": "Klaar om te downloaden?", "text": "Begin met het downloaden van je favoriete TikTok-video's zonder watermerk in hun originele kwaliteit. Geen registratie of installatie nodig.", "btn": "Aan de slag" },
-    "common": {
-      "safePrivate": "Veilig en privé", "noReg": "Geen registratie vereist", "quickLinks": "Snelle links", "legal": "Juridisch", "tools": "Tools",
-      "rights": "Alle rechten voorbehouden.", "freeForever": "Snel downloaden. Altijd gratis.",
-      "independent": "is een onafhankelijke service en is niet gelieerd aan, gesponsord door of verbonden met TikTok of ByteDance Ltd.",
-      "madeWith": "Gemaakt met", "otherTools": "Meer tools", "otherToolsLead": "Alles wat je van TikTok kunt opslaan, elk formaat met een eigen tool.",
-      "getStarted": "Aan de slag", "search": "Zoeken", "paste": "Plak een TikTok-link", "download": "Downloaden", "open": "Openen"
+    "cta": {
+      "title": "Klaar om te downloaden?",
+      "text": "Begin met het downloaden van je favoriete TikTok-video's zonder watermerk in hun originele kwaliteit. Geen registratie of installatie nodig.",
+      "btn": "Aan de slag"
     },
-    "footer": { "tagline": "De snelste en veiligste manier om TikTok-video's, foto's en stories zonder watermerk te downloaden. 100% gratis, geen registratie." },
-    "steps": { "title": "Downloaden in 3 stappen", "lead": "Drie stappen. Het duurt minder dan 10 seconden." },
-    "notFound": { "title": "404 — Pagina niet gevonden", "text": "De pagina die je zoekt bestaat niet of is verplaatst.", "back": "Terug naar home", "popular": "Populaire tools" }
+    "common": {
+      "safePrivate": "Veilig en privé",
+      "noReg": "Geen registratie vereist",
+      "quickLinks": "Snelle links",
+      "legal": "Juridisch",
+      "tools": "Tools",
+      "rights": "Alle rechten voorbehouden.",
+      "freeForever": "Snel downloaden. Altijd gratis.",
+      "independent": "is een onafhankelijke service en is niet gelieerd aan, gesponsord door of verbonden met TikTok of ByteDance Ltd.",
+      "madeWith": "Gemaakt met",
+      "otherTools": "Meer tools",
+      "otherToolsLead": "Alles wat je van TikTok kunt opslaan, elk formaat met een eigen tool.",
+      "getStarted": "Aan de slag",
+      "search": "Zoeken",
+      "paste": "Plak een TikTok-link",
+      "download": "Downloaden",
+      "open": "Openen",
+      "pasteBtn": "Plakken"
+    },
+    "footer": {
+      "tagline": "De snelste en veiligste manier om TikTok-video's, foto's en stories zonder watermerk te downloaden. 100% gratis, geen registratie."
+    },
+    "steps": {
+      "title": "Downloaden in 3 stappen",
+      "lead": "Drie stappen. Het duurt minder dan 10 seconden."
+    },
+    "notFound": {
+      "title": "404 — Pagina niet gevonden",
+      "text": "De pagina die je zoekt bestaat niet of is verplaatst.",
+      "back": "Terug naar home",
+      "popular": "Populaire tools"
+    }
   },
-  "categoryLabels": { "video": "Video", "converter": "Converter", "photo": "Foto", "audio": "Audio", "text": "Tekst", "device": "Apparaat", "pro": "Pro Tools" },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Converter",
+    "photo": "Foto",
+    "audio": "Audio",
+    "text": "Tekst",
+    "device": "Apparaat",
+    "pro": "Pro Tools"
+  },
   "catCopy": {
-    "video": { "intro": "Sla elke TikTok-video op met de {t} — originele kwaliteit, geen watermerk, rechtstreeks van TikTok's servers naar je apparaat.", "steps": [["Open TikTok", "Zoek de video die je wilt opslaan in de app of op tiktok.com."], ["Kopieer de link", "Tik op Delen → Link kopiëren. Korte vm.tiktok.com- en vt.tiktok.com-links werken ook."], ["Plak & download", "Plak de link hierboven en druk op Zoeken, kies dan je formaat."]] },
-    "converter": { "intro": "Converteer TikTok naar het formaat dat je nodig hebt met {t}. Geen opnieuw coderen door ons — we halen het originele bestand op en leveren het in het doelformaat.", "steps": [["Kopieer de TikTok-link", "Gebruik Delen → Link kopiëren vanuit de app of de adresbalk."], ["Plak & converteer", "Plak de link hierboven en druk op Zoeken om de post te analyseren."], ["Download", "Kies het uitvoerformaat en het bestand gaat rechtstreeks naar je apparaat."]] },
-    "photo": { "intro": "Download TikTok-foto's, carrousels en covers in hoge resolutie met {t}. Elke afbeelding wordt geleverd als een JPG in volledige kwaliteit.", "steps": [["Zoek de post", "Open de foto, carrousel of slideshow die je wilt opslaan."], ["Kopieer de link", "Tik op Delen → Link kopiëren."], ["Plak & download", "Plak hierboven, druk op Zoeken en sla elke afbeelding afzonderlijk op."]] },
-    "audio": { "intro": "Extraheer en sla TikTok-audio op met {t} — muziek, stemmen en originele geluiden als MP3.", "steps": [["Kopieer de videolink", "Delen → Link kopiëren op de video waarvan je het geluid wilt."], ["Plak & extraheer", "Plak hierboven en druk op Zoeken."], ["Download audio", "Kies MP3 en het geluid wordt opgeslagen op je apparaat."]] },
-    "text": { "intro": "Haal ondertiteling, transcripties en meer uit elke TikTok-video met {t}. Kopieer de tekst of download als TXT of SRT.", "steps": [["Kopieer de videolink", "Delen → Link kopiëren."], ["Plak & genereer", "Plak hierboven en druk op Zoeken."], ["Kopieer of download", "Kopieer de tekst of download als TXT / SRT met tijdstempels."]] },
-    "device": { "intro": "{t} — stap-voor-stap instructies om TikTok-video's op je apparaat te downloaden, met waar elk bestand terechtkomt en hoe je veelvoorkomende problemen oplost.", "steps": [["Open TikTok", "Zoek de video die je wilt opslaan."], ["Kopieer de link", "Tik op Delen → Link kopiëren."], ["Plak & download", "Plak hierboven, druk op Zoeken en sla het bestand op je apparaat op."]] },
-    "pro": { "intro": "{t} — een gratis, browsergebaseerde tool. Geen installatie, geen registratie, werkt in elke moderne browser.", "steps": [["Open de tool", "Geen installatie vereist — het draait in je browser."], ["Voeg je bron toe", "Plak een TikTok-link of gebruik de meegeleverde bediening."], ["Krijg het resultaat", "Het resultaat wordt direct gegenereerd en is klaar voor gebruik."]] }
+    "video": {
+      "intro": "Sla elke TikTok-video op met de {t} — originele kwaliteit, geen watermerk, rechtstreeks van TikTok's servers naar je apparaat.",
+      "steps": [
+        [
+          "Open TikTok",
+          "Zoek de video die je wilt opslaan in de app of op tiktok.com."
+        ],
+        [
+          "Kopieer de link",
+          "Tik op Delen → Link kopiëren. Korte vm.tiktok.com- en vt.tiktok.com-links werken ook."
+        ],
+        [
+          "Plak & download",
+          "Plak de link hierboven en druk op Zoeken, kies dan je formaat."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Converteer TikTok naar het formaat dat je nodig hebt met {t}. Geen opnieuw coderen door ons — we halen het originele bestand op en leveren het in het doelformaat.",
+      "steps": [
+        [
+          "Kopieer de TikTok-link",
+          "Gebruik Delen → Link kopiëren vanuit de app of de adresbalk."
+        ],
+        [
+          "Plak & converteer",
+          "Plak de link hierboven en druk op Zoeken om de post te analyseren."
+        ],
+        [
+          "Download",
+          "Kies het uitvoerformaat en het bestand gaat rechtstreeks naar je apparaat."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Download TikTok-foto's, carrousels en covers in hoge resolutie met {t}. Elke afbeelding wordt geleverd als een JPG in volledige kwaliteit.",
+      "steps": [
+        [
+          "Zoek de post",
+          "Open de foto, carrousel of slideshow die je wilt opslaan."
+        ],
+        [
+          "Kopieer de link",
+          "Tik op Delen → Link kopiëren."
+        ],
+        [
+          "Plak & download",
+          "Plak hierboven, druk op Zoeken en sla elke afbeelding afzonderlijk op."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Extraheer en sla TikTok-audio op met {t} — muziek, stemmen en originele geluiden als MP3.",
+      "steps": [
+        [
+          "Kopieer de videolink",
+          "Delen → Link kopiëren op de video waarvan je het geluid wilt."
+        ],
+        [
+          "Plak & extraheer",
+          "Plak hierboven en druk op Zoeken."
+        ],
+        [
+          "Download audio",
+          "Kies MP3 en het geluid wordt opgeslagen op je apparaat."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Haal ondertiteling, transcripties en meer uit elke TikTok-video met {t}. Kopieer de tekst of download als TXT of SRT.",
+      "steps": [
+        [
+          "Kopieer de videolink",
+          "Delen → Link kopiëren."
+        ],
+        [
+          "Plak & genereer",
+          "Plak hierboven en druk op Zoeken."
+        ],
+        [
+          "Kopieer of download",
+          "Kopieer de tekst of download als TXT / SRT met tijdstempels."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — stap-voor-stap instructies om TikTok-video's op je apparaat te downloaden, met waar elk bestand terechtkomt en hoe je veelvoorkomende problemen oplost.",
+      "steps": [
+        [
+          "Open TikTok",
+          "Zoek de video die je wilt opslaan."
+        ],
+        [
+          "Kopieer de link",
+          "Tik op Delen → Link kopiëren."
+        ],
+        [
+          "Plak & download",
+          "Plak hierboven, druk op Zoeken en sla het bestand op je apparaat op."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — een gratis, browsergebaseerde tool. Geen installatie, geen registratie, werkt in elke moderne browser.",
+      "steps": [
+        [
+          "Open de tool",
+          "Geen installatie vereist — het draait in je browser."
+        ],
+        [
+          "Voeg je bron toe",
+          "Plak een TikTok-link of gebruik de meegeleverde bediening."
+        ],
+        [
+          "Krijg het resultaat",
+          "Het resultaat wordt direct gegenereerd en is klaar voor gebruik."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["Is {t} gratis?", "Ja. 100% gratis, geen registratie, geen abonnementen."],
-    ["Moet ik iets installeren?", "Nee. Het werkt in elke moderne browser op iPhone, Android, Windows, Mac en Linux."],
-    ["Welke kwaliteit krijg ik?", "Wat de maker heeft geüpload — niet meer, niet minder. We comprimeren of upscalen nooit opnieuw."],
-    ["Is het veilig?", "We slaan niets op dat je downloadt. Bestanden gaan rechtstreeks van TikTok naar je apparaat."]
+    [
+      "Is {t} gratis?",
+      "Ja. 100% gratis, geen registratie, geen abonnementen."
+    ],
+    [
+      "Moet ik iets installeren?",
+      "Nee. Het werkt in elke moderne browser op iPhone, Android, Windows, Mac en Linux."
+    ],
+    [
+      "Welke kwaliteit krijg ik?",
+      "Wat de maker heeft geüpload — niet meer, niet minder. We comprimeren of upscalen nooit opnieuw."
+    ],
+    [
+      "Is het veilig?",
+      "We slaan niets op dat je downloadt. Bestanden gaan rechtstreeks van TikTok naar je apparaat."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — een duidelijke, praktische gids. Alles wat je moet weten, zonder opsmuk.",
     "sections": [
-      ["Overzicht", "Deze gids behandelt {t} in duidelijke stappen die je op elk apparaat kunt volgen."],
-      ["Stap voor stap", "Begin met het kopiëren van de TikTok-link waarmee je wilt werken (Delen → Link kopiëren). Plak deze in de tool hierboven en druk op Zoeken."],
-      ["Tips", "Gebruik waar mogelijk de originele applink, houd de video openbaar en geef de maker credit wanneer je deelt."],
-      ["FAQ", "Als een download niet start, controleer dan of de video openbaar is en of de link naar een specifieke post wijst, niet naar een profiel."]
+      [
+        "Overzicht",
+        "Deze gids behandelt {t} in duidelijke stappen die je op elk apparaat kunt volgen."
+      ],
+      [
+        "Stap voor stap",
+        "Begin met het kopiëren van de TikTok-link waarmee je wilt werken (Delen → Link kopiëren). Plak deze in de tool hierboven en druk op Zoeken."
+      ],
+      [
+        "Tips",
+        "Gebruik waar mogelijk de originele applink, houd de video openbaar en geef de maker credit wanneer je deelt."
+      ],
+      [
+        "FAQ",
+        "Als een download niet start, controleer dan of de video openbaar is en of de link naar een specifieke post wijst, niet naar een profiel."
+      ]
     ],
     "updated": "Bijgewerkt 27 november 2026",
     "by": "Door"
   },
   "pageBody": {
-    "howto": { "intro": "Download TikTok-video's zonder watermerk in drie eenvoudige stappen — op iPhone, Android en pc.", "sections": [["1. Kopieer de link", "Tik op Delen → Link kopiëren in de TikTok-app."], ["2. Plak & zoek", "Plak de link hierboven en druk op Zoeken."], ["3. Download", "Kies HD Video, MP3 of afbeeldingen en het bestand gaat naar je apparaat."]] },
-    "about": { "intro": "{site} is een gratis, onafhankelijke TikTok-downloader. We maken het eenvoudig om openbare content in originele kwaliteit op te slaan.", "sections": [["Onze missie", "Iedereen een snelle, privé en gratis manier geven om eigen content en openbare video's met toestemming van de maker op te slaan."], ["Privacy", "We slaan niets op dat je downloadt."]] },
-    "contact": { "intro": "Vragen, feedback of een DMCA-verzoek? Neem contact op met het {site}-team.", "sections": [["E-mail", "support@tiktmeta.com"], ["Reactietijd", "We reageren meestal binnen 1–2 werkdagen."]] },
-    "faq": { "intro": "Antwoorden op de meest gestelde vragen over het downloaden van TikTok zonder watermerk.", "sections": [["Is het legaal?", "Het downloaden van openbare content voor persoonlijk gebruik is over het algemeen prima; respecteer auteursrechten en geef credit."], ["Is het gratis?", "Ja — geen accounts, geen abonnementen."]] },
-    "privacy-policy": { "intro": "{site} respecteert je privacy. Dit beleid legt uit wat we wel en niet verzamelen.", "sections": [["Gegevens", "We slaan geen video's, geschiedenis of zoekopdrachten op."], ["Cookies", "We gebruiken alleen essentiële cookies."]] },
-    "terms-of-service": { "intro": "Door {site} te gebruiken ga je akkoord met deze voorwaarden.", "sections": [["Gebruik", "Gebruik de service alleen voor content die je mag downloaden."], ["Aansprakelijkheid", "De service wordt geleverd zoals hij is."]] },
-    "dmca": { "intro": "{site} respecteert intellectuele eigendomsrechten en reageert op geldige DMCA-kennisgevingen.", "sections": [["Indienen", "E-mail support@tiktmeta.com met de URL en het eigendomsbewijs."], ["Verwijdering", "We verwijderen overtredende links snel."]] },
-    "cookie-policy": { "intro": "{site} gebruikt cookies om de site werkend en veilig te houden.", "sections": [["Essentieel", "Vereist voor het functioneren van de site."], ["Controle", "Je kunt cookies uitschakelen in je browser."]] }
+    "howto": {
+      "intro": "Download TikTok-video's zonder watermerk in drie eenvoudige stappen — op iPhone, Android en pc.",
+      "sections": [
+        [
+          "1. Kopieer de link",
+          "Tik op Delen → Link kopiëren in de TikTok-app."
+        ],
+        [
+          "2. Plak & zoek",
+          "Plak de link hierboven en druk op Zoeken."
+        ],
+        [
+          "3. Download",
+          "Kies HD Video, MP3 of afbeeldingen en het bestand gaat naar je apparaat."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} is een gratis, onafhankelijke TikTok-downloader. We maken het eenvoudig om openbare content in originele kwaliteit op te slaan.",
+      "sections": [
+        [
+          "Onze missie",
+          "Iedereen een snelle, privé en gratis manier geven om eigen content en openbare video's met toestemming van de maker op te slaan."
+        ],
+        [
+          "Privacy",
+          "We slaan niets op dat je downloadt."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Vragen, feedback of een DMCA-verzoek? Neem contact op met het {site}-team.",
+      "sections": [
+        [
+          "E-mail",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Reactietijd",
+          "We reageren meestal binnen 1–2 werkdagen."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Antwoorden op de meest gestelde vragen over het downloaden van TikTok zonder watermerk.",
+      "sections": [
+        [
+          "Is het legaal?",
+          "Het downloaden van openbare content voor persoonlijk gebruik is over het algemeen prima; respecteer auteursrechten en geef credit."
+        ],
+        [
+          "Is het gratis?",
+          "Ja — geen accounts, geen abonnementen."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} respecteert je privacy. Dit beleid legt uit wat we wel en niet verzamelen.",
+      "sections": [
+        [
+          "Gegevens",
+          "We slaan geen video's, geschiedenis of zoekopdrachten op."
+        ],
+        [
+          "Cookies",
+          "We gebruiken alleen essentiële cookies."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Door {site} te gebruiken ga je akkoord met deze voorwaarden.",
+      "sections": [
+        [
+          "Gebruik",
+          "Gebruik de service alleen voor content die je mag downloaden."
+        ],
+        [
+          "Aansprakelijkheid",
+          "De service wordt geleverd zoals hij is."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} respecteert intellectuele eigendomsrechten en reageert op geldige DMCA-kennisgevingen.",
+      "sections": [
+        [
+          "Indienen",
+          "E-mail support@tiktmeta.com met de URL en het eigendomsbewijs."
+        ],
+        [
+          "Verwijdering",
+          "We verwijderen overtredende links snel."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} gebruikt cookies om de site werkend en veilig te houden.",
+      "sections": [
+        [
+          "Essentieel",
+          "Vereist voor het functioneren van de site."
+        ],
+        [
+          "Controle",
+          "Je kunt cookies uitschakelen in je browser."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["Is het gratis om TikTok-video's te downloaden?", "Ja. TiktMeta is 100% gratis zonder registratie en zonder abonnementen."],
-    ["Moet ik een app installeren?", "Nee. Het werkt in elke moderne browser op iPhone, Android, Windows, Mac en Linux."],
-    ["Welke kwaliteit krijg ik?", "Wat de maker heeft geüpload — we comprimeren of upscalen nooit opnieuw."],
-    ["Is het veilig en privé?", "We slaan niets op dat je downloadt; bestanden gaan rechtstreeks van TikTok naar je apparaat."],
-    ["Kan ik privé- of verwijderde video's downloaden?", "Nee. We hebben alleen toegang tot content die TikTok openbaar serveert."]
+    [
+      "Is het gratis om TikTok-video's te downloaden?",
+      "Ja. TiktMeta is 100% gratis zonder registratie en zonder abonnementen."
+    ],
+    [
+      "Moet ik een app installeren?",
+      "Nee. Het werkt in elke moderne browser op iPhone, Android, Windows, Mac en Linux."
+    ],
+    [
+      "Welke kwaliteit krijg ik?",
+      "Wat de maker heeft geüpload — we comprimeren of upscalen nooit opnieuw."
+    ],
+    [
+      "Is het veilig en privé?",
+      "We slaan niets op dat je downloadt; bestanden gaan rechtstreeks van TikTok naar je apparaat."
+    ],
+    [
+      "Kan ik privé- of verwijderde video's downloaden?",
+      "Nee. We hebben alleen toegang tot content die TikTok openbaar serveert."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "TikTok Video Downloader",

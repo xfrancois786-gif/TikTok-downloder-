@@ -1,66 +1,360 @@
 {
   "ui": {
-    "nav": { "home": "Hem", "tools": "Verktyg", "blog": "Blogg", "howto": "Så här använder du", "about": "Om oss", "contact": "Kontakt", "faq": "Frågor & svar" },
+    "nav": {
+      "home": "Hem",
+      "tools": "Verktyg",
+      "blog": "Blogg",
+      "howto": "Så här använder du",
+      "about": "Om oss",
+      "contact": "Kontakt",
+      "faq": "Frågor & svar"
+    },
     "hero": {
       "title": "TikTok-nedladdare – Ladda ner videor utan vattenmärke · Gratis",
       "subtitle": "Klistra in länken och ladda ner på 3 sekunder. Video i skaparens ursprungliga kvalitet, utan vattenmärke och utan omkodning – en gratis online-TikToksparare utan registrering och utan app."
     },
-    "cta": { "title": "Redo att ladda ner?", "text": "Börja ladda ner dina favoritvideor från TikTok utan vattenmärke i ursprunglig kvalitet. Inget konto eller installation krävs.", "btn": "Kom igång" },
-    "common": {
-      "safePrivate": "Säkert och privat", "noReg": "Ingen registrering krävs", "quickLinks": "Snabblänkar", "legal": "Juridiskt", "tools": "Verktyg",
-      "rights": "Alla rättigheter förbehållna.", "freeForever": "Ladda ner snabbt. Gratis för alltid.",
-      "independent": "är en oberoende tjänst och är inte ansluten till, sponsrad av eller associerad med TikTok eller ByteDance Ltd.",
-      "madeWith": "Gjord med", "otherTools": "Fler verktyg", "otherToolsLead": "Allt du kan spara från TikTok, varje format med sitt eget dedikerade verktyg.",
-      "getStarted": "Kom igång", "search": "Sök", "paste": "Klistra in en TikTok-länk", "download": "Ladda ner", "open": "Öppna",
-      "language": "Språk", "searchLanguage": "Sök på språk…"
+    "cta": {
+      "title": "Redo att ladda ner?",
+      "text": "Börja ladda ner dina favoritvideor från TikTok utan vattenmärke i ursprunglig kvalitet. Inget konto eller installation krävs.",
+      "btn": "Kom igång"
     },
-    "footer": { "tagline": "Det snabbaste och säkraste sättet att ladda ner TikTok-videor, foton och berättelser utan vattenmärke. 100% gratis, ingen registrering." },
-    "steps": { "title": "Ladda ner på 3 steg", "lead": "Tre steg. Det tar mindre än 10 sekunder." },
-    "notFound": { "title": "404 – Sidan hittades inte", "text": "Sidan du letar efter finns inte eller har flyttats.", "back": "Tillbaka till startsidan", "popular": "Populära verktyg" }
+    "common": {
+      "safePrivate": "Säkert och privat",
+      "noReg": "Ingen registrering krävs",
+      "quickLinks": "Snabblänkar",
+      "legal": "Juridiskt",
+      "tools": "Verktyg",
+      "rights": "Alla rättigheter förbehållna.",
+      "freeForever": "Ladda ner snabbt. Gratis för alltid.",
+      "independent": "är en oberoende tjänst och är inte ansluten till, sponsrad av eller associerad med TikTok eller ByteDance Ltd.",
+      "madeWith": "Gjord med",
+      "otherTools": "Fler verktyg",
+      "otherToolsLead": "Allt du kan spara från TikTok, varje format med sitt eget dedikerade verktyg.",
+      "getStarted": "Kom igång",
+      "search": "Sök",
+      "paste": "Klistra in en TikTok-länk",
+      "download": "Ladda ner",
+      "open": "Öppna",
+      "language": "Språk",
+      "searchLanguage": "Sök på språk…",
+      "pasteBtn": "Klistra in"
+    },
+    "footer": {
+      "tagline": "Det snabbaste och säkraste sättet att ladda ner TikTok-videor, foton och berättelser utan vattenmärke. 100% gratis, ingen registrering."
+    },
+    "steps": {
+      "title": "Ladda ner på 3 steg",
+      "lead": "Tre steg. Det tar mindre än 10 sekunder."
+    },
+    "notFound": {
+      "title": "404 – Sidan hittades inte",
+      "text": "Sidan du letar efter finns inte eller har flyttats.",
+      "back": "Tillbaka till startsidan",
+      "popular": "Populära verktyg"
+    }
   },
-  "categoryLabels": { "video": "Video", "converter": "Omvandlare", "photo": "Foto", "audio": "Ljud", "text": "Text", "device": "Enhet", "pro": "Pro-verktyg" },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Omvandlare",
+    "photo": "Foto",
+    "audio": "Ljud",
+    "text": "Text",
+    "device": "Enhet",
+    "pro": "Pro-verktyg"
+  },
   "catCopy": {
-    "video": { "intro": "Spara alla TikTok-videor med {t} — ursprunglig kvalitet, inget vattenmärke, direkt från TikToks servrar till din enhet.", "steps": [["Öppna TikTok", "Hitta videon du vill spara i appen eller på tiktok.com."], ["Kopiera länken", "Tryck på Dela → Kopiera länk. Även korta vm.tiktok.com- och vt.tiktok.com-länkar fungerar."], ["Klistra in & ladda ner", "Klistra in länken ovan och tryck på Sök, välj sedan format."]] },
-    "converter": { "intro": "Konvertera TikTok till det format du behöver med {t}. Ingen omkodning från vår sida — vi hämtar originalfilen och levererar den i målformatet.", "steps": [["Kopiera TikTok-länken", "Använd Dela → Kopiera länk från appen eller adressfältet."], ["Klistra in & konvertera", "Klistra in länken ovan och tryck på Sök för att analysera inlägget."], ["Ladda ner", "Välj utdatformat så skickas filen direkt till din enhet."]] },
-    "photo": { "intro": "Ladda ner TikTok-foton, karuseller och omslagsbilder i hög upplösning med {t}. Varje bild levereras som en JPG i full kvalitet.", "steps": [["Hitta inlägget", "Öppna fotot, karusellen eller bildspelet du vill spara."], ["Kopiera länken", "Tryck på Dela → Kopiera länk."], ["Klistra in & ladda ner", "Klistra in ovan, tryck på Sök och spara varje bild var för sig."]] },
-    "audio": { "intro": "Extrahera och spara TikTok-ljud med {t} — musik, röster och originalljud levereras som MP3.", "steps": [["Kopiera videolänken", "Dela → Kopiera länk på videon vars ljud du vill ha."], ["Klistra in & extrahera", "Klistra in ovan och tryck på Sök."], ["Ladda ner ljud", "Välj MP3 så sparas ljudet på din enhet."]] },
-    "text": { "intro": "Få bildtexter, transkriptioner och mer från vilken TikTok-video som helst med {t}. Kopiera texten eller ladda ner den som TXT eller SRT.", "steps": [["Kopiera videolänken", "Dela → Kopiera länk."], ["Klistra in & generera", "Klistra in ovan och tryck på Sök."], ["Kopiera eller ladda ner", "Kopiera texten eller ladda ner den som TXT / SRT med tidsstämplar."]] },
-    "device": { "intro": "{t} — steg-för-steg-instruktioner för att ladda ner TikTok-videor på din enhet, med var filen hamnar och hur du löser vanliga problem.", "steps": [["Öppna TikTok", "Hitta videon du vill spara."], ["Kopiera länken", "Tryck på Dela → Kopiera länk."], ["Klistra in & ladda ner", "Klistra in ovan, tryck på Sök och spara filen på din enhet."]] },
-    "pro": { "intro": "{t} — ett gratis, webbaserat verktyg. Ingen installation, ingen registrering, fungerar i vilken modern webbläsare som helst.", "steps": [["Öppna verktyget", "Ingen installation krävs — det körs i din webbläsare."], ["Lägg till din källa", "Klistra in en TikTok-länk eller använd de tillgängliga kontrollerna."], ["Få resultatet", "Resultet genereras omedelbart och är redo att användas."]] }
+    "video": {
+      "intro": "Spara alla TikTok-videor med {t} — ursprunglig kvalitet, inget vattenmärke, direkt från TikToks servrar till din enhet.",
+      "steps": [
+        [
+          "Öppna TikTok",
+          "Hitta videon du vill spara i appen eller på tiktok.com."
+        ],
+        [
+          "Kopiera länken",
+          "Tryck på Dela → Kopiera länk. Även korta vm.tiktok.com- och vt.tiktok.com-länkar fungerar."
+        ],
+        [
+          "Klistra in & ladda ner",
+          "Klistra in länken ovan och tryck på Sök, välj sedan format."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Konvertera TikTok till det format du behöver med {t}. Ingen omkodning från vår sida — vi hämtar originalfilen och levererar den i målformatet.",
+      "steps": [
+        [
+          "Kopiera TikTok-länken",
+          "Använd Dela → Kopiera länk från appen eller adressfältet."
+        ],
+        [
+          "Klistra in & konvertera",
+          "Klistra in länken ovan och tryck på Sök för att analysera inlägget."
+        ],
+        [
+          "Ladda ner",
+          "Välj utdatformat så skickas filen direkt till din enhet."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Ladda ner TikTok-foton, karuseller och omslagsbilder i hög upplösning med {t}. Varje bild levereras som en JPG i full kvalitet.",
+      "steps": [
+        [
+          "Hitta inlägget",
+          "Öppna fotot, karusellen eller bildspelet du vill spara."
+        ],
+        [
+          "Kopiera länken",
+          "Tryck på Dela → Kopiera länk."
+        ],
+        [
+          "Klistra in & ladda ner",
+          "Klistra in ovan, tryck på Sök och spara varje bild var för sig."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Extrahera och spara TikTok-ljud med {t} — musik, röster och originalljud levereras som MP3.",
+      "steps": [
+        [
+          "Kopiera videolänken",
+          "Dela → Kopiera länk på videon vars ljud du vill ha."
+        ],
+        [
+          "Klistra in & extrahera",
+          "Klistra in ovan och tryck på Sök."
+        ],
+        [
+          "Ladda ner ljud",
+          "Välj MP3 så sparas ljudet på din enhet."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Få bildtexter, transkriptioner och mer från vilken TikTok-video som helst med {t}. Kopiera texten eller ladda ner den som TXT eller SRT.",
+      "steps": [
+        [
+          "Kopiera videolänken",
+          "Dela → Kopiera länk."
+        ],
+        [
+          "Klistra in & generera",
+          "Klistra in ovan och tryck på Sök."
+        ],
+        [
+          "Kopiera eller ladda ner",
+          "Kopiera texten eller ladda ner den som TXT / SRT med tidsstämplar."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — steg-för-steg-instruktioner för att ladda ner TikTok-videor på din enhet, med var filen hamnar och hur du löser vanliga problem.",
+      "steps": [
+        [
+          "Öppna TikTok",
+          "Hitta videon du vill spara."
+        ],
+        [
+          "Kopiera länken",
+          "Tryck på Dela → Kopiera länk."
+        ],
+        [
+          "Klistra in & ladda ner",
+          "Klistra in ovan, tryck på Sök och spara filen på din enhet."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — ett gratis, webbaserat verktyg. Ingen installation, ingen registrering, fungerar i vilken modern webbläsare som helst.",
+      "steps": [
+        [
+          "Öppna verktyget",
+          "Ingen installation krävs — det körs i din webbläsare."
+        ],
+        [
+          "Lägg till din källa",
+          "Klistra in en TikTok-länk eller använd de tillgängliga kontrollerna."
+        ],
+        [
+          "Få resultatet",
+          "Resultet genereras omedelbart och är redo att användas."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["Är {t} gratis?", "Ja. 100% gratis, ingen registrering, inga prenumerationer."],
-    ["Behöver jag installera något?", "Nej. Det fungerar i vilken modern webbläsare som helst på iPhone, Android, Windows, Mac och Linux."],
-    ["Vilken kvalitet får jag?", "Vad som helst skaparen laddade upp — varken mer eller mindre. Vi komprimerar aldrig om eller skalar upp."],
-    ["Är det säkert?", "Vi sparar inget du laddar ner. Filer går direkt från TikTok till din enhet."]
+    [
+      "Är {t} gratis?",
+      "Ja. 100% gratis, ingen registrering, inga prenumerationer."
+    ],
+    [
+      "Behöver jag installera något?",
+      "Nej. Det fungerar i vilken modern webbläsare som helst på iPhone, Android, Windows, Mac och Linux."
+    ],
+    [
+      "Vilken kvalitet får jag?",
+      "Vad som helst skaparen laddade upp — varken mer eller mindre. Vi komprimerar aldrig om eller skalar upp."
+    ],
+    [
+      "Är det säkert?",
+      "Vi sparar inget du laddar ner. Filer går direkt från TikTok till din enhet."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — en tydlig, praktisk guide. Allt du behöver veta, utan utfyllnad.",
     "sections": [
-      ["Översikt", "Den här guiden täcker {t} i enkla steg du kan följa på vilken enhet som helst."],
-      ["Steg för steg", "Börja med att kopiera TikTok-länken du vill arbeta med (Dela → Kopiera länk). Klistra in den i verktyget ovan och tryck på Sök."],
-      ["Tips", "Använd originallänken från appen när det går, håll videon offentlig och ange källa till skaparen när du delar."],
-      ["Frågor & svar", "Om en nedladdning inte startar, kontrollera att videon är offentlig och att länken leder till ett specifikt inlägg, inte en profil."]
+      [
+        "Översikt",
+        "Den här guiden täcker {t} i enkla steg du kan följa på vilken enhet som helst."
+      ],
+      [
+        "Steg för steg",
+        "Börja med att kopiera TikTok-länken du vill arbeta med (Dela → Kopiera länk). Klistra in den i verktyget ovan och tryck på Sök."
+      ],
+      [
+        "Tips",
+        "Använd originallänken från appen när det går, håll videon offentlig och ange källa till skaparen när du delar."
+      ],
+      [
+        "Frågor & svar",
+        "Om en nedladdning inte startar, kontrollera att videon är offentlig och att länken leder till ett specifikt inlägg, inte en profil."
+      ]
     ],
     "updated": "Uppdaterad 27 november 2026",
     "by": "Av"
   },
   "pageBody": {
-    "howto": { "intro": "Ladda ner TikTok-videor utan vattenmärke i tre enkla steg — på iPhone, Android och PC.", "sections": [["1. Kopiera länken", "Tryck på Dela → Kopiera länk i TikTok-appen."], ["2. Klistra in & sök", "Klistra in länken ovan och tryck på Sök."], ["3. Ladda ner", "Välj HD-video, MP3 eller bilder så skickas filen till din enhet."]] },
-    "about": { "intro": "{site} är en gratis, oberoende TikTok-nedladdare. Vi gör det enkelt att spara offentligt innehåll i ursprunglig kvalitet.", "sections": [["Vårt uppdrag", "Ge alla ett snabbt, privat, gratis sätt att spara sitt eget innehåll och offentliga videor med skaparens tillåtelse."], ["Integritet", "Vi sparar inget du laddar ner."]] },
-    "contact": { "intro": "Frågor, feedback eller en DMCA-begäran? Kontakta {site}-teamet.", "sections": [["E-post", "support@tiktmeta.com"], ["Svarstid", "Vi svarar vanligtvis inom 1–2 arbetsdagar."]] },
-    "faq": { "intro": "Svar på de vanligaste frågorna om att ladda ner TikTok utan vattenmärke.", "sections": [["Är det lagligt?", "Att ladda ner offentligt innehåll för personligt bruk är generellt sett okej; respektera upphovsrätt och ange källa."], ["Är det gratis?", "Ja — inga konton, inga prenumerationer."]] },
-    "privacy-policy": { "intro": "{site} respekterar din integritet. Den här policyn förklarar vad vi samlar in och inte samlar in.", "sections": [["Data", "Vi lagrar inte videor, historik eller sökningar."], ["Cookies", "Vi använder endast nödvändiga cookies."]] },
-    "terms-of-service": { "intro": "Genom att använda {site} godkänner du dessa villkor.", "sections": [["Användning", "Använd tjänsten endast för innehåll du har rätt att ladda ner."], ["Ansvarsbegränsning", "Tjänsten tillhandahålls i befintligt skick."]] },
-    "dmca": { "intro": "{site} respekterar immateriella rättigheter och svarar på giltiga DMCA-anmälningar.", "sections": [["Anmälan", "E-post support@tiktmeta.com med URL och äganderättsbevis."], ["Borttagning", "Vi tar bort intrångsgörande länkar omgående."]] },
-    "cookie-policy": { "intro": "{site} använder cookies för att webbplatsen ska fungera och vara säker.", "sections": [["Nödvändiga", "Krävs för att webbplatsen ska fungera."], ["Kontroll", "Du kan inaktivera cookies i din webbläsare."]] }
+    "howto": {
+      "intro": "Ladda ner TikTok-videor utan vattenmärke i tre enkla steg — på iPhone, Android och PC.",
+      "sections": [
+        [
+          "1. Kopiera länken",
+          "Tryck på Dela → Kopiera länk i TikTok-appen."
+        ],
+        [
+          "2. Klistra in & sök",
+          "Klistra in länken ovan och tryck på Sök."
+        ],
+        [
+          "3. Ladda ner",
+          "Välj HD-video, MP3 eller bilder så skickas filen till din enhet."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} är en gratis, oberoende TikTok-nedladdare. Vi gör det enkelt att spara offentligt innehåll i ursprunglig kvalitet.",
+      "sections": [
+        [
+          "Vårt uppdrag",
+          "Ge alla ett snabbt, privat, gratis sätt att spara sitt eget innehåll och offentliga videor med skaparens tillåtelse."
+        ],
+        [
+          "Integritet",
+          "Vi sparar inget du laddar ner."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Frågor, feedback eller en DMCA-begäran? Kontakta {site}-teamet.",
+      "sections": [
+        [
+          "E-post",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Svarstid",
+          "Vi svarar vanligtvis inom 1–2 arbetsdagar."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Svar på de vanligaste frågorna om att ladda ner TikTok utan vattenmärke.",
+      "sections": [
+        [
+          "Är det lagligt?",
+          "Att ladda ner offentligt innehåll för personligt bruk är generellt sett okej; respektera upphovsrätt och ange källa."
+        ],
+        [
+          "Är det gratis?",
+          "Ja — inga konton, inga prenumerationer."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} respekterar din integritet. Den här policyn förklarar vad vi samlar in och inte samlar in.",
+      "sections": [
+        [
+          "Data",
+          "Vi lagrar inte videor, historik eller sökningar."
+        ],
+        [
+          "Cookies",
+          "Vi använder endast nödvändiga cookies."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Genom att använda {site} godkänner du dessa villkor.",
+      "sections": [
+        [
+          "Användning",
+          "Använd tjänsten endast för innehåll du har rätt att ladda ner."
+        ],
+        [
+          "Ansvarsbegränsning",
+          "Tjänsten tillhandahålls i befintligt skick."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} respekterar immateriella rättigheter och svarar på giltiga DMCA-anmälningar.",
+      "sections": [
+        [
+          "Anmälan",
+          "E-post support@tiktmeta.com med URL och äganderättsbevis."
+        ],
+        [
+          "Borttagning",
+          "Vi tar bort intrångsgörande länkar omgående."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} använder cookies för att webbplatsen ska fungera och vara säker.",
+      "sections": [
+        [
+          "Nödvändiga",
+          "Krävs för att webbplatsen ska fungera."
+        ],
+        [
+          "Kontroll",
+          "Du kan inaktivera cookies i din webbläsare."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["Är det gratis att ladda ner TikTok-videor?", "Ja. TiktMeta är 100% gratis utan registrering och utan prenumerationer."],
-    ["Behöver jag installera en app?", "Nej. Det fungerar i vilken modern webbläsare som helst på iPhone, Android, Windows, Mac och Linux."],
-    ["Vilken kvalitet får jag?", "Vad skaparen än laddade upp — vi komprimerar aldrig om eller skalar upp."],
-    ["Är det säkert och privat?", "Vi sparar inget du laddar ner; filer går direkt från TikTok till din enhet."],
-    ["Kan jag ladda ner privata eller borttagna videor?", "Nej. Vi kommer endast åt innehåll som TikTok tillhandahåller offentligt."]
+    [
+      "Är det gratis att ladda ner TikTok-videor?",
+      "Ja. TiktMeta är 100% gratis utan registrering och utan prenumerationer."
+    ],
+    [
+      "Behöver jag installera en app?",
+      "Nej. Det fungerar i vilken modern webbläsare som helst på iPhone, Android, Windows, Mac och Linux."
+    ],
+    [
+      "Vilken kvalitet får jag?",
+      "Vad skaparen än laddade upp — vi komprimerar aldrig om eller skalar upp."
+    ],
+    [
+      "Är det säkert och privat?",
+      "Vi sparar inget du laddar ner; filer går direkt från TikTok till din enhet."
+    ],
+    [
+      "Kan jag ladda ner privata eller borttagna videor?",
+      "Nej. Vi kommer endast åt innehåll som TikTok tillhandahåller offentligt."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "TikTok-videonedladdare",

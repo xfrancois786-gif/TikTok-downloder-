@@ -1,66 +1,360 @@
 {
   "ui": {
-    "nav": { "home": "Domů", "tools": "Nástroje", "blog": "Blog", "howto": "Jak používat", "about": "O nás", "contact": "Kontakt", "faq": "FAQ" },
+    "nav": {
+      "home": "Domů",
+      "tools": "Nástroje",
+      "blog": "Blog",
+      "howto": "Jak používat",
+      "about": "O nás",
+      "contact": "Kontakt",
+      "faq": "FAQ"
+    },
     "hero": {
       "title": "Stahovač TikTok — Stahujte videa bez vodoznaku · Zdarma",
       "subtitle": "Vložte odkaz a stahujte za 3 sekundy. Video v původní kvalitě od tvůrce, bez vodoznaku a bez překódování — bezplatný online stahovač TikTok bez registrace a bez aplikace."
     },
-    "cta": { "title": "Připraveni stahovat?", "text": "Začněte stahovat své oblíbené videa TikTok bez vodoznaku v původní kvalitě. Není potřeba registrace ani instalace.", "btn": "Začít" },
-    "common": {
-      "safePrivate": "Bezpečné a soukromé", "noReg": "Bez registrace", "quickLinks": "Rychlé odkazy", "legal": "Právní informace", "tools": "Nástroje",
-      "rights": "Všechna práva vyhrazena.", "freeForever": "Stahujte rychle. Navždy zdarma.",
-      "independent": "je nezávislá služba a není spojena, sponzorována ani přidružena ke službě TikTok nebo společnosti ByteDance Ltd.",
-      "madeWith": "Vytvořeno s", "otherTools": "Další nástroje", "otherToolsLead": "Vše, co můžete z TikToku uložit, každý formát s vlastním specializovaným nástrojem.",
-      "getStarted": "Začít", "search": "Hledat", "paste": "Vložte odkaz na TikTok", "download": "Stáhnout", "open": "Otevřít",
-      "language": "Jazyk", "searchLanguage": "Hledat jazyk…"
+    "cta": {
+      "title": "Připraveni stahovat?",
+      "text": "Začněte stahovat své oblíbené videa TikTok bez vodoznaku v původní kvalitě. Není potřeba registrace ani instalace.",
+      "btn": "Začít"
     },
-    "footer": { "tagline": "Nejrychlejší a nejbezpečnější způsob, jak stahovat videa, fotky a příběhy TikTok bez vodoznaku. 100% zdarma, bez registrace." },
-    "steps": { "title": "Stažení v 3 krocích", "lead": "Tři kroky. Zabere to méně než 10 sekund." },
-    "notFound": { "title": "404 — Stránka nenalezena", "text": "Stránka, kterou hledáte, neexistuje nebo byla přesunuta.", "back": "Zpět na domovskou stránku", "popular": "Populární nástroje" }
+    "common": {
+      "safePrivate": "Bezpečné a soukromé",
+      "noReg": "Bez registrace",
+      "quickLinks": "Rychlé odkazy",
+      "legal": "Právní informace",
+      "tools": "Nástroje",
+      "rights": "Všechna práva vyhrazena.",
+      "freeForever": "Stahujte rychle. Navždy zdarma.",
+      "independent": "je nezávislá služba a není spojena, sponzorována ani přidružena ke službě TikTok nebo společnosti ByteDance Ltd.",
+      "madeWith": "Vytvořeno s",
+      "otherTools": "Další nástroje",
+      "otherToolsLead": "Vše, co můžete z TikToku uložit, každý formát s vlastním specializovaným nástrojem.",
+      "getStarted": "Začít",
+      "search": "Hledat",
+      "paste": "Vložte odkaz na TikTok",
+      "download": "Stáhnout",
+      "open": "Otevřít",
+      "language": "Jazyk",
+      "searchLanguage": "Hledat jazyk…",
+      "pasteBtn": "Vložit"
+    },
+    "footer": {
+      "tagline": "Nejrychlejší a nejbezpečnější způsob, jak stahovat videa, fotky a příběhy TikTok bez vodoznaku. 100% zdarma, bez registrace."
+    },
+    "steps": {
+      "title": "Stažení v 3 krocích",
+      "lead": "Tři kroky. Zabere to méně než 10 sekund."
+    },
+    "notFound": {
+      "title": "404 — Stránka nenalezena",
+      "text": "Stránka, kterou hledáte, neexistuje nebo byla přesunuta.",
+      "back": "Zpět na domovskou stránku",
+      "popular": "Populární nástroje"
+    }
   },
-  "categoryLabels": { "video": "Video", "converter": "Konvertor", "photo": "Fotky", "audio": "Zvuk", "text": "Text", "device": "Zařízení", "pro": "Profesionální nástroje" },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Konvertor",
+    "photo": "Fotky",
+    "audio": "Zvuk",
+    "text": "Text",
+    "device": "Zařízení",
+    "pro": "Profesionální nástroje"
+  },
   "catCopy": {
-    "video": { "intro": "Uložte si jakékoli video TikTok pomocí nástroje {t} — původní kvalita, bez vodoznaku, přímo ze serverů TikToku do vašeho zařízení.", "steps": [["Otevřete TikTok", "Najděte video, které chcete uložit, v aplikaci nebo na tiktok.com."], ["Zkopírujte odkaz", "Klepněte na Sdílet → Zkopírovat odkaz. Fungují i krátké odkazy vm.tiktok.com a vt.tiktok.com."], ["Vložte a stáhněte", "Vložte odkaz výše a stiskněte Hledat, poté vyberte formát."]] },
-    "converter": { "intro": "Převádějte TikTok do formátu, který potřebujete, pomocí nástroje {t}. Žádné překódování z naší strany — získáme původní soubor a doručíme jej v cílovém formátu.", "steps": [["Zkopírujte odkaz na TikTok", "Použijte Sdílet → Zkopírovat odkaz z aplikace nebo z adresního řádku."], ["Vložte a převeďte", "Vložte odkaz výše a stiskněte Hledat pro analýzu příspěvku."], ["Stáhněte", "Vyberte výstupní formát a soubor se uloží přímo do vašeho zařízení."]] },
-    "photo": { "intro": "Stahujte fotky, karusely a obálky TikTok ve vysokém rozlišení pomocí nástroje {t}. Každý obrázek se doručí jako JPG v plné kvalitě.", "steps": [["Najděte příspěvek", "Otevřete fotku, karusel nebo prezentaci, kterou chcete uložit."], ["Zkopírujte odkaz", "Klepněte na Sdílet → Zkopírovat odkaz."], ["Vložte a stáhněte", "Vložte výše, stiskněte Hledat a uložte každý obrázek samostatně."]] },
-    "audio": { "intro": "Extrahujte a ukládejte zvuk z TikToku pomocí nástroje {t} — hudba, hlasy a originální zvuky dodávané jako MP3.", "steps": [["Zkopírujte odkaz na video", "Sdílet → Zkopírovat odkaz u videa, jehož zvuk chcete."], ["Vložte a extrahujte", "Vložte výše a stiskněte Hledat."], ["Stáhněte zvuk", "Vyberte MP3 a zvuk se uloží do vašeho zařízení."]] },
-    "text": { "intro": "Získejte popisky, přepisy a další z jakéhokoli videa TikTok pomocí nástroje {t}. Zkopírujte text nebo jej stáhněte jako TXT nebo SRT.", "steps": [["Zkopírujte odkaz na video", "Sdílet → Zkopírovat odkaz."], ["Vložte a vygenerujte", "Vložte výše a stiskněte Hledat."], ["Zkopírujte nebo stáhněte", "Zkopírujte text nebo jej stáhněte jako TXT / SRT s časovými značkami."]] },
-    "device": { "intro": "{t} — podrobné pokyny ke stažení videí TikTok na vaše zařízení, včetně toho, kam se každý soubor uloží a jak vyřešit běžné problémy.", "steps": [["Otevřete TikTok", "Najděte video, které chcete uložit."], ["Zkopírujte odkaz", "Klepněte na Sdílet → Zkopírovat odkaz."], ["Vložte a stáhněte", "Vložte výše, stiskněte Hledat a uložte soubor do svého zařízení."]] },
-    "pro": { "intro": "{t} — bezplatný nástroj běžící v prohlížeči. Bez instalace, bez registrace, funguje v jakémkoli moderním prohlížeči.", "steps": [["Otevřete nástroj", "Není potřeba instalace — běží ve vašem prohlížeči."], ["Přidejte zdroj", "Vložte odkaz na TikTok nebo použijte přiložené ovládací prvky."], ["Získejte výsledek", "Výsledek se vygeneruje okamžitě a je připraven k použití."]] }
+    "video": {
+      "intro": "Uložte si jakékoli video TikTok pomocí nástroje {t} — původní kvalita, bez vodoznaku, přímo ze serverů TikToku do vašeho zařízení.",
+      "steps": [
+        [
+          "Otevřete TikTok",
+          "Najděte video, které chcete uložit, v aplikaci nebo na tiktok.com."
+        ],
+        [
+          "Zkopírujte odkaz",
+          "Klepněte na Sdílet → Zkopírovat odkaz. Fungují i krátké odkazy vm.tiktok.com a vt.tiktok.com."
+        ],
+        [
+          "Vložte a stáhněte",
+          "Vložte odkaz výše a stiskněte Hledat, poté vyberte formát."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Převádějte TikTok do formátu, který potřebujete, pomocí nástroje {t}. Žádné překódování z naší strany — získáme původní soubor a doručíme jej v cílovém formátu.",
+      "steps": [
+        [
+          "Zkopírujte odkaz na TikTok",
+          "Použijte Sdílet → Zkopírovat odkaz z aplikace nebo z adresního řádku."
+        ],
+        [
+          "Vložte a převeďte",
+          "Vložte odkaz výše a stiskněte Hledat pro analýzu příspěvku."
+        ],
+        [
+          "Stáhněte",
+          "Vyberte výstupní formát a soubor se uloží přímo do vašeho zařízení."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Stahujte fotky, karusely a obálky TikTok ve vysokém rozlišení pomocí nástroje {t}. Každý obrázek se doručí jako JPG v plné kvalitě.",
+      "steps": [
+        [
+          "Najděte příspěvek",
+          "Otevřete fotku, karusel nebo prezentaci, kterou chcete uložit."
+        ],
+        [
+          "Zkopírujte odkaz",
+          "Klepněte na Sdílet → Zkopírovat odkaz."
+        ],
+        [
+          "Vložte a stáhněte",
+          "Vložte výše, stiskněte Hledat a uložte každý obrázek samostatně."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Extrahujte a ukládejte zvuk z TikToku pomocí nástroje {t} — hudba, hlasy a originální zvuky dodávané jako MP3.",
+      "steps": [
+        [
+          "Zkopírujte odkaz na video",
+          "Sdílet → Zkopírovat odkaz u videa, jehož zvuk chcete."
+        ],
+        [
+          "Vložte a extrahujte",
+          "Vložte výše a stiskněte Hledat."
+        ],
+        [
+          "Stáhněte zvuk",
+          "Vyberte MP3 a zvuk se uloží do vašeho zařízení."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Získejte popisky, přepisy a další z jakéhokoli videa TikTok pomocí nástroje {t}. Zkopírujte text nebo jej stáhněte jako TXT nebo SRT.",
+      "steps": [
+        [
+          "Zkopírujte odkaz na video",
+          "Sdílet → Zkopírovat odkaz."
+        ],
+        [
+          "Vložte a vygenerujte",
+          "Vložte výše a stiskněte Hledat."
+        ],
+        [
+          "Zkopírujte nebo stáhněte",
+          "Zkopírujte text nebo jej stáhněte jako TXT / SRT s časovými značkami."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — podrobné pokyny ke stažení videí TikTok na vaše zařízení, včetně toho, kam se každý soubor uloží a jak vyřešit běžné problémy.",
+      "steps": [
+        [
+          "Otevřete TikTok",
+          "Najděte video, které chcete uložit."
+        ],
+        [
+          "Zkopírujte odkaz",
+          "Klepněte na Sdílet → Zkopírovat odkaz."
+        ],
+        [
+          "Vložte a stáhněte",
+          "Vložte výše, stiskněte Hledat a uložte soubor do svého zařízení."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — bezplatný nástroj běžící v prohlížeči. Bez instalace, bez registrace, funguje v jakémkoli moderním prohlížeči.",
+      "steps": [
+        [
+          "Otevřete nástroj",
+          "Není potřeba instalace — běží ve vašem prohlížeči."
+        ],
+        [
+          "Přidejte zdroj",
+          "Vložte odkaz na TikTok nebo použijte přiložené ovládací prvky."
+        ],
+        [
+          "Získejte výsledek",
+          "Výsledek se vygeneruje okamžitě a je připraven k použití."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["Je {t} zdarma?", "Ano. 100% zdarma, bez registrace, bez předplatného."],
-    ["Musím něco instalovat?", "Ne. Funguje v jakémkoli moderním prohlížeči na iPhone, Androidu, Windows, Macu a Linuxu."],
-    ["Jakou kvalitu získám?", "Přesně tu, kterou tvůrce nahrál — ani více, ani méně. Nikdy nic nestlačíme ani neupravujeme nahoru."],
-    ["Je to bezpečné?", "Nic z toho, co stáhnete, neukládáme. Soubory putují přímo z TikToku do vašeho zařízení."]
+    [
+      "Je {t} zdarma?",
+      "Ano. 100% zdarma, bez registrace, bez předplatného."
+    ],
+    [
+      "Musím něco instalovat?",
+      "Ne. Funguje v jakémkoli moderním prohlížeči na iPhone, Androidu, Windows, Macu a Linuxu."
+    ],
+    [
+      "Jakou kvalitu získám?",
+      "Přesně tu, kterou tvůrce nahrál — ani více, ani méně. Nikdy nic nestlačíme ani neupravujeme nahoru."
+    ],
+    [
+      "Je to bezpečné?",
+      "Nic z toho, co stáhnete, neukládáme. Soubory putují přímo z TikToku do vašeho zařízení."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — jasný a praktický průvodce. Vše, co potřebujete vědět, bez zbytečných řečí.",
     "sections": [
-      ["Přehled", "Tento průvodce pokrývá {t} v jednoduchých krocích, které můžete sledovat na jakémkoli zařízení."],
-      ["Krok za krokem", "Začněte zkopírováním odkazu na TikTok, se kterým chcete pracovat (Sdílet → Zkopírovat odkaz). Vložte jej do nástroje výše a stiskněte Hledat."],
-      ["Tipy", "Pokud je to možné, použijte původní odkaz z aplikace, ponechte video veřejné a při sdílení uveďte tvůrce."],
-      ["FAQ", "Pokud se stahování nespustí, ověřte, že je video veřejné a odkaz vede na konkrétní příspěvek, nikoli na profil."]
+      [
+        "Přehled",
+        "Tento průvodce pokrývá {t} v jednoduchých krocích, které můžete sledovat na jakémkoli zařízení."
+      ],
+      [
+        "Krok za krokem",
+        "Začněte zkopírováním odkazu na TikTok, se kterým chcete pracovat (Sdílet → Zkopírovat odkaz). Vložte jej do nástroje výše a stiskněte Hledat."
+      ],
+      [
+        "Tipy",
+        "Pokud je to možné, použijte původní odkaz z aplikace, ponechte video veřejné a při sdílení uveďte tvůrce."
+      ],
+      [
+        "FAQ",
+        "Pokud se stahování nespustí, ověřte, že je video veřejné a odkaz vede na konkrétní příspěvek, nikoli na profil."
+      ]
     ],
     "updated": "Aktualizováno 27. listopadu 2026",
     "by": "Od"
   },
   "pageBody": {
-    "howto": { "intro": "Stahujte videa TikTok bez vodoznaku ve třech jednoduchých krocích — na iPhonu, Androidu a PC.", "sections": [["1. Zkopírujte odkaz", "Klepněte na Sdílet → Zkopírovat odkaz v aplikaci TikTok."], ["2. Vložte a vyhledejte", "Vložte odkaz výše a stiskněte Hledat."], ["3. Stáhněte", "Vyberte HD Video, MP3 nebo obrázky a soubor se uloží do vašeho zařízení."]] },
-    "about": { "intro": "{site} je bezplatný, nezávislý stahovač TikTok. Umožňujeme snadno ukládat veřejný obsah v původní kvalitě.", "sections": [["Naše poslání", "Poskytnout každému rychlý, soukromý a bezplatný způsob, jak ukládat vlastní obsah a veřejná videa se souhlasem tvůrce."], ["Soukromí", "Nic z toho, co stáhnete, neukládáme."]] },
-    "contact": { "intro": "Otázky, zpětná vazba nebo žádost DMCA? Kontaktujte tým {site}.", "sections": [["E-mail", "support@tiktmeta.com"], ["Doba odpovědi", "Obvykle odpovídáme do 1–2 pracovních dnů."]] },
-    "faq": { "intro": "Odpovědi na nejčastější otázky o stahování TikToku bez vodoznaku.", "sections": [["Je to legální?", "Stahování veřejného obsahu pro osobní použití je obecně v pořádku; respektujte autorská práva a uvádějte zdroj."], ["Je to zdarma?", "Ano — žádné účty, žádná předplatné."]] },
-    "privacy-policy": { "intro": "{site} respektuje vaše soukromí. Tato politika vysvětluje, co shromažďujeme a co ne.", "sections": [["Data", "Neukládáme videa, historii ani vyhledávání."], ["Cookies", "Používáme pouze nezbytné cookies."]] },
-    "terms-of-service": { "intro": "Používáním {site} souhlasíte s těmito podmínkami.", "sections": [["Použití", "Službu používejte pouze pro obsah, který máte právo stahovat."], ["Odpovědnost", "Služba je poskytována tak, jak je."]] },
-    "dmca": { "intro": "{site} respektuje práva duševního vlastnictví a reaguje na platné oznámení DMCA.", "sections": [["Podání", "Pošlete e-mail na support@tiktmeta.com s adresou URL a důkazem vlastnictví."], ["Odstranění", "Odkazy porušující práva neprodleně odstraníme."]] },
-    "cookie-policy": { "intro": "{site} používá cookies k tomu, aby web fungoval a byl zabezpečený.", "sections": [["Nezbytné", "Vyžadované pro fungování webu."], ["Kontrola", "Cookies můžete ve svém prohlížeči vypnout."]] }
+    "howto": {
+      "intro": "Stahujte videa TikTok bez vodoznaku ve třech jednoduchých krocích — na iPhonu, Androidu a PC.",
+      "sections": [
+        [
+          "1. Zkopírujte odkaz",
+          "Klepněte na Sdílet → Zkopírovat odkaz v aplikaci TikTok."
+        ],
+        [
+          "2. Vložte a vyhledejte",
+          "Vložte odkaz výše a stiskněte Hledat."
+        ],
+        [
+          "3. Stáhněte",
+          "Vyberte HD Video, MP3 nebo obrázky a soubor se uloží do vašeho zařízení."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} je bezplatný, nezávislý stahovač TikTok. Umožňujeme snadno ukládat veřejný obsah v původní kvalitě.",
+      "sections": [
+        [
+          "Naše poslání",
+          "Poskytnout každému rychlý, soukromý a bezplatný způsob, jak ukládat vlastní obsah a veřejná videa se souhlasem tvůrce."
+        ],
+        [
+          "Soukromí",
+          "Nic z toho, co stáhnete, neukládáme."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Otázky, zpětná vazba nebo žádost DMCA? Kontaktujte tým {site}.",
+      "sections": [
+        [
+          "E-mail",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Doba odpovědi",
+          "Obvykle odpovídáme do 1–2 pracovních dnů."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Odpovědi na nejčastější otázky o stahování TikToku bez vodoznaku.",
+      "sections": [
+        [
+          "Je to legální?",
+          "Stahování veřejného obsahu pro osobní použití je obecně v pořádku; respektujte autorská práva a uvádějte zdroj."
+        ],
+        [
+          "Je to zdarma?",
+          "Ano — žádné účty, žádná předplatné."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} respektuje vaše soukromí. Tato politika vysvětluje, co shromažďujeme a co ne.",
+      "sections": [
+        [
+          "Data",
+          "Neukládáme videa, historii ani vyhledávání."
+        ],
+        [
+          "Cookies",
+          "Používáme pouze nezbytné cookies."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Používáním {site} souhlasíte s těmito podmínkami.",
+      "sections": [
+        [
+          "Použití",
+          "Službu používejte pouze pro obsah, který máte právo stahovat."
+        ],
+        [
+          "Odpovědnost",
+          "Služba je poskytována tak, jak je."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} respektuje práva duševního vlastnictví a reaguje na platné oznámení DMCA.",
+      "sections": [
+        [
+          "Podání",
+          "Pošlete e-mail na support@tiktmeta.com s adresou URL a důkazem vlastnictví."
+        ],
+        [
+          "Odstranění",
+          "Odkazy porušující práva neprodleně odstraníme."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} používá cookies k tomu, aby web fungoval a byl zabezpečený.",
+      "sections": [
+        [
+          "Nezbytné",
+          "Vyžadované pro fungování webu."
+        ],
+        [
+          "Kontrola",
+          "Cookies můžete ve svém prohlížeči vypnout."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["Je stahování videí TikTok zdarma?", "Ano. TiktMeta je 100% zdarma, bez registrace a bez předplatného."],
-    ["Musím instalovat aplikaci?", "Ne. Funguje v jakémkoli moderním prohlížeči na iPhone, Androidu, Windows, Macu a Linuxu."],
-    ["Jakou kvalitu získám?", "Přesně tu, kterou tvůrce nahrál — nikdy nic nestlačíme ani neupravujeme nahoru."],
-    ["Je to bezpečné a soukromé?", "Nic z toho, co stáhnete, neukládáme; soubory putují přímo z TikToku do vašeho zařízení."],
-    ["Mohu stahovat soukromá nebo smazaná videa?", "Ne. Přistupujeme pouze k obsahu, který TikTok zpřístupňuje veřejně."]
+    [
+      "Je stahování videí TikTok zdarma?",
+      "Ano. TiktMeta je 100% zdarma, bez registrace a bez předplatného."
+    ],
+    [
+      "Musím instalovat aplikaci?",
+      "Ne. Funguje v jakémkoli moderním prohlížeči na iPhone, Androidu, Windows, Macu a Linuxu."
+    ],
+    [
+      "Jakou kvalitu získám?",
+      "Přesně tu, kterou tvůrce nahrál — nikdy nic nestlačíme ani neupravujeme nahoru."
+    ],
+    [
+      "Je to bezpečné a soukromé?",
+      "Nic z toho, co stáhnete, neukládáme; soubory putují přímo z TikToku do vašeho zařízení."
+    ],
+    [
+      "Mohu stahovat soukromá nebo smazaná videa?",
+      "Ne. Přistupujeme pouze k obsahu, který TikTok zpřístupňuje veřejně."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "Stahovač videí TikTok",

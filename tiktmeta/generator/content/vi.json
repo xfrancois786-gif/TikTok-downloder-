@@ -1,65 +1,358 @@
 {
   "ui": {
-    "nav": { "home": "Trang chủ", "tools": "Công cụ", "blog": "Blog", "howto": "Cách sử dụng", "about": "Giới thiệu", "contact": "Liên hệ", "faq": "Câu hỏi thường gặp" },
+    "nav": {
+      "home": "Trang chủ",
+      "tools": "Công cụ",
+      "blog": "Blog",
+      "howto": "Cách sử dụng",
+      "about": "Giới thiệu",
+      "contact": "Liên hệ",
+      "faq": "Câu hỏi thường gặp"
+    },
     "hero": {
       "title": "Tải video TikTok không dấu nước · Miễn phí",
       "subtitle": "Dán liên kết và tải trong 3 giây. Video chất lượng gốc của nhà sáng tạo, không dấu nước và không mã hóa lại — công cụ lưu TikTok trực tuyến miễn phí, không cần đăng ký và không cần cài đặt ứng dụng."
     },
-    "cta": { "title": "Sẵn sàng tải về?", "text": "Bắt đầu tải video TikTok yêu thích của bạn không có dấu nước với chất lượng gốc. Không cần đăng ký hoặc cài đặt.", "btn": "Bắt đầu" },
-    "common": {
-      "safePrivate": "An toàn và riêng tư", "noReg": "Không cần đăng ký", "quickLinks": "Liên kết nhanh", "legal": "Pháp lý", "tools": "Công cụ",
-      "rights": "Bản quyền tất cả được bảo lưu.", "freeForever": "Tải nhanh. Miễn phí mãi mãi.",
-      "independent": "là một dịch vụ độc lập và không có liên kết, được tài trợ hoặc liên kết với TikTok hoặc ByteDance Ltd.",
-      "madeWith": "Làm bằng", "otherTools": "Công cụ khác", "otherToolsLead": "Mọi thứ bạn có thể lưu từ TikTok, mỗi định dạng có công cụ chuyên dụng riêng.",
-      "getStarted": "Bắt đầu", "search": "Tìm kiếm", "paste": "Dán liên kết TikTok", "download": "Tải xuống", "open": "Mở"
+    "cta": {
+      "title": "Sẵn sàng tải về?",
+      "text": "Bắt đầu tải video TikTok yêu thích của bạn không có dấu nước với chất lượng gốc. Không cần đăng ký hoặc cài đặt.",
+      "btn": "Bắt đầu"
     },
-    "footer": { "tagline": "Cách nhanh nhất và an toàn nhất để tải video, ảnh và story TikTok không dấu nước. 100% miễn phí, không cần đăng ký." },
-    "steps": { "title": "Tải xuống trong 3 bước", "lead": "Ba bước. Mất ít hơn 10 giây của bạn." },
-    "notFound": { "title": "404 — Không tìm thấy trang", "text": "Trang bạn đang tìm không tồn tại hoặc đã được di chuyển.", "back": "Về trang chủ", "popular": "Công cụ phổ biến" }
+    "common": {
+      "safePrivate": "An toàn và riêng tư",
+      "noReg": "Không cần đăng ký",
+      "quickLinks": "Liên kết nhanh",
+      "legal": "Pháp lý",
+      "tools": "Công cụ",
+      "rights": "Bản quyền tất cả được bảo lưu.",
+      "freeForever": "Tải nhanh. Miễn phí mãi mãi.",
+      "independent": "là một dịch vụ độc lập và không có liên kết, được tài trợ hoặc liên kết với TikTok hoặc ByteDance Ltd.",
+      "madeWith": "Làm bằng",
+      "otherTools": "Công cụ khác",
+      "otherToolsLead": "Mọi thứ bạn có thể lưu từ TikTok, mỗi định dạng có công cụ chuyên dụng riêng.",
+      "getStarted": "Bắt đầu",
+      "search": "Tìm kiếm",
+      "paste": "Dán liên kết TikTok",
+      "download": "Tải xuống",
+      "open": "Mở",
+      "pasteBtn": "Dán"
+    },
+    "footer": {
+      "tagline": "Cách nhanh nhất và an toàn nhất để tải video, ảnh và story TikTok không dấu nước. 100% miễn phí, không cần đăng ký."
+    },
+    "steps": {
+      "title": "Tải xuống trong 3 bước",
+      "lead": "Ba bước. Mất ít hơn 10 giây của bạn."
+    },
+    "notFound": {
+      "title": "404 — Không tìm thấy trang",
+      "text": "Trang bạn đang tìm không tồn tại hoặc đã được di chuyển.",
+      "back": "Về trang chủ",
+      "popular": "Công cụ phổ biến"
+    }
   },
-  "categoryLabels": { "video": "Video", "converter": "Chuyển đổi", "photo": "Ảnh", "audio": "Âm thanh", "text": "Văn bản", "device": "Thiết bị", "pro": "Công cụ cao cấp" },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Chuyển đổi",
+    "photo": "Ảnh",
+    "audio": "Âm thanh",
+    "text": "Văn bản",
+    "device": "Thiết bị",
+    "pro": "Công cụ cao cấp"
+  },
   "catCopy": {
-    "video": { "intro": "Lưu bất kỳ video TikTok nào với {t} — chất lượng gốc, không dấu nước, trực tiếp từ máy chủ TikTok đến thiết bị của bạn.", "steps": [["Mở TikTok", "Tìm video bạn muốn lưu trong ứng dụng hoặc trên tiktok.com."], ["Sao chép liên kết", "Bấm Chia sẻ → Sao chép liên kết. Các liên kết ngắn vm.tiktok.com và vt.tiktok.com cũng hoạt động."], ["Dán & tải xuống", "Dán liên kết ở trên và bấm Tìm kiếm, sau đó chọn định dạng của bạn."]] },
-    "converter": { "intro": "Chuyển đổi TikTok sang định dạng bạn cần với {t}. Chúng tôi không mã hóa lại — chúng tôi lấy tệp gốc và phân phối nó ở định dạng mục tiêu.", "steps": [["Sao chép liên kết TikTok", "Sử dụng Chia sẻ → Sao chép liên kết từ ứng dụng hoặc thanh địa chỉ."], ["Dán & chuyển đổi", "Dán liên kết ở trên và bấm Tìm kiếm để phân tích bài đăng."], ["Tải xuống", "Chọn định dạng đầu ra và tệp được gửi trực tiếp đến thiết bị của bạn."]] },
-    "photo": { "intro": "Tải ảnh TikTok, carousel và bìa ở độ phân giải cao với {t}. Mỗi ảnh được gửi dưới dạng JPG chất lượng đầy đủ.", "steps": [["Tìm bài đăng", "Mở ảnh, carousel hoặc slideshow bạn muốn lưu."], ["Sao chép liên kết", "Bấm Chia sẻ → Sao chép liên kết."], ["Dán & tải xuống", "Dán ở trên, bấm Tìm kiếm, và lưu từng ảnh riêng lẻ."]] },
-    "audio": { "intro": "Trích xuất và lưu âm thanh TikTok với {t} — nhạc, giọng nói và âm thanh gốc được chuyển thành MP3.", "steps": [["Sao chép liên kết video", "Chia sẻ → Sao chép liên kết trên video có âm thanh bạn muốn."], ["Dán & trích xuất", "Dán ở trên và bấm Tìm kiếm."], ["Tải xuống âm thanh", "Chọn MP3 và âm thanh được lưu vào thiết bị của bạn."]] },
-    "text": { "intro": "Lấy caption, transcript và hơn thế nữa từ bất kỳ video TikTok nào với {t}. Sao chép văn bản hoặc tải xuống dưới dạng TXT hoặc SRT.", "steps": [["Sao chép liên kết video", "Chia sẻ → Sao chép liên kết."], ["Dán & tạo", "Dán ở trên và bấm Tìm kiếm."], ["Sao chép hoặc tải xuống", "Sao chép văn bản hoặc tải xuống dưới dạng TXT / SRT có dấu thời gian."]] },
-    "device": { "intro": "{t} — hướng dẫn từng bước để tải video TikTok trên thiết bị của bạn, với nơi mỗi tệp kết thúc và cách khắc phục các sự cố phổ biến.", "steps": [["Mở TikTok", "Tìm video bạn muốn lưu."], ["Sao chép liên kết", "Bấm Chia sẻ → Sao chép liên kết."], ["Dán & tải xuống", "Dán ở trên, bấm Tìm kiếm, và lưu tệp vào thiết bị của bạn."]] },
-    "pro": { "intro": "{t} — một tiện ích dựa trên trình duyệt miễn phí. Không cần cài đặt, không cần đăng ký, hoạt động trên bất kỳ trình duyệt hiện đại nào.", "steps": [["Mở công cụ", "Không cần cài đặt — nó chạy trong trình duyệt của bạn."], ["Thêm nguồn của bạn", "Dán liên kết TikTok hoặc sử dụng các điều khiển được cung cấp."], ["Nhận kết quả", "Kết quả được tạo ngay lập tức và sẵn sàng sử dụng."]] }
+    "video": {
+      "intro": "Lưu bất kỳ video TikTok nào với {t} — chất lượng gốc, không dấu nước, trực tiếp từ máy chủ TikTok đến thiết bị của bạn.",
+      "steps": [
+        [
+          "Mở TikTok",
+          "Tìm video bạn muốn lưu trong ứng dụng hoặc trên tiktok.com."
+        ],
+        [
+          "Sao chép liên kết",
+          "Bấm Chia sẻ → Sao chép liên kết. Các liên kết ngắn vm.tiktok.com và vt.tiktok.com cũng hoạt động."
+        ],
+        [
+          "Dán & tải xuống",
+          "Dán liên kết ở trên và bấm Tìm kiếm, sau đó chọn định dạng của bạn."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Chuyển đổi TikTok sang định dạng bạn cần với {t}. Chúng tôi không mã hóa lại — chúng tôi lấy tệp gốc và phân phối nó ở định dạng mục tiêu.",
+      "steps": [
+        [
+          "Sao chép liên kết TikTok",
+          "Sử dụng Chia sẻ → Sao chép liên kết từ ứng dụng hoặc thanh địa chỉ."
+        ],
+        [
+          "Dán & chuyển đổi",
+          "Dán liên kết ở trên và bấm Tìm kiếm để phân tích bài đăng."
+        ],
+        [
+          "Tải xuống",
+          "Chọn định dạng đầu ra và tệp được gửi trực tiếp đến thiết bị của bạn."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Tải ảnh TikTok, carousel và bìa ở độ phân giải cao với {t}. Mỗi ảnh được gửi dưới dạng JPG chất lượng đầy đủ.",
+      "steps": [
+        [
+          "Tìm bài đăng",
+          "Mở ảnh, carousel hoặc slideshow bạn muốn lưu."
+        ],
+        [
+          "Sao chép liên kết",
+          "Bấm Chia sẻ → Sao chép liên kết."
+        ],
+        [
+          "Dán & tải xuống",
+          "Dán ở trên, bấm Tìm kiếm, và lưu từng ảnh riêng lẻ."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Trích xuất và lưu âm thanh TikTok với {t} — nhạc, giọng nói và âm thanh gốc được chuyển thành MP3.",
+      "steps": [
+        [
+          "Sao chép liên kết video",
+          "Chia sẻ → Sao chép liên kết trên video có âm thanh bạn muốn."
+        ],
+        [
+          "Dán & trích xuất",
+          "Dán ở trên và bấm Tìm kiếm."
+        ],
+        [
+          "Tải xuống âm thanh",
+          "Chọn MP3 và âm thanh được lưu vào thiết bị của bạn."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Lấy caption, transcript và hơn thế nữa từ bất kỳ video TikTok nào với {t}. Sao chép văn bản hoặc tải xuống dưới dạng TXT hoặc SRT.",
+      "steps": [
+        [
+          "Sao chép liên kết video",
+          "Chia sẻ → Sao chép liên kết."
+        ],
+        [
+          "Dán & tạo",
+          "Dán ở trên và bấm Tìm kiếm."
+        ],
+        [
+          "Sao chép hoặc tải xuống",
+          "Sao chép văn bản hoặc tải xuống dưới dạng TXT / SRT có dấu thời gian."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — hướng dẫn từng bước để tải video TikTok trên thiết bị của bạn, với nơi mỗi tệp kết thúc và cách khắc phục các sự cố phổ biến.",
+      "steps": [
+        [
+          "Mở TikTok",
+          "Tìm video bạn muốn lưu."
+        ],
+        [
+          "Sao chép liên kết",
+          "Bấm Chia sẻ → Sao chép liên kết."
+        ],
+        [
+          "Dán & tải xuống",
+          "Dán ở trên, bấm Tìm kiếm, và lưu tệp vào thiết bị của bạn."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — một tiện ích dựa trên trình duyệt miễn phí. Không cần cài đặt, không cần đăng ký, hoạt động trên bất kỳ trình duyệt hiện đại nào.",
+      "steps": [
+        [
+          "Mở công cụ",
+          "Không cần cài đặt — nó chạy trong trình duyệt của bạn."
+        ],
+        [
+          "Thêm nguồn của bạn",
+          "Dán liên kết TikTok hoặc sử dụng các điều khiển được cung cấp."
+        ],
+        [
+          "Nhận kết quả",
+          "Kết quả được tạo ngay lập tức và sẵn sàng sử dụng."
+        ]
+      ]
+    }
   },
   "toolFaq": [
-    ["{t} có miễn phí không?", "Có. 100% miễn phí, không cần đăng ký, không có gói đăng ký."],
-    ["Tôi cần cài đặt gì không?", "Không. Nó hoạt động trên bất kỳ trình duyệt hiện đại nào trên iPhone, Android, Windows, Mac và Linux."],
-    ["Chất lượng tôi nhận được là gì?", "Gì mà nhà sáng tạo đã tải lên — không thêm, không giảm. Chúng tôi không bao giờ nén lại hoặc độ phân giải cao hơn."],
-    ["An toàn không?", "Chúng tôi không lưu bất cứ thứ gì bạn tải xuống. Tệp được gửi trực tiếp từ TikTok đến thiết bị của bạn."]
+    [
+      "{t} có miễn phí không?",
+      "Có. 100% miễn phí, không cần đăng ký, không có gói đăng ký."
+    ],
+    [
+      "Tôi cần cài đặt gì không?",
+      "Không. Nó hoạt động trên bất kỳ trình duyệt hiện đại nào trên iPhone, Android, Windows, Mac và Linux."
+    ],
+    [
+      "Chất lượng tôi nhận được là gì?",
+      "Gì mà nhà sáng tạo đã tải lên — không thêm, không giảm. Chúng tôi không bao giờ nén lại hoặc độ phân giải cao hơn."
+    ],
+    [
+      "An toàn không?",
+      "Chúng tôi không lưu bất cứ thứ gì bạn tải xuống. Tệp được gửi trực tiếp từ TikTok đến thiết bị của bạn."
+    ]
   ],
   "blogBody": {
     "intro": "{t} — một hướng dẫn rõ ràng và thực tế. Mọi thứ bạn cần biết, không bùi bùi.",
     "sections": [
-      ["Tổng quan", "Hướng dẫn này bao gồm {t} bằng các bước đơn giản bạn có thể thực hiện trên bất kỳ thiết bị nào."],
-      ["Bước theo bước", "Bắt đầu bằng cách sao chép liên kết TikTok bạn muốn làm việc (Chia sẻ → Sao chép liên kết). Dán nó vào công cụ ở trên và bấm Tìm kiếm."],
-      ["Mẹo", "Sử dụng liên kết ứng dụng gốc khi có thể, giữ video công khai, và ghi công nhận nhà sáng tạo khi bạn chia sẻ."],
-      ["Câu hỏi thường gặp", "Nếu tải xuống không bắt đầu, hãy xác nhận video công khai và liên kết trỏ đến một bài đăng cụ thể, không phải hồ sơ."]
+      [
+        "Tổng quan",
+        "Hướng dẫn này bao gồm {t} bằng các bước đơn giản bạn có thể thực hiện trên bất kỳ thiết bị nào."
+      ],
+      [
+        "Bước theo bước",
+        "Bắt đầu bằng cách sao chép liên kết TikTok bạn muốn làm việc (Chia sẻ → Sao chép liên kết). Dán nó vào công cụ ở trên và bấm Tìm kiếm."
+      ],
+      [
+        "Mẹo",
+        "Sử dụng liên kết ứng dụng gốc khi có thể, giữ video công khai, và ghi công nhận nhà sáng tạo khi bạn chia sẻ."
+      ],
+      [
+        "Câu hỏi thường gặp",
+        "Nếu tải xuống không bắt đầu, hãy xác nhận video công khai và liên kết trỏ đến một bài đăng cụ thể, không phải hồ sơ."
+      ]
     ],
     "updated": "Cập nhật ngày 27 tháng 11, 2026",
     "by": "Bởi"
   },
   "pageBody": {
-    "howto": { "intro": "Tải video TikTok không dấu nước trong ba bước đơn giản — trên iPhone, Android và PC.", "sections": [["1. Sao chép liên kết", "Bấm Chia sẻ → Sao chép liên kết trong ứng dụng TikTok."], ["2. Dán & tìm kiếm", "Dán liên kết ở trên và bấm Tìm kiếm."], ["3. Tải xuống", "Chọn Video HD, MP3 hoặc ảnh và tệp được gửi đến thiết bị của bạn."]] },
-    "about": { "intro": "{site} là một công cụ tải TikTok miễn phí và độc lập. Chúng tôi giúp bạn lưu trữ nội dung công khai với chất lượng gốc một cách dễ dàng.", "sections": [["Sứ mệnh của chúng tôi", "Đưa cho mọi người một cách nhanh, riêng tư và miễn phí để lưu nội dung của riêng họ và video công khai với sự cho phép của nhà sáng tạo."], ["Riêng tư", "Chúng tôi không lưu bất cứ thứ gì bạn tải xuống."]] },
-    "contact": { "intro": "Có câu hỏi, phản hồi hoặc yêu cầu DMCA? Liên hệ nhóm {site}.", "sections": [["Email", "support@tiktmeta.com"], ["Thời gian phản hồi", "Chúng tôi thường phản hồi trong 1–2 ngày làm việc."]] },
-    "faq": { "intro": "Câu trả lời cho những câu hỏi phổ biến nhất về tải video TikTok không dấu nước.", "sections": [["Pháp lý không?", "Tải nội dung công khai để sử dụng cá nhân thường được chấp nhận; hãy tôn trọng bản quyền và ghi công nhận."], ["Miễn phí không?", "Có — không cần tài khoản, không cần gói đăng ký."]] },
-    "privacy-policy": { "intro": "{site} tôn trọng quyền riêng tư của bạn. Chính sách này giải thích chúng tôi thu thập và không thu thập gì.", "sections": [["Dữ liệu", "Chúng tôi không lưu video, lịch sử hoặc tìm kiếm."], ["Cookie", "Chúng tôi chỉ sử dụng cookie thiết yếu."]] },
-    "terms-of-service": { "intro": "Bằng cách sử dụng {site} bạn đồng ý với các điều khoản này.", "sections": [["Sử dụng", "Chỉ sử dụng dịch vụ cho nội dung bạn có quyền tải xuống."], ["Trách nhiệm", "Dịch vụ được cung cấp theo trạng thái hiện có."]] },
-    "dmca": { "intro": "{site} tôn trọng quyền sở hữu trí tuệ và phản hồi các thông báo DMCA hợp lệ.", "sections": [["Nộp đơn", "Gửi email support@tiktmeta.com với URL và bằng chứng quyền sở hữu."], ["Xoá", "Chúng tôi xoá các liên kết vi phạm ngay lập tức."]] },
-    "cookie-policy": { "intro": "{site} sử dụng cookie để giữ trang web hoạt động và an toàn.", "sections": [["Thiết yếu", "Cần thiết để trang web hoạt động."], ["Kiểm soát", "Bạn có thể tắt cookie trong trình duyệt của mình."]] }
+    "howto": {
+      "intro": "Tải video TikTok không dấu nước trong ba bước đơn giản — trên iPhone, Android và PC.",
+      "sections": [
+        [
+          "1. Sao chép liên kết",
+          "Bấm Chia sẻ → Sao chép liên kết trong ứng dụng TikTok."
+        ],
+        [
+          "2. Dán & tìm kiếm",
+          "Dán liên kết ở trên và bấm Tìm kiếm."
+        ],
+        [
+          "3. Tải xuống",
+          "Chọn Video HD, MP3 hoặc ảnh và tệp được gửi đến thiết bị của bạn."
+        ]
+      ]
+    },
+    "about": {
+      "intro": "{site} là một công cụ tải TikTok miễn phí và độc lập. Chúng tôi giúp bạn lưu trữ nội dung công khai với chất lượng gốc một cách dễ dàng.",
+      "sections": [
+        [
+          "Sứ mệnh của chúng tôi",
+          "Đưa cho mọi người một cách nhanh, riêng tư và miễn phí để lưu nội dung của riêng họ và video công khai với sự cho phép của nhà sáng tạo."
+        ],
+        [
+          "Riêng tư",
+          "Chúng tôi không lưu bất cứ thứ gì bạn tải xuống."
+        ]
+      ]
+    },
+    "contact": {
+      "intro": "Có câu hỏi, phản hồi hoặc yêu cầu DMCA? Liên hệ nhóm {site}.",
+      "sections": [
+        [
+          "Email",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Thời gian phản hồi",
+          "Chúng tôi thường phản hồi trong 1–2 ngày làm việc."
+        ]
+      ]
+    },
+    "faq": {
+      "intro": "Câu trả lời cho những câu hỏi phổ biến nhất về tải video TikTok không dấu nước.",
+      "sections": [
+        [
+          "Pháp lý không?",
+          "Tải nội dung công khai để sử dụng cá nhân thường được chấp nhận; hãy tôn trọng bản quyền và ghi công nhận."
+        ],
+        [
+          "Miễn phí không?",
+          "Có — không cần tài khoản, không cần gói đăng ký."
+        ]
+      ]
+    },
+    "privacy-policy": {
+      "intro": "{site} tôn trọng quyền riêng tư của bạn. Chính sách này giải thích chúng tôi thu thập và không thu thập gì.",
+      "sections": [
+        [
+          "Dữ liệu",
+          "Chúng tôi không lưu video, lịch sử hoặc tìm kiếm."
+        ],
+        [
+          "Cookie",
+          "Chúng tôi chỉ sử dụng cookie thiết yếu."
+        ]
+      ]
+    },
+    "terms-of-service": {
+      "intro": "Bằng cách sử dụng {site} bạn đồng ý với các điều khoản này.",
+      "sections": [
+        [
+          "Sử dụng",
+          "Chỉ sử dụng dịch vụ cho nội dung bạn có quyền tải xuống."
+        ],
+        [
+          "Trách nhiệm",
+          "Dịch vụ được cung cấp theo trạng thái hiện có."
+        ]
+      ]
+    },
+    "dmca": {
+      "intro": "{site} tôn trọng quyền sở hữu trí tuệ và phản hồi các thông báo DMCA hợp lệ.",
+      "sections": [
+        [
+          "Nộp đơn",
+          "Gửi email support@tiktmeta.com với URL và bằng chứng quyền sở hữu."
+        ],
+        [
+          "Xoá",
+          "Chúng tôi xoá các liên kết vi phạm ngay lập tức."
+        ]
+      ]
+    },
+    "cookie-policy": {
+      "intro": "{site} sử dụng cookie để giữ trang web hoạt động và an toàn.",
+      "sections": [
+        [
+          "Thiết yếu",
+          "Cần thiết để trang web hoạt động."
+        ],
+        [
+          "Kiểm soát",
+          "Bạn có thể tắt cookie trong trình duyệt của mình."
+        ]
+      ]
+    }
   },
   "faqPage": [
-    ["Tải video TikTok miễn phí không?", "Có. TiktMeta 100% miễn phí không cần đăng ký và không có gói đăng ký."],
-    ["Tôi cần cài đặt ứng dụng không?", "Không. Nó hoạt động trên bất kỳ trình duyệt hiện đại nào trên iPhone, Android, Windows, Mac và Linux."],
-    ["Chất lượng tôi nhận được là gì?", "Gì mà nhà sáng tạo đã tải lên — chúng tôi không bao giờ nén lại hoặc độ phân giải cao hơn."],
-    ["An toàn và riêng tư không?", "Chúng tôi không lưu bất cứ thứ gì bạn tải xuống; tệp được gửi trực tiếp từ TikTok đến thiết bị của bạn."],
-    ["Tôi có thể tải video riêng hoặc đã xóa không?", "Không. Chúng tôi chỉ truy cập nội dung TikTok phục vụ công khai."]
+    [
+      "Tải video TikTok miễn phí không?",
+      "Có. TiktMeta 100% miễn phí không cần đăng ký và không có gói đăng ký."
+    ],
+    [
+      "Tôi cần cài đặt ứng dụng không?",
+      "Không. Nó hoạt động trên bất kỳ trình duyệt hiện đại nào trên iPhone, Android, Windows, Mac và Linux."
+    ],
+    [
+      "Chất lượng tôi nhận được là gì?",
+      "Gì mà nhà sáng tạo đã tải lên — chúng tôi không bao giờ nén lại hoặc độ phân giải cao hơn."
+    ],
+    [
+      "An toàn và riêng tư không?",
+      "Chúng tôi không lưu bất cứ thứ gì bạn tải xuống; tệp được gửi trực tiếp từ TikTok đến thiết bị của bạn."
+    ],
+    [
+      "Tôi có thể tải video riêng hoặc đã xóa không?",
+      "Không. Chúng tôi chỉ truy cập nội dung TikTok phục vụ công khai."
+    ]
   ],
   "toolTitles": {
     "tiktok-video-downloader": "Tải video TikTok",
