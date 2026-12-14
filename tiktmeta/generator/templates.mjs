@@ -126,7 +126,9 @@ function footer(locale) {
           <div class="brand"><span class="brand-mark ico-wrap">${icon('download', 22, 'ico')}</span><span class="brand-name">${SITE}</span></div>
           <p class="muted">${ui.footer.tagline}</p>
           <div class="badges"><span class="badge">${icon('shield', 14, 'ico')}${ui.common.safePrivate}</span><span class="badge">${icon('user-check', 14, 'ico')}${ui.common.noReg}</span></div>
-          <p class="fineprint">${SITE} ${ui.common.independent}</p>
+          <p class="fineprint">© 2026 ${SITE}. ${esc(ui.common.rights)}</p>
+          <p class="fineprint">${esc(ui.common.freeForever)}</p>
+          <p class="fineprint">${esc(ui.common.independent.trim().startsWith(SITE) ? ui.common.independent : `${SITE} ${ui.common.independent}`)}</p>
         </div>
         <div class="footer-col"><p class="footer-label">${ui.common.quickLinks}</p>
           <a href="${pageUrl('about')}">${ui.nav.about}</a>
@@ -143,8 +145,6 @@ function footer(locale) {
         ${cols}
       </div>
       <div class="wrap footer-bottom">
-        <p class="fineprint">© 2026 ${SITE}. ${ui.common.rights}</p>
-        <p class="fineprint">${ui.common.freeForever}</p>
         <p class="fineprint">${ui.common.madeWith} ❤️ ${esc(ui.common.madeIn || 'in the Dominican Republic')}</p>
       </div>
     </footer>`;

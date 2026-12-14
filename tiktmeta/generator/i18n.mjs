@@ -57,7 +57,7 @@ export const UI = {
       safePrivate: 'Safe and Private', noReg: 'No Registration Required',
       quickLinks: 'Quick Links', legal: 'Legal', tools: 'Tools',
       rights: 'All rights reserved.', freeForever: 'Download fast. Free forever.',
-      independent: 'is an independent service and is not affiliated, sponsored by, or associated with TikTok or ByteDance Ltd.',
+      independent: 'is an independent service and is not affiliated, sponsored, or associated with TikTok or ByteDance Ltd.',
       madeWith: 'Made with', otherTools: 'More tools', otherToolsLead: 'Everything you can save from TikTok, each format with its own dedicated tool.',
       getStarted: 'Get Started', search: 'Search', paste: 'Paste a TikTok link',
       download: 'Download', open: 'Open', pasteBtn: 'Paste',

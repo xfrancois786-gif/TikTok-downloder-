@@ -290,6 +290,35 @@ for (const loc of LOCALES) {
   assert(locData.ui.metaDescription.length <= 155, `${loc} ui.metaDescription length ${locData.ui.metaDescription.length} <= 155`);
 }
 
+// --- 16. Footer left-side legal block: © / free-forever / independent disclaimer, once each ---
+console.log('\n=== 16. Footer left-side legal block ===');
+for (const loc of LOCALES) {
+  const pre = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
+  const html = readFileSync(join(ROOT, pre, 'index.html'), 'utf8');
+  const footerAbout = html.match(/<div class="footer-col footer-about">([\s\S]*?)<\/div>\s*<div class="footer-col">/)?.[1] || '';
+  assert(!!footerAbout, `${loc} footer-about (left column) present`);
+  const locData = JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8'));
+  const c = locData.ui?.common || {};
+  // © line: prefix with year + brand, ends with localized rights text (raw or escaped apostrophes tolerated)
+  assert(footerAbout.includes('© 2026 TiktMeta.'), `${loc} left column has © 2026 TiktMeta line`);
+  assert(!!c.rights && footerAbout.includes(c.rights.replace(/&/g, '&amp;')), `${loc} left column has localized rights text`);
+  assert(!!c.freeForever && footerAbout.includes(c.freeForever), `${loc} left column has localized free-forever line`);
+  assert(!!c.independent && footerAbout.includes(c.independent), `${loc} left column has localized independence disclaimer`);
+  assert(!!c.independent && (footerAbout.includes('TikTok') || c.independent.includes('تيك توك')), `${loc} left column disclaimer mentions TikTok (Latin or Arabic script)`);
+  assert(!footerAbout.includes('TikSnap'), `${loc} left column does not mention TikSnap`);
+  assert(!footerAbout.includes('TiktMeta TiktMeta'), `${loc} left column has no doubled brand prefix`);
+  // Order: © first, then free-forever, then disclaimer
+  const iCopy = footerAbout.indexOf('© 2026');
+  const iFree = footerAbout.indexOf(c.freeForever);
+  const iIndep = footerAbout.indexOf(c.independent);
+  assert(iCopy > -1 && iFree > iCopy && iIndep > iFree, `${loc} legal block order © → free-forever → disclaimer`);
+  // No duplication in footer-bottom
+  const bottom = html.match(/<div class="wrap footer-bottom">([\s\S]*?)<\/div>/)?.[1] || '';
+  assert(!bottom.includes('© 2026'), `${loc} footer-bottom has no duplicated © line`);
+  assert(!bottom.includes(c.freeForever), `${loc} footer-bottom has no duplicated free-forever line`);
+  assert(!bottom.includes(c.independent), `${loc} footer-bottom has no duplicated disclaimer`);
+}
+
 // --- Summary ---
 console.log(`\n=== RESULTS: ${passed} passed, ${failed} failed ===`);
 if (failed > 0) {
