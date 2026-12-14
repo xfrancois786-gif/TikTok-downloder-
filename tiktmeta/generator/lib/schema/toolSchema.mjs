@@ -15,7 +15,10 @@ export function buildToolJsonLd({ locale, origin, tool, breadcrumbs, faqs, featu
     url: tool.canonicalUrl,
     inLanguage: locale,
     applicationCategory: 'MultimediaApplication',
-    operatingSystem: 'Web, iOS, Android, Windows, macOS',
+    operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'],
+    browserRequirements: 'Requires JavaScript. Requires HTML5.',
+    isAccessibleForFree: true,
+    publisher: { '@id': origin + '/#organization' },
     offers: {
       '@type': 'Offer',
       price: '0',

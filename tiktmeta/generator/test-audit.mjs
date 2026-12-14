@@ -256,6 +256,10 @@ console.log('\n=== 14. SoftwareApplication schema integrity ===');
       assert(Array.isArray(apps[0].featureList) && apps[0].featureList.length > 0, `${loc} homepage SoftwareApplication has featureList`);
       assert(!!apps[0].url, `${loc} homepage SoftwareApplication has url`);
       assert(!!apps[0].inLanguage, `${loc} homepage SoftwareApplication has inLanguage`);
+      assert(Array.isArray(apps[0].operatingSystem) && apps[0].operatingSystem.includes('iOS') && apps[0].operatingSystem.includes('Windows'), `${loc} homepage SoftwareApplication operatingSystem list`);
+      assert(apps[0].browserRequirements && apps[0].browserRequirements.includes('JavaScript'), `${loc} homepage SoftwareApplication browserRequirements`);
+      assert(apps[0].isAccessibleForFree === true, `${loc} homepage SoftwareApplication isAccessibleForFree`);
+      assert(apps[0].publisher && apps[0].publisher['@id'] && apps[0].publisher['@id'].endsWith('/#organization'), `${loc} homepage SoftwareApplication publisher @id`);
       assert(!('aggregateRating' in apps[0]), `${loc} homepage SoftwareApplication has no aggregateRating`);
     }
   }

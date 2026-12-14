@@ -14,7 +14,7 @@ const ASSET_V = process.env.ASSET_V || 'v1';
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const ORG_LD = { '@context': 'https://schema.org', '@type': 'Organization', name: SITE, url: DOMAIN + '/', logo: DOMAIN + '/assets/img/logo.svg' };
+const ORG_LD = { '@context': 'https://schema.org', '@id': DOMAIN + '/#organization', '@type': 'Organization', name: SITE, url: DOMAIN + '/', logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/logo.svg', width: 64, height: 64 } };
 const WEBSITE_LD = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -246,7 +246,7 @@ export function home(locale) {
   // SoftwareApplication: only fields backed by visible page content.
   // No aggregateRating — there is no real user-rating system, and Google
   // treats fabricated ratings as structured-data spam (field is optional).
-  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: ui.hero.subtitle, featureList: (home.features || []).map((f) => f.title).filter(Boolean) };
+  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'], browserRequirements: 'Requires JavaScript. Requires HTML5.', isAccessibleForFree: true, publisher: { '@id': DOMAIN + '/#organization' }, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: ui.hero.subtitle, featureList: (home.features || []).map((f) => f.title).filter(Boolean) };
   const steps = c.catCopy.video.steps;
   const features = (home.features || [])
     .map((f) => `<div class="card feature-card"><span class="feature-ico ico-wrap">${icon(f.icon, 22, 'ico')}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`)
