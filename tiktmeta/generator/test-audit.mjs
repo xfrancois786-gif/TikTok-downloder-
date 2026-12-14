@@ -211,6 +211,33 @@ for (const loc of LOCALES) {
   assert(toolHtml.includes(locData.ui.dl.downloading), `${loc} tool page has localized DL strings`);
 }
 
+// --- 13. Language switcher: links to equivalent localized page in each locale ---
+console.log('\n=== 13. Language switcher links resolve to existing pages ===');
+function hrefToFile(href) {
+  const clean = href.replace(/\/$/, '');
+  return clean === '' ? join(ROOT, 'index.html') : join(ROOT, clean, 'index.html');
+}
+for (const loc of LOCALES) {
+  const pre = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
+  const samples = [
+    join(ROOT, pre, 'index.html'),
+    join(ROOT, pre, 'tools', localeSlug(loc, 'toolSlugs', 'hd-tiktok-downloader-watermark', 'hd-tiktok-downloader-watermark'), 'index.html'),
+    join(ROOT, pre, 'blog', localeSlug(loc, 'blogSlugs', 'how-to-download-tiktok-videos', 'how-to-download-tiktok-videos'), 'index.html'),
+    join(ROOT, pre, localeSlug(loc, 'blogSlugs', 'alternative-for-snaptik', 'alternative-for-snaptik'), 'index.html'),
+    join(ROOT, pre, localeSlug(loc, 'pageSlugs', 'terms-of-service', 'terms-of-service'), 'index.html'),
+  ];
+  for (const p of samples) {
+    if (!existsSync(p)) { assert(false, `${loc} switcher sample exists: ${p}`); continue; }
+    const html = readFileSync(p, 'utf8');
+    const links = [...html.matchAll(/<a href="([^"]*)" hreflang="([^"]*)" class="tm-lang-item/g)].map((m) => m[1]);
+    assert(links.length === 10, `${loc} ${p.split('/').slice(-3).join('/')} switcher has 10 links (found ${links.length})`);
+    for (const href of links) {
+      assert(!/\/(es|fr|pt|de|ar|hi|zh|ja|ru)\/\1\//.test(href), `${loc} switcher href has no double locale prefix: ${href}`);
+      assert(existsSync(hrefToFile(href)), `${loc} switcher href resolves: ${href}`);
+    }
+  }
+}
+
 // --- Summary ---
 console.log(`\n=== RESULTS: ${passed} passed, ${failed} failed ===`);
 if (failed > 0) {

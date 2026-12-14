@@ -219,10 +219,9 @@ function relatedPagesHtml(slug, kind, locale, ui) {
 }
 
 function shell({ title, description, locale, makeUrl, jsonLd, body, script = true, noindex = false, hreflangLocales }) {
-  const route = makeUrl(locale);
   return `${head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLocales })}
 <body>
-  ${renderHeader(locale, route)}
+  ${renderHeader(locale, makeUrl)}
   <main id="main-content" class="wrap main">
     ${body}
   </main>

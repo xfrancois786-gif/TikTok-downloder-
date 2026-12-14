@@ -45,6 +45,11 @@ export const headerJS = `(function(){
 // Render — all styling via Tailwind utility classes
 // ---------------------------------------------------------------------------
 export function renderHeader(locale, route) {
+  // `route` may be a makeUrl(locale)->path function (preferred, from shell):
+  // language links then point at the equivalent page in each locale with
+  // that locale's localized slug (e.g. /es/tools/descargar-tiktok-hd-marca
+  // -> /pt/tools/baixar-tiktok-hd-marca), not a naive prefix swap.
+  const makeUrl = typeof route === 'function' ? route : null;
   const c = getContent(locale);
   const ui = c.ui;
   const labels = c.categoryLabels;
@@ -82,7 +87,7 @@ export function renderHeader(locale, route) {
   }).join('\n        ');
 
   const langs = LOCALES.map((l) => {
-    const href = lp(l.code, '/' + (route === '/' ? '' : route.replace(/^\//, '')));
+    const href = makeUrl ? makeUrl(l.code) : lp(l.code, '/' + (route === '/' ? '' : String(route).replace(/^\//, '')));
     const isActive = l.code === locale;
     const codeLabel = l.code.toUpperCase();
     return `<a href="${href}" hreflang="${hreflangTag(l.code)}" class="tm-lang-item${isActive ? ' tm-lang-item-active' : ''}"><span class="tm-lang-code">${codeLabel}</span><span class="tm-lang-name">${esc(l.label)}</span>${isActive ? '<span class="tm-lang-check">✓</span>' : ''}</a>`;
