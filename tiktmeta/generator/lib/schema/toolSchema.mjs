@@ -1,10 +1,12 @@
 // Reusable JSON-LD schema builder for tool pages.
 // Produces SoftwareApplication, BreadcrumbList, and (when visible) FAQPage nodes
 // as an array of graph entries ready to be merged into a single @graph script tag.
-export function buildToolJsonLd({ locale, origin, tool, breadcrumbs, faqs }) {
+export function buildToolJsonLd({ locale, origin, tool, breadcrumbs, faqs, features }) {
   const graph = [];
 
-  // a) SoftwareApplication
+  // a) SoftwareApplication — only fields backed by visible page content.
+  // No aggregateRating: no real user-rating system exists, and fabricated
+  // ratings violate Google's structured-data spam policy (field is optional).
   graph.push({
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
@@ -19,6 +21,7 @@ export function buildToolJsonLd({ locale, origin, tool, breadcrumbs, faqs }) {
       price: '0',
       priceCurrency: 'USD',
     },
+    ...(Array.isArray(features) && features.length ? { featureList: features.filter(Boolean) } : {}),
   });
 
   // c) BreadcrumbList

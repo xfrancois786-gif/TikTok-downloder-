@@ -243,7 +243,10 @@ export function home(locale) {
   const ui = c.ui;
   const tools = localizedTools(locale);
   const home = c.home || {};
-  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: SITE, applicationCategory: 'MultimediaApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: ui.hero.subtitle };
+  // SoftwareApplication: only fields backed by visible page content.
+  // No aggregateRating — there is no real user-rating system, and Google
+  // treats fabricated ratings as structured-data spam (field is optional).
+  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: ui.hero.subtitle, featureList: (home.features || []).map((f) => f.title).filter(Boolean) };
   const steps = c.catCopy.video.steps;
   const features = (home.features || [])
     .map((f) => `<div class="card feature-card"><span class="feature-ico ico-wrap">${icon(f.icon, 22, 'ico')}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`)
@@ -342,6 +345,7 @@ export function toolPage(locale, tool) {
     tool: { name: h1, description: intro, canonicalUrl },
     breadcrumbs,
     faqs: faqItems,
+    features: ((c.toolPage || {}).features || []).map((f) => f.label).filter(Boolean),
   });
 
   // Optional HowTo schema for device tools (kept separate from the core three schemas).

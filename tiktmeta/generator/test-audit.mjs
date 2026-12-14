@@ -238,6 +238,29 @@ for (const loc of LOCALES) {
   }
 }
 
+// --- 14. SoftwareApplication schema: complete legitimate fields, no fabricated rating ---
+console.log('\n=== 14. SoftwareApplication schema integrity ===');
+{
+  const schemaSrc = readFileSync(join(process.cwd(), 'templates.mjs'), 'utf8') + readFileSync(join(process.cwd(), 'lib', 'schema', 'toolSchema.mjs'), 'utf8');
+  assert(!/['"]aggregateRating['"]\s*:/.test(schemaSrc), 'No aggregateRating property emitted (no fabricated ratings; field is optional)');
+  assert(!/['"]reviewRating['"]\s*:/.test(schemaSrc), 'No reviewRating property emitted (no fabricated ratings)');
+  const parseLd = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .flatMap((m) => { try { const j = JSON.parse(m[1]); return j['@graph'] || [j]; } catch { return []; } })
+    .filter((e) => e['@type'] === 'SoftwareApplication');
+  for (const loc of ['en', 'es', 'zh']) {
+    const pre = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
+    const homeHtml = readFileSync(join(ROOT, pre, 'index.html'), 'utf8');
+    const apps = parseLd(homeHtml);
+    assert(apps.length >= 1, `${loc} homepage has SoftwareApplication schema`);
+    if (apps.length) {
+      assert(Array.isArray(apps[0].featureList) && apps[0].featureList.length > 0, `${loc} homepage SoftwareApplication has featureList`);
+      assert(!!apps[0].url, `${loc} homepage SoftwareApplication has url`);
+      assert(!!apps[0].inLanguage, `${loc} homepage SoftwareApplication has inLanguage`);
+      assert(!('aggregateRating' in apps[0]), `${loc} homepage SoftwareApplication has no aggregateRating`);
+    }
+  }
+}
+
 // --- Summary ---
 console.log(`\n=== RESULTS: ${passed} passed, ${failed} failed ===`);
 if (failed > 0) {
