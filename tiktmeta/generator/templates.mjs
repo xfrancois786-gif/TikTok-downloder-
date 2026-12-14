@@ -31,15 +31,19 @@ function crumbLd(locale, trail) {
   };
 }
 
-function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
+function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLocales }) {
   const canonical = DOMAIN + makeUrl(locale);
   // Short meta description for HTML tags (Google truncates at ~155-160 chars)
   const metaDesc = description.length > 155 ? description.slice(0, 152) + '...' : description;
   let hreflangs = '';
   let xDefault = '';
   if (!noindex) {
-    hreflangs = LOCALES.map(
-      (l) => `<link rel="alternate" hreflang="${l.code}" href="${DOMAIN + makeUrl(l.code)}" />`
+    // Cluster: all locales by default; restricted pages (e.g. English-only
+    // alternative pages whose other locales are noindexed) pass hreflangLocales
+    // so we never point hreflang at noindexed URLs (Google ignores those).
+    const codes = hreflangLocales || LOCALES.map((l) => l.code);
+    hreflangs = codes.map(
+      (code) => `<link rel="alternate" hreflang="${code}" href="${DOMAIN + makeUrl(code)}" />`
     ).join('\n    ');
     xDefault = `<link rel="alternate" hreflang="x-default" href="${DOMAIN + makeUrl(DEFAULT_LOCALE)}" />`;
   }
@@ -215,9 +219,9 @@ function relatedPagesHtml(slug, kind, locale, ui) {
   return `<section class="section"><h2>${esc(title)}</h2><p class="lead">${ui.common.relatedPagesLead || 'Pages that answer the same question'}</p><div class="grid ${kind === 'tool' ? 'tool-grid' : 'post-grid'}">${items}</div></section>`;
 }
 
-function shell({ title, description, locale, makeUrl, jsonLd, body, script = true, noindex = false }) {
+function shell({ title, description, locale, makeUrl, jsonLd, body, script = true, noindex = false, hreflangLocales }) {
   const route = makeUrl(locale);
-  return `${head({ title, description, locale, makeUrl, jsonLd, noindex })}
+  return `${head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLocales })}
 <body>
   ${renderHeader(locale, route)}
   <main id="main-content" class="wrap main">
@@ -436,7 +440,7 @@ export function alternativePage(locale, alt) {
     <div class="grid tool-grid">${localizedTools(locale).slice(0, 8).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>
   <section class="section"><div class="card cta"><h2 class="mt0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: alt.noindex });
+  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: alt.noindex, hreflangLocales: [DEFAULT_LOCALE] });
 }
 
 export function blogIndex(locale) {
