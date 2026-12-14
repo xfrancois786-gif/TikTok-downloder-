@@ -186,6 +186,31 @@ for (const loc of LOCALES) {
   assert(!headSection.includes('<script src="https://cdn.tailwindcss.com"'), `${loc}: Tailwind script not in head`);
 }
 
+// --- 12. Full localization: no English body leakage on non-EN tool/blog pages ---
+console.log('\n=== 12. Full localization: no EN leakage in non-EN locales ===');
+const EN_MARKERS = ['What this downloader actually does', 'Paste and search', 'press Search', 'Related Guides', 'in the Dominican Republic', 'Skip to content', 'Toggle theme'];
+function localeSlug(loc, mapKey, key, fallback) {
+  try { return JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8'))[mapKey]?.[key] || fallback; } catch { return fallback; }
+}
+for (const loc of LOCALES) {
+  if (loc === DEFAULT_LOCALE) continue;
+  const pre = `${loc}/`;
+  const toolPath = join(ROOT, pre, 'tools', localeSlug(loc, 'toolSlugs', 'tiktok-video-downloader', 'tiktok-video-downloader'), 'index.html');
+  const blogPath = join(ROOT, pre, 'blog', localeSlug(loc, 'blogSlugs', 'how-to-download-tiktok-videos', 'how-to-download-tiktok-videos'), 'index.html');
+  for (const [label, p] of [['tool', toolPath], ['blog', blogPath]]) {
+    assert(existsSync(p), `${loc} ${label} page exists for localization check`);
+    if (!existsSync(p)) continue;
+    const html = readFileSync(p, 'utf8');
+    for (const m of EN_MARKERS) assert(!html.includes(m), `${loc} ${label} has no EN leakage: "${m}"`);
+    assert(html.includes(`<html lang="${HREFLANG_TAGS[loc]}"`), `${loc} ${label} html lang=${HREFLANG_TAGS[loc]}`);
+  }
+  // Downloader JS strings must be injected in the page's language
+  const locData = JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8'));
+  const toolHtml = existsSync(toolPath) ? readFileSync(toolPath, 'utf8') : '';
+  assert(toolHtml.includes('window.TIKTMETA_DL_STRINGS'), `${loc} tool page injects DL strings`);
+  assert(toolHtml.includes(locData.ui.dl.downloading), `${loc} tool page has localized DL strings`);
+}
+
 // --- Summary ---
 console.log(`\n=== RESULTS: ${passed} passed, ${failed} failed ===`);
 if (failed > 0) {

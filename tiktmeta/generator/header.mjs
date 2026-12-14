@@ -89,7 +89,7 @@ export function renderHeader(locale, route) {
   }).join('\n        ');
 
   // Skip-to-content link (accessibility)
-  const skipLink = `<a href="#main-content" class="skip-link">Skip to content</a>`;
+  const skipLink = `<a href="#main-content" class="skip-link">${esc(ui.common.skipToContent || 'Skip to content')}</a>`;
 
   return `<header class="tm-header">
     <div class="tm-header-inner">
@@ -106,7 +106,7 @@ export function renderHeader(locale, route) {
       <!-- Actions -->
       <div class="tm-actions">
         <!-- Theme toggle -->
-        <button type="button" class="tm-icon-btn" data-tm-theme-toggle aria-label="Toggle theme" title="Toggle theme">
+        <button type="button" class="tm-icon-btn" data-tm-theme-toggle aria-label="${esc(ui.common.toggleTheme || 'Toggle theme')}" title="${esc(ui.common.toggleTheme || 'Toggle theme')}">
           ${icon('sun', 16, 'ico')}
         </button>
 

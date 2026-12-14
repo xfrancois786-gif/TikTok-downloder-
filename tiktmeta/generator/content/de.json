@@ -46,7 +46,17 @@
       "openTool": "Öffnen",
       "relatedTools": "Ähnliche Tools",
       "relatedToolsLead": "Weitere Tools wie dieses",
-      "pasteBtn": "Einfügen"
+      "pasteBtn": "Einfügen",
+      "relatedGuides": "Ähnliche Anleitungen",
+      "relatedGuidesLead": "Mehr erfahren",
+      "relatedTool": "Ähnliches Tool",
+      "terms": "Nutzungsbedingungen",
+      "privacy": "Datenschutzrichtlinie",
+      "cookies": "Cookie-Richtlinie",
+      "madeIn": "in der Dominikanischen Republik",
+      "toggleTheme": "Design wechseln",
+      "skipToContent": "Zum Inhalt springen",
+      "useTool": "{t} für {p} verwenden."
     },
     "footer": {
       "tagline": "Der schnellste und sicherste Weg, TikTok-Videos, -Fotos und -Stories ohne Wasserzeichen herunterzuladen. 100 % kostenlos, keine Anmeldung."
@@ -60,6 +70,34 @@
       "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
       "back": "Zurück zur Startseite",
       "popular": "Beliebte Tools"
+    },
+    "dl": {
+      "downloading": "Wird heruntergeladen...",
+      "downloaded": "Heruntergeladen",
+      "copied": "Kopiert",
+      "couldNotFetch": "Dieser Link konnte nicht abgerufen werden.",
+      "fetchError": "Der Download-Dienst konnte nicht erreicht werden. Bitte erneut versuchen ({err}).",
+      "invalidLink": "Bitte einen gültigen TikTok-Link einfügen.",
+      "analyzing": "Wird analysiert...",
+      "resultReady": "Ergebnis bereit",
+      "followers": "Follower",
+      "following": "Gefolgt",
+      "videos": "Videos",
+      "likes": "Gefällt mir",
+      "comments": "Kommentare",
+      "views": "Aufrufe",
+      "openProfile": "Profil öffnen",
+      "copyCaption": "Bildunterschrift kopieren",
+      "downloadTxt": ".txt herunterladen",
+      "noCaption": "Kein Bildunterschriftentext für diesen Beitrag.",
+      "mp3Audio": "MP3-Audio",
+      "originalSound": "Originalton",
+      "photo": "Foto {n}",
+      "original": "Original",
+      "coverImage": "Coverbild",
+      "standardQuality": "Standardqualität",
+      "hdOriginal": "HD · Originalqualität",
+      "coverAlt": "Cover"
     }
   },
   "categoryLabels": {
@@ -85,7 +123,7 @@
         ],
         [
           "Einfügen & herunterladen",
-          "Füge den Link oben ein und drücke Suchen, wähle dann dein Format."
+          "Füge den Link oben ein — der Download startet automatisch. Wähle dann dein Format."
         ]
       ]
     },
@@ -119,7 +157,7 @@
         ],
         [
           "Einfügen & herunterladen",
-          "Füge oben ein, drücke Suchen und speichere jedes Bild einzeln."
+          "Füge oben ein — der Download startet automatisch. Speichere dann jedes Bild."
         ]
       ]
     },
@@ -170,7 +208,7 @@
         ],
         [
           "Einfügen & herunterladen",
-          "Füge oben ein, drücke Suchen und speichere die Datei auf deinem Gerät."
+          "Füge oben ein — der Download startet automatisch und speichert die Datei auf deinem Gerät."
         ]
       ]
     },
@@ -219,7 +257,7 @@
       ],
       [
         "Schritt für Schritt",
-        "Kopiere zuerst den TikTok-Link, mit dem du arbeiten möchtest (Teilen → Link kopieren). Füge ihn in das Tool oben ein und drücke Suchen."
+        "Kopiere zuerst den TikTok-Link, mit dem du arbeiten möchtest (Teilen → Link kopieren). Füge ihn in das Tool oben ein und der Download startet automatisch."
       ],
       [
         "Tipps",

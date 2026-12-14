@@ -46,7 +46,17 @@
       "openTool": "打开",
       "relatedTools": "相关工具",
       "relatedToolsLead": "更多此类工具",
-      "pasteBtn": "粘贴"
+      "pasteBtn": "粘贴",
+      "relatedGuides": "相关指南",
+      "relatedGuidesLead": "了解更多",
+      "relatedTool": "相关工具",
+      "terms": "服务条款",
+      "privacy": "隐私政策",
+      "cookies": "Cookie 政策",
+      "madeIn": "于多米尼加共和国",
+      "toggleTheme": "切换主题",
+      "skipToContent": "跳转到内容",
+      "useTool": "使用 {t} 处理 {p}."
     },
     "footer": {
       "tagline": "下载 TikTok 视频、照片和故事的最快、最安全方式，无水印。100% 免费，无需注册。"
@@ -60,6 +70,34 @@
       "text": "您要找的页面不存在或已移动。",
       "back": "返回首页",
       "popular": "热门工具"
+    },
+    "dl": {
+      "downloading": "下载中...",
+      "downloaded": "已下载",
+      "copied": "已复制",
+      "couldNotFetch": "无法获取此链接。",
+      "fetchError": "无法连接下载服务。请重试（{err}）。",
+      "invalidLink": "请粘贴有效的 TikTok 链接。",
+      "analyzing": "分析中...",
+      "resultReady": "结果已就绪",
+      "followers": "粉丝",
+      "following": "关注",
+      "videos": "视频",
+      "likes": "点赞",
+      "comments": "评论",
+      "views": "播放量",
+      "openProfile": "打开主页",
+      "copyCaption": "复制文案",
+      "downloadTxt": "下载 .txt",
+      "noCaption": "此帖没有文案。",
+      "mp3Audio": "MP3 音频",
+      "originalSound": "原始声音",
+      "photo": "照片 {n}",
+      "original": "原始",
+      "coverImage": "封面图",
+      "standardQuality": "标准画质",
+      "hdOriginal": "HD · 原始画质",
+      "coverAlt": "封面"
     }
   },
   "categoryLabels": {
@@ -85,7 +123,7 @@
         ],
         [
           "粘贴并下载",
-          "在上方粘贴链接并点击搜索，然后选择格式。"
+          "在上方粘贴链接——下载会自动开始，然后选择格式。"
         ]
       ]
     },
@@ -119,7 +157,7 @@
         ],
         [
           "粘贴并下载",
-          "在上方粘贴，点击搜索，逐张保存图片。"
+          "在上方粘贴——下载会自动开始，然后逐张保存图片。"
         ]
       ]
     },
@@ -170,7 +208,7 @@
         ],
         [
           "粘贴并下载",
-          "在上方粘贴，点击搜索，将文件保存到设备。"
+          "在上方粘贴——下载会自动开始并将文件保存到您的设备。"
         ]
       ]
     },
@@ -219,7 +257,7 @@
       ],
       [
         "分步操作",
-        "首先复制您想处理的 TikTok 链接（分享 → 复制链接）。粘贴到上方工具并点击搜索。"
+        "先复制您想处理的 TikTok 链接（分享 → 复制链接）。粘贴到上方工具，下载会自动开始。"
       ],
       [
         "提示",

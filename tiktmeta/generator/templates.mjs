@@ -119,10 +119,10 @@ function footer(locale) {
           <a href="${pageUrl('faq')}">${ui.nav.faq}</a>
         </div>
         <div class="footer-col"><p class="footer-label">${ui.common.legal}</p>
-          <a href="${pageUrl('terms')}" rel="nofollow">Terms of Service</a>
-          <a href="${pageUrl('privacy')}" rel="nofollow">Privacy Policy</a>
+          <a href="${pageUrl('terms')}" rel="nofollow">${esc(ui.common.terms || 'Terms of Service')}</a>
+          <a href="${pageUrl('privacy')}" rel="nofollow">${esc(ui.common.privacy || 'Privacy Policy')}</a>
           <a href="${pageUrl('dmca')}" rel="nofollow">DMCA</a>
-          <a href="${pageUrl('cookies')}" rel="nofollow">Cookie Policy</a>
+          <a href="${pageUrl('cookies')}" rel="nofollow">${esc(ui.common.cookies || 'Cookie Policy')}</a>
         </div>
         <div class="footer-col"><p class="footer-label">${ui.common.alternatives || 'Alternatives'}</p>${localizedBlog(locale).filter((b) => ROOT_LEVEL_BLOG_SLUGS.includes(b.slug)).map((b) => `<a href="${lp(locale, '/' + b.urlSlug)}">${esc(b.title)}</a>`).join('')}</div>
         ${cols}
@@ -130,7 +130,7 @@ function footer(locale) {
       <div class="wrap footer-bottom">
         <p class="fineprint">© 2026 ${SITE}. ${ui.common.rights}</p>
         <p class="fineprint">${ui.common.freeForever}</p>
-        <p class="fineprint">${ui.common.madeWith} ❤️ in the Dominican Republic</p>
+        <p class="fineprint">${ui.common.madeWith} ❤️ ${esc(ui.common.madeIn || 'in the Dominican Republic')}</p>
       </div>
     </footer>`;
 }
@@ -228,7 +228,7 @@ function shell({ title, description, locale, makeUrl, jsonLd, body, script = tru
   </main>
   ${footer(locale)}
   <script>${headerJS}</script>
-  <script>window.TIKTMETA_API="https://tiktmeta-api.xfrancois786.workers.dev";</script>
+  <script>window.TIKTMETA_API="https://tiktmeta-api.xfrancois786.workers.dev";window.TIKTMETA_DL_STRINGS=${JSON.stringify(getContent(locale).ui.dl || {}).replace(/</g, '\\u003c')};</script>
   <script src="/assets/js/main.js?v=${ASSET_V}" defer></script>
   ${script ? '<script src="/assets/js/downloader.js?v=' + ASSET_V + '" defer></script>' : ''}
   <script>
@@ -305,7 +305,7 @@ export function toolsIndex(locale) {
     return `<section class="section" id="${cat}"><h2>${icon(CATEGORY_ICON[cat], 22, 'ico')} ${c.categoryLabels[cat]}</h2>
     <div class="grid tool-grid">${catTools.map((t) => {
       const item = (c.tools && c.tools[t.slug]) || null;
-      const desc = item?.intro || `${t.title} — download TikTok ${t.category} content easily and for free.`;
+      const desc = item?.intro || fill(c.catCopy[cat]?.intro || '', { t: t.title });
       return `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><p class="tool-desc">${esc(desc)}</p><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`;
     }).join('')}</div></section>`;
   }).join('\n  ')}`;
@@ -474,7 +474,7 @@ export function blogPost(locale, post) {
     ? `<p class="contextual-link"><strong>${ui.common.tryTool || 'Try it:'}</strong> <a href="${primaryToolUrl}">${esc(primaryTool.title)}</a> — ${ui.common.downloadTiktok || 'download TikTok videos without watermark'}.</p>`
     : '';
   const ctaBox = primaryTool
-    ? `<section class="section"><div class="card cta-callout"><h2>${ui.common.relatedTool || 'Related Tool'}</h2><p>${esc(primaryTool.intro || `Use ${primaryTool.title} for ${post.title.toLowerCase()}.`)}</p><p><a class="dl-btn" href="${primaryToolUrl}">${ui.common.openTool || 'Open ' + primaryTool.title}</a></p></div></section>`
+    ? `<section class="section"><div class="card cta-callout"><h2>${ui.common.relatedTool || 'Related Tool'}</h2><p>${esc(fill(ui.common.useTool || 'Use {t} for {p}.', { t: primaryTool.title, p: post.title }))}</p><p><a class="dl-btn" href="${primaryToolUrl}">${ui.common.openTool || 'Open ' + primaryTool.title}</a></p></div></section>`
     : '';
   const ld = [
     crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.blog, route: '/blog' }, { name: post.title, route: `/blog/${post.urlSlug}` }]),
@@ -503,7 +503,7 @@ export function blogPost(locale, post) {
 export function infoPage(locale, page) {
   const c = getContent(locale);
   const ui = c.ui;
-  const navMap = { howto: ui.nav.howto, about: ui.nav.about, contact: ui.nav.contact, faq: ui.nav.faq };
+  const navMap = { howto: ui.nav.howto, about: ui.nav.about, contact: ui.nav.contact, faq: ui.nav.faq, terms: ui.common.terms, privacy: ui.common.privacy, cookies: ui.common.cookies, dmca: 'DMCA' };
   const bodyKeyMap = { privacy: 'privacy-policy', terms: 'terms-of-service', cookies: 'cookie-policy' };
   const b = c.pageBody[bodyKeyMap[page.key] || page.key] || { intro: '', sections: [] };
   const intro = fill(b.intro, { site: SITE });

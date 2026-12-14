@@ -205,6 +205,8 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
   var input=document.getElementById('url');
   var result=document.getElementById('result');
   var API=(window.TIKTMETA_API||'')+'/api/post-detail';
+  var S=window.TIKTMETA_DL_STRINGS||{};
+  function tr(k,d){ return S[k]||d; }
   var TIKTOK=/(https?:\\/\\/(?:vm|vt|www|m)?\\.?tiktok\\.com\\/[^\\s]+|https?:\\/\\/[^\\s]*tiktok\\.com\\/[^\\s]+)/i;
   function findUrl(text){ if(!text)return null; var m=String(text).match(TIKTOK); return m?m[0]:null; }
   function isTikTok(u){ try{var h=new URL(u).hostname;return /(^|\\.)tiktok\\.com$/i.test(h);}catch(e){return false;} }
@@ -229,7 +231,7 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
     var old=btn.innerHTML;
     var bar=btn.querySelector('.dl-bar'); var fill=btn.querySelector('.dl-fill'); var txt=btn.querySelector('.dl-label');
     btn.disabled=true; btn.classList.add('is-loading');
-    if(txt)txt.textContent='Downloading...';
+    if(txt)txt.textContent=tr('downloading','Downloading...');
     function reset(){ btn.disabled=false; btn.classList.remove('is-loading'); btn.innerHTML=old; }
     function attempt(i){
       if(i>=list.length){ reset(); window.open(list[0],'_blank','noopener'); return; }
@@ -249,7 +251,7 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
       function done(blob){
         saveBlob(blob,fileName(list[i],label));
         if(fill){ fill.style.width='100%'; }
-        if(txt)txt.textContent='Downloaded';
+        if(txt)txt.textContent=tr('downloaded','Downloaded');
         setTimeout(reset,1600);
       }
     }
@@ -261,12 +263,12 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
   function wireOpts(model){
     if(result){ result.querySelectorAll('button.dl-opt').forEach(function(b){ b.addEventListener('click',function(){ var m=model[+b.getAttribute('data-i')]; if(m.copy){ copyText(m.copy,b); return; } download(m.cands,m.label,b); }); }); result.querySelectorAll('img').forEach(function(im){ im.addEventListener('error',function(){ im.style.visibility='hidden'; }); }); }
   }
-  function copyText(t,btn){ var old=btn.innerHTML; function done(){ btn.innerHTML='<span class="dl-ico">'+DL_ICON+'</span><span class="dl-label">Copied</span>'; setTimeout(function(){ btn.innerHTML=old; },1500); } if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done,done); } else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} ta.remove(); done(); } }
+  function copyText(t,btn){ var old=btn.innerHTML; function done(){ btn.innerHTML='<span class="dl-ico">'+DL_ICON+'</span><span class="dl-label">'+esc(tr('copied','Copied'))+'</span>'; setTimeout(function(){ btn.innerHTML=old; },1500); } if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done,done); } else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} ta.remove(); done(); } }
   function authorBlock(d){ var author=(d.author&&d.author.unique_id)||''; var nick=(d.author&&d.author.nickname)||author; var avatar=(d.author&&d.author.avatar)||''; if(!(nick||avatar))return ''; return '<div class="dl-author">'+(avatar?'<img class="dl-avatar" src="'+esc(avatar)+'" alt="" referrerpolicy="no-referrer">':'')+'<span><strong>'+esc(nick||author)+'</strong>'+(author?'<small>@'+esc(author)+'</small>':'')+'</span></div>'; }
   function render(d,kind){
     kind=kind||'video';
-    if(d&&d.ok===false){ show('<p>'+esc(d.error||'Could not fetch this link.')+'</p>'); return; }
-    var card='<div class="dl-card"><div class="dl-head">Result ready</div>';
+    if(d&&d.ok===false){ show('<p>'+esc(tr('couldNotFetch','Could not fetch this link.'))+'</p>'); return; }
+    var card='<div class="dl-card"><div class="dl-head">'+esc(tr('resultReady','Result ready'))+'</div>';
     var model=[];
 
     if(kind==='user'){
@@ -274,50 +276,50 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
       card+='<div class="dl-top">';
       if(av)card+='<img class="dl-cover dl-avatar-lg" src="'+esc(av)+'" alt="" referrerpolicy="no-referrer">';
       card+='<div class="dl-info"><div class="dl-author"><span><strong>'+esc(nick||uid)+'</strong>'+(uid?'<small>@'+esc(uid)+'</small>':'')+'</span></div>';
-      var sc=[]; if(st.followerCount!=null)sc.push(fmtCount(st.followerCount)+' followers'); if(st.followingCount!=null)sc.push(fmtCount(st.followingCount)+' following'); if(st.videoCount!=null)sc.push(fmtCount(st.videoCount)+' videos'); if(st.heartCount!=null)sc.push(fmtCount(st.heartCount)+' likes');
+      var sc=[]; if(st.followerCount!=null)sc.push(fmtCount(st.followerCount)+' '+tr('followers','followers')); if(st.followingCount!=null)sc.push(fmtCount(st.followingCount)+' '+tr('following','following')); if(st.videoCount!=null)sc.push(fmtCount(st.videoCount)+' '+tr('videos','videos')); if(st.heartCount!=null)sc.push(fmtCount(st.heartCount)+' '+tr('likes','likes'));
       if(sc.length)card+='<div class="dl-stats">'+esc(sc.join(' \\u00b7 '))+'</div>';
       card+='</div></div>';
-      if(uid){ card+='<div class="dl-opts"><a class="dl-opt" href="https://www.tiktok.com/@'+encodeURIComponent(uid)+'" target="_blank" rel="noopener"><span class="dl-ico">'+DL_ICON+'</span><span class="dl-label">Open profile<small>\\u00b7 @'+esc(uid)+'</small></span></a></div>'; }
+      if(uid){ card+='<div class="dl-opts"><a class="dl-opt" href="https://www.tiktok.com/@'+encodeURIComponent(uid)+'" target="_blank" rel="noopener"><span class="dl-ico">'+DL_ICON+'</span><span class="dl-label">'+esc(tr('openProfile','Open profile'))+'<small>\\u00b7 @'+esc(uid)+'</small></span></a></div>'; }
       card+='</div>'; show(card); wireOpts(model); return;
     }
 
     if(kind==='caption'){
       var t=d.title||''; card+='<div class="dl-info">';
       card+=authorBlock(d);
-      if(t){ card+='<p class="dl-cap dl-cap-lg">'+esc(t)+'</p>'; model.push({label:'Copy caption',copy:t}); model.push({label:'Download .txt',cands:[],txt:t}); }
-      else { card+='<p class="dl-cap">No caption text for this post.</p>'; }
+      if(t){ card+='<p class="dl-cap dl-cap-lg">'+esc(t)+'</p>'; model.push({label:tr('copyCaption','Copy caption'),copy:t}); model.push({label:tr('downloadTxt','Download .txt'),cands:[],txt:t}); }
+      else { card+='<p class="dl-cap">'+esc(tr('noCaption','No caption text for this post.'))+'</p>'; }
       card+='</div>';
       if(model.length){ card+='<div class="dl-opts">'+model.map(function(b,i){ if(b.txt){ return '<button type="button" class="dl-opt" data-i="'+i+'"><span class="dl-ico">'+DL_ICON+'</span><span class="dl-label">'+esc(b.label)+'</span></button>'; } return optBtn(b,i); }).join('')+'</div>'; }
       card+='</div>'; show(card);
-      if(result){ result.querySelectorAll('button.dl-opt').forEach(function(b){ var i=+b.getAttribute('data-i'); b.addEventListener('click',function(){ var m=model[i]; if(m.copy){copyText(m.copy,b);return;} if(m.txt){ saveBlob(new Blob([m.txt],{type:'text/plain'}),'tiktmeta-caption-'+Date.now()+'.txt'); var old=b.innerHTML; b.innerHTML='<span class="dl-ico">'+DL_ICON+'</span><span class="dl-label">Downloaded</span>'; setTimeout(function(){b.innerHTML=old;},1500); } }); }); }
+      if(result){ result.querySelectorAll('button.dl-opt').forEach(function(b){ var i=+b.getAttribute('data-i'); b.addEventListener('click',function(){ var m=model[i]; if(m.copy){copyText(m.copy,b);return;} if(m.txt){ saveBlob(new Blob([m.txt],{type:'text/plain'}),'tiktmeta-caption-'+Date.now()+'.txt'); var old=b.innerHTML; b.innerHTML='<span class="dl-ico">'+DL_ICON+'</span><span class="dl-label">'+esc(tr('downloaded','Downloaded'))+'</span>'; setTimeout(function(){b.innerHTML=old;},1500); } }); }); }
       return;
     }
 
     var cover=d.cover||d.origin_cover||d.ai_dynamic_cover||'';
     var title=d.title||'';
     var stats=''; var parts=[];
-    if(d.play_count!=null)parts.push(fmtCount(d.play_count)+' views');
-    if(d.digg_count!=null)parts.push(fmtCount(d.digg_count)+' likes');
-    if(d.comment_count!=null)parts.push(fmtCount(d.comment_count)+' comments');
+    if(d.play_count!=null)parts.push(fmtCount(d.play_count)+' '+tr('views','views'));
+    if(d.digg_count!=null)parts.push(fmtCount(d.digg_count)+' '+tr('likes','likes'));
+    if(d.comment_count!=null)parts.push(fmtCount(d.comment_count)+' '+tr('comments','comments'));
     if(parts.length)stats='<div class="dl-stats">'+esc(parts.join(' \\u00b7 '))+'</div>';
     card+='<div class="dl-top">';
-    if(cover)card+='<img class="dl-cover" src="'+esc(cover)+'" alt="'+esc(title||'cover')+'" loading="lazy" referrerpolicy="no-referrer">';
+    if(cover)card+='<img class="dl-cover" src="'+esc(cover)+'" alt="'+esc(title||tr('coverAlt','cover'))+'" loading="lazy" referrerpolicy="no-referrer">';
     card+='<div class="dl-info">';
     card+=authorBlock(d);
     if(title)card+='<p class="dl-cap">'+esc(title)+'</p>';
     card+=stats+'</div></div>';
 
     if(kind==='audio'){
-      if(d.music)model.push({label:'MP3 audio',note:'Original sound',cands:[d.music]});
+      if(d.music)model.push({label:tr('mp3Audio','MP3 audio'),note:tr('originalSound','Original sound'),cands:[d.music]});
     } else if(kind==='photo'){
       var imgs=(d.images&&d.images.length)?d.images:[cover].filter(Boolean);
-      imgs.forEach(function(u,i){ model.push({label:'Photo '+(i+1),note:'Original',cands:[u]}); });
+      imgs.forEach(function(u,i){ model.push({label:tr('photo','Photo {n}').replace('{n}',i+1),note:tr('original','Original'),cands:[u]}); });
     } else if(kind==='cover'){
-      if(cover)model.push({label:'Cover image',note:'Original',cands:[cover]});
+      if(cover)model.push({label:tr('coverImage','Cover image'),note:tr('original','Original'),cands:[cover]});
     } else {
-      model.push({label:'Standard quality',note:d.size?fmtSize(d.size):'',cands:[d.play]});
-      model.push({label:'HD \\u00b7 Original quality',note:d.hd_size?fmtSize(d.hd_size):'',cands:[d.hdplay,d.play]});
-      if(d.music)model.push({label:'MP3 audio',note:'',cands:[d.music]});
+      model.push({label:tr('standardQuality','Standard quality'),note:d.size?fmtSize(d.size):'',cands:[d.play]});
+      model.push({label:tr('hdOriginal','HD · Original quality'),note:d.hd_size?fmtSize(d.hd_size):'',cands:[d.hdplay,d.play]});
+      if(d.music)model.push({label:tr('mp3Audio','MP3 audio'),note:'',cands:[d.music]});
     }
     card+='<div class="dl-opts">'+model.map(optBtn).join('')+'</div>';
     card+='</div>';
@@ -331,13 +333,13 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
   }
   function analyze(){
     var url=(input.value||'').trim(); if(!url){return;}
-    var found=findUrl(url)||url; if(!isTikTok(found)){show('<p>Please paste a valid TikTok link.</p>');return;}
+    var found=findUrl(url)||url; if(!isTikTok(found)){show('<p>'+esc(tr('invalidLink','Please paste a valid TikTok link.'))+'</p>');return;}
     var kind=(form.getAttribute('data-kind')||'video');
-    input.value=found; if(busy)return; busy=true; show('<p>Analyzing...</p>');
+    input.value=found; if(busy)return; busy=true; show('<p>'+esc(tr('analyzing','Analyzing...'))+'</p>');
     fetch((window.TIKTMETA_API||'')+apiFor(kind),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url:found})})
       .then(function(r){ return r.json().then(function(d){ return {status:r.status,body:d}; }); })
-      .then(function(res){ if(res.status>=400&&res.body&&res.body.ok===false){ show('<p>'+esc(res.body.error||('HTTP '+res.status))+'</p>'); return; } render(res.body,kind); })
-      .catch(function(err){ show('<p>Could not reach the download service. Please try again ('+esc(err.message)+').</p>'); })
+      .then(function(res){ if(res.status>=400&&res.body&&res.body.ok===false){ show('<p>'+esc(tr('couldNotFetch','Could not fetch this link.'))+'</p>'); return; } render(res.body,kind); })
+      .catch(function(err){ show('<p>'+esc(tr('fetchError','Could not reach the download service. Please try again ({err}).').replace('{err}',err.message))+'</p>'); })
       .finally(function(){ busy=false; });
   }
   form.addEventListener('submit',function(e){ e.preventDefault(); analyze(); });

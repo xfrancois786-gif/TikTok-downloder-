@@ -56,10 +56,15 @@ function loadItemsForLocale(locale) {
 
 export function getContent(locale) {
   if (locale === 'en') return deepMerge(BASE, ITEMS_EN);
-  // Merge order: BASE (en.json) -> ITEMS_EN (English rich content fallback)
-  // -> load(locale) (localized UI/titles/slugs) -> localeItems (locale rich content if any).
+  // Merge order: BASE (en.json generic) -> load(locale) (localized UI/
+  // titles/slugs/generic copy) -> localeItems (locale rich content if any).
+  // English per-item rich content (ITEMS_EN) is deliberately NOT merged for
+  // non-English locales: it previously leaked English body text into
+  // localized tool/blog pages. Non-English tool/blog pages render from the
+  // fully localized generic copy (catCopy/toolFaq/blogBody in <locale>.json);
+  // pages with localeItems (e.g. the alternative pages) use those instead.
   const localeItems = loadItemsForLocale(locale);
-  return deepMerge(deepMerge(deepMerge(BASE, ITEMS_EN), load(locale)), localeItems);
+  return deepMerge(deepMerge(BASE, load(locale)), localeItems);
 }
 
 export function localizedTools(locale) {

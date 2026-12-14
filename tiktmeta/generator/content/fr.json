@@ -46,7 +46,17 @@
       "openTool": "Ouvrir",
       "relatedTools": "Outils connexes",
       "relatedToolsLead": "Plus doutils comme celui-ci",
-      "pasteBtn": "Coller"
+      "pasteBtn": "Coller",
+      "relatedGuides": "Guides associés",
+      "relatedGuidesLead": "En savoir plus",
+      "relatedTool": "Outil associé",
+      "terms": "Conditions d’utilisation",
+      "privacy": "Politique de confidentialité",
+      "cookies": "Politique relative aux cookies",
+      "madeIn": "en République dominicaine",
+      "toggleTheme": "Basculer le thème",
+      "skipToContent": "Aller au contenu",
+      "useTool": "Utilisez {t} pour {p}."
     },
     "footer": {
       "tagline": "Le moyen le plus rapide et le plus sûr de télécharger des vidéos, photos et stories TikTok sans filigrane. 100 % gratuit, sans inscription."
@@ -60,6 +70,34 @@
       "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
       "back": "Retour à l'accueil",
       "popular": "Outils populaires"
+    },
+    "dl": {
+      "downloading": "Téléchargement...",
+      "downloaded": "Téléchargé",
+      "copied": "Copié",
+      "couldNotFetch": "Impossible de récupérer ce lien.",
+      "fetchError": "Impossible de joindre le service de téléchargement. Réessayez ({err}).",
+      "invalidLink": "Veuillez coller un lien TikTok valide.",
+      "analyzing": "Analyse...",
+      "resultReady": "Résultat prêt",
+      "followers": "abonnés",
+      "following": "abonnements",
+      "videos": "vidéos",
+      "likes": "j’aime",
+      "comments": "commentaires",
+      "views": "vues",
+      "openProfile": "Ouvrir le profil",
+      "copyCaption": "Copier la légende",
+      "downloadTxt": "Télécharger .txt",
+      "noCaption": "Aucun texte de légende pour cette publication.",
+      "mp3Audio": "Audio MP3",
+      "originalSound": "Son original",
+      "photo": "Photo {n}",
+      "original": "Original",
+      "coverImage": "Image de couverture",
+      "standardQuality": "Qualité standard",
+      "hdOriginal": "HD · Qualité originale",
+      "coverAlt": "couverture"
     }
   },
   "categoryLabels": {
@@ -85,7 +123,7 @@
         ],
         [
           "Coller et télécharger",
-          "Collez le lien ci-dessus et appuyez sur Rechercher, puis choisissez votre format."
+          "Collez le lien ci-dessus : le téléchargement démarre automatiquement, puis choisissez votre format."
         ]
       ]
     },
@@ -119,7 +157,7 @@
         ],
         [
           "Coller et télécharger",
-          "Collez ci-dessus, appuyez sur Rechercher, et enregistrez chaque image individuellement."
+          "Collez ci-dessus : le téléchargement démarre automatiquement, puis enregistrez chaque image."
         ]
       ]
     },
@@ -170,7 +208,7 @@
         ],
         [
           "Coller et télécharger",
-          "Collez ci-dessus, appuyez sur Rechercher, et enregistrez le fichier sur votre appareil."
+          "Collez ci-dessus : le téléchargement démarre automatiquement et enregistre le fichier sur votre appareil."
         ]
       ]
     },
@@ -219,7 +257,7 @@
       ],
       [
         "Pas à pas",
-        "Commencez par copier le lien TikTok que vous souhaitez traiter (Partager → Copier le lien). Collez-le dans l'outil ci-dessus et appuyez sur Rechercher."
+        "Commencez par copier le lien TikTok que vous souhaitez traiter (Partager → Copier le lien). Collez-le dans l'outil ci-dessus et le téléchargement démarrera automatiquement."
       ],
       [
         "Conseils",

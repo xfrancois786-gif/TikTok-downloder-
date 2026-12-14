@@ -46,7 +46,17 @@
       "openTool": "Open",
       "relatedTools": "Related Tools",
       "relatedToolsLead": "More tools like this one",
-      "pasteBtn": "Paste"
+      "pasteBtn": "Paste",
+      "relatedGuides": "Related Guides",
+      "relatedGuidesLead": "Learn more",
+      "relatedTool": "Related Tool",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "cookies": "Cookie Policy",
+      "madeIn": "in the Dominican Republic",
+      "toggleTheme": "Toggle theme",
+      "skipToContent": "Skip to content",
+      "useTool": "Use {t} for {p}."
     },
     "footer": {
       "tagline": "The fastest and safest way to download TikTok videos, photos and stories without watermark. 100% free, no sign-up."
@@ -60,6 +70,34 @@
       "text": "The page you’re looking for doesn’t exist or has moved.",
       "back": "Back to home",
       "popular": "Popular tools"
+    },
+    "dl": {
+      "downloading": "Downloading...",
+      "downloaded": "Downloaded",
+      "copied": "Copied",
+      "couldNotFetch": "Could not fetch this link.",
+      "fetchError": "Could not reach the download service. Please try again ({err}).",
+      "invalidLink": "Please paste a valid TikTok link.",
+      "analyzing": "Analyzing...",
+      "resultReady": "Result ready",
+      "followers": "followers",
+      "following": "following",
+      "videos": "videos",
+      "likes": "likes",
+      "comments": "comments",
+      "views": "views",
+      "openProfile": "Open profile",
+      "copyCaption": "Copy caption",
+      "downloadTxt": "Download .txt",
+      "noCaption": "No caption text for this post.",
+      "mp3Audio": "MP3 audio",
+      "originalSound": "Original sound",
+      "photo": "Photo {n}",
+      "original": "Original",
+      "coverImage": "Cover image",
+      "standardQuality": "Standard quality",
+      "hdOriginal": "HD · Original quality",
+      "coverAlt": "cover"
     }
   },
   "categoryLabels": {
@@ -85,7 +123,7 @@
         ],
         [
           "Paste & download",
-          "Paste the link above and press Search, then choose your format."
+          "Paste the link above — downloading starts automatically, then choose your format."
         ]
       ]
     },
@@ -119,7 +157,7 @@
         ],
         [
           "Paste & download",
-          "Paste above, press Search, and save each image individually."
+          "Paste above — downloading starts automatically, then save each image."
         ]
       ]
     },
@@ -170,7 +208,7 @@
         ],
         [
           "Paste & download",
-          "Paste above, press Search, and save the file to your device."
+          "Paste above — downloading starts automatically and saves the file to your device."
         ]
       ]
     },
@@ -219,7 +257,7 @@
       ],
       [
         "Step by step",
-        "Start by copying the TikTok link you want to work with (Share → Copy link). Paste it into the tool above and press Search."
+        "Start by copying the TikTok link you want to work with (Share → Copy link). Paste it into the tool above and the download starts automatically."
       ],
       [
         "Tips",
