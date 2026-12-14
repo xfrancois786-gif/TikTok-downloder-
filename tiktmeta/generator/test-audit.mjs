@@ -319,17 +319,21 @@ for (const loc of LOCALES) {
   assert(!bottom.includes(c.independent), `${loc} footer-bottom has no duplicated disclaimer`);
 }
 
-// --- 17. Footer right side: Made with + social row under it (≥5 platforms configured) ---
+// --- 17. Footer right side: Made with + social row under it (≥5 platforms; placeholders until real URLs pasted) ---
 console.log('\n=== 17. Footer right-side social block ===');
 {
   const tpl = readFileSync(join(process.cwd(), 'templates.mjs'), 'utf8');
   const socialBlock = tpl.match(/const SOCIALS = \[([\s\S]*?)\n\];/)?.[1] || '';
   const platforms = [...socialBlock.matchAll(/name: '([^']+)'/g)].map((m) => m[1]);
   const configuredUrls = [...socialBlock.matchAll(/url: '(https:[^']*)'/g)].map((m) => m[1]);
+  // Placeholder mode (owner will paste real URLs later): render all platforms
+  // with href="#" + data-social-placeholder. Once ≥5 https URLs are configured,
+  // only real links render. Tests assert whichever mode is active.
+  const placeholderMode = configuredUrls.length < 5;
   assert(platforms.length >= 5, `SOCIALS config has at least 5 platforms (found ${platforms.length}: ${platforms.join(', ')})`);
   assert(new Set(platforms).size === platforms.length, 'SOCIALS platforms are unique');
   assert(!configuredUrls.some((u) => /tiksnap|leon4rdo|0xleon4rdo/i.test(u)), 'SOCIALS never links to TikSnap.es accounts');
-  assert(!socialBlock.includes("url: '#'") && !socialBlock.includes('url: "#"'), 'SOCIALS has no placeholder # URLs');
+  assert(tpl.includes('data-social-placeholder'), 'Placeholder social links are explicitly marked (data-social-placeholder)');
   for (const loc of LOCALES) {
     const pre = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
     const html = readFileSync(join(ROOT, pre, 'index.html'), 'utf8');
@@ -340,18 +344,31 @@ console.log('\n=== 17. Footer right-side social block ===');
     assert(!!c.madeWith && bottomRight.includes(c.madeWith), `${loc} right side shows localized Made with line`);
     assert(!!c.madeIn && bottomRight.includes(c.madeIn), `${loc} right side shows localized made-in place`);
     const socialAnchors = [...bottomRight.matchAll(/<a class="social-link" href="([^"]+)"([^>]*)>/g)];
-    assert(socialAnchors.length === configuredUrls.length, `${loc} renders exactly the configured social links (${socialAnchors.length} rendered / ${configuredUrls.length} configured)`);
+    const expectedCount = placeholderMode ? platforms.length : configuredUrls.length;
+    assert(socialAnchors.length === expectedCount, `${loc} renders ${expectedCount} social icons (${socialAnchors.length} rendered, placeholderMode=${placeholderMode})`);
+    assert(socialAnchors.length >= 5, `${loc} shows at least 5 social icons`);
+    // Social row sits under the Made with line inside the right-side block
+    assert(bottomRight.indexOf('social-links') > bottomRight.indexOf(c.madeWith), `${loc} social row is under Made with line`);
+    assert(bottomRight.indexOf('social-links') > -1, `${loc} social-links row present on right side`);
+    for (const pname of platforms) {
+      assert(bottomRight.includes(`aria-label="TiktMeta ${pname}"`), `${loc} has social icon for ${pname}`);
+    }
     for (const [, href, attrs] of socialAnchors) {
-      assert(/^https:\/\//.test(href), `${loc} social link is https (${href})`);
-      assert(attrs.includes('target="_blank"') && attrs.includes('rel="noopener"'), `${loc} social link ${href} target=_blank rel=noopener`);
       assert(/aria-label="TiktMeta [^"]+"/.test(attrs), `${loc} social link has TiktMeta aria-label`);
+      if (href === '#') {
+        assert(placeholderMode, `${loc} placeholder # link only in placeholder mode`);
+        assert(attrs.includes('data-social-placeholder="true"'), `${loc} placeholder link marked data-social-placeholder`);
+        assert(!attrs.includes('target="_blank"'), `${loc} placeholder link has no target=_blank`);
+      } else {
+        assert(/^https:\/\//.test(href), `${loc} social link is https (${href})`);
+        assert(configuredUrls.includes(href), `${loc} social href is a configured URL (${href})`);
+        assert(attrs.includes('target="_blank"') && attrs.includes('rel="noopener"'), `${loc} social link ${href} target=_blank rel=noopener`);
+        assert(!attrs.includes('data-social-placeholder'), `${loc} real social link is not marked placeholder`);
+      }
     }
-    if (configuredUrls.length >= 5) {
-      assert(socialAnchors.length >= 5, `${loc} shows at least 5 social icons once URLs are configured`);
-      // Social row sits under the Made with line inside the right-side block
-      assert(bottomRight.indexOf('social-links') > bottomRight.indexOf(c.madeWith), `${loc} social row is under Made with line`);
+    if (!placeholderMode) {
+      assert(!bottomRight.includes('href="#"'), `${loc} right side has no # placeholders once ≥5 real URLs configured`);
     }
-    assert(!bottomRight.includes('href="#"'), `${loc} right side has no dead # links`);
     assert(!/tiksnap|leon4rdo|0xleon4rdo/i.test(bottomRight), `${loc} right side does not link TikSnap.es accounts`);
   }
 }
