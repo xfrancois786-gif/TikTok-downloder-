@@ -7,7 +7,7 @@ import { getContent, localizedPages } from './content.mjs';
 import { icon } from './icons.mjs';
 
 const SITE = 'TikNoWatermark.app';
-const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiknowatermark.app').replace(/\/$/, '');
+const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.xfrancois786.workers.dev').replace(/\/$/, '');
 
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
