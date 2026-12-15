@@ -23,7 +23,7 @@ function orgLd(locale) {
     '@type': 'Organization',
     name: SITE,
     url: DOMAIN + '/',
-    logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/logo.png', width: 1536, height: 512 },
+    logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/logo.png', width: 1024, height: 1024 },
     description: ui.footer?.tagline || '',
     knowsAbout: ui.orgKnowsAbout || ['TikTok', 'Video downloading', 'Video and audio formats', 'Copyright for creators'],
     contactPoint: { '@type': 'ContactPoint', contactType: 'Customer Support', availableLanguage: SITE_LANGUAGES },
@@ -104,8 +104,8 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   <meta property="og:url" content="${canonical}" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="${DOMAIN}/assets/img/og-image.png" />
-  <meta property="og:image:width" content="1536" />
-  <meta property="og:image:height" content="512" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(metaDesc)}" />
