@@ -95,7 +95,9 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:40px 20px}
 .footer-col .footer-label{margin:0 0 12px;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 .footer-col a{display:block;color:var(--muted);font-size:14px;padding:3px 0}
-.footer-about .brand{margin-bottom:10px}
+.footer-about .brand{margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.brand-mark{height:28px;width:auto;display:block}
+.tm-logo{height:20px;width:auto;display:block}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 .badge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--muted)}
 .fineprint{color:var(--muted);font-size:13px;margin:4px 0}
@@ -376,7 +378,7 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
 })();`;
 
 export const LOGO = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#e11d48"/><path d="M32 14v30m0 0l-11-11m11 11l11-11" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-export const OG = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#0b0b10"/><rect x="0" y="0" width="1200" height="8" fill="#e11d48"/><text x="80" y="300" font-family="system-ui" font-size="64" font-weight="800" fill="#fff">TiktMeta</text><text x="80" y="370" font-family="system-ui" font-size="28" fill="#9a9aa8">Download TikTok without watermark — free</text></svg>`;
+export const OG = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#0b0b10"/><rect x="0" y="0" width="1200" height="8" fill="#e11d48"/><text x="80" y="300" font-family="system-ui" font-size="48" font-weight="800" fill="#fff">TikNoWatermark.app</text><text x="80" y="370" font-family="system-ui" font-size="28" fill="#9a9aa8">Download TikTok without watermark — free</text></svg>`;
 export const HERO = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600"><rect width="1200" height="600" fill="#15151c"/><circle cx="600" cy="300" r="120" fill="#e11d48" opacity="0.2"/></svg>`;
 // 1x1 jpg placeholder (base64)
 export const JPG_B64 = '/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAALCAABAAEBAREA/8QAFAABAAAAAAAAAAAAAAAAAAAACf/EABQQAQAAAAAAAAAAAAAAAAAAAAD/2gAIAQEAAD8AKp//2Q==';

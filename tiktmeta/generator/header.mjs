@@ -6,7 +6,7 @@ import { LOCALES, DEFAULT_LOCALE, lp, hreflangTag } from './i18n.mjs';
 import { getContent, localizedPages } from './content.mjs';
 import { icon } from './icons.mjs';
 
-const SITE = 'TiktMeta';
+const SITE = 'TikNoWatermark.app';
 const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.com').replace(/\/$/, '');
 
 const esc = (s) =>
@@ -101,7 +101,7 @@ export function renderHeader(locale, route) {
       ${skipLink}
       <!-- Brand -->
       <a href="${home}" class="tm-brand">
-        <span class="tm-text-brand">${icon('download', 20, 'ico')}</span>
+        <img class="tm-logo" src="/assets/img/logo.png" alt="${SITE}" height="20" />
         <span>${SITE}</span>
       </a>
 

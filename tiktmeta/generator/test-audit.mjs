@@ -1,4 +1,4 @@
-// TiktMeta audit test suite.
+// TikNoWatermark.app audit test suite.
 // Run: node test-audit.mjs
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -260,7 +260,7 @@ console.log('\n=== 14. SoftwareApplication schema integrity ===');
       assert(apps[0].featureList[0].length > 40, `${loc} homepage featureList uses full descriptive sentences`);
       assert(typeof apps[0]['@id'] === 'string' && apps[0]['@id'].endsWith('#webapp'), `${loc} homepage SoftwareApplication @id #webapp`);
       assert(Array.isArray(apps[0]['@type']) && apps[0]['@type'].includes('WebApplication'), `${loc} homepage SoftwareApplication also WebApplication`);
-      assert(typeof apps[0].screenshot === 'string' && apps[0].screenshot.endsWith('/assets/img/og-image.svg'), `${loc} homepage SoftwareApplication screenshot`);
+      assert(typeof apps[0].screenshot === 'string' && apps[0].screenshot.endsWith('/assets/img/og-image.png'), `${loc} homepage SoftwareApplication screenshot`);
       assert(apps[0].softwareHelp && apps[0].softwareHelp['@type'] === 'CreativeWork' && apps[0].softwareHelp.url, `${loc} homepage SoftwareApplication softwareHelp`);
       const orgs = parseOrg(homeHtml);
       assert(orgs.length >= 1 && !!orgs[0].description, `${loc} Organization has description`);
@@ -300,13 +300,13 @@ for (const loc of LOCALES) {
   const locData = JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8'));
   const c = locData.ui?.common || {};
   // © line: prefix with year + brand, ends with localized rights text (raw or escaped apostrophes tolerated)
-  assert(footerAbout.includes('© 2026 TiktMeta.'), `${loc} left column has © 2026 TiktMeta line`);
+  assert(footerAbout.includes('© 2026 TikNoWatermark.app.'), `${loc} left column has © 2026 TikNoWatermark.app line`);
   assert(!!c.rights && footerAbout.includes(c.rights.replace(/&/g, '&amp;')), `${loc} left column has localized rights text`);
   assert(!!c.freeForever && footerAbout.includes(c.freeForever), `${loc} left column has localized free-forever line`);
   assert(!!c.independent && footerAbout.includes(c.independent), `${loc} left column has localized independence disclaimer`);
   assert(!!c.independent && (footerAbout.includes('TikTok') || c.independent.includes('تيك توك')), `${loc} left column disclaimer mentions TikTok (Latin or Arabic script)`);
   assert(!footerAbout.includes('TikSnap'), `${loc} left column does not mention TikSnap`);
-  assert(!footerAbout.includes('TiktMeta TiktMeta'), `${loc} left column has no doubled brand prefix`);
+  assert(!footerAbout.includes('TikNoWatermark.app TikNoWatermark.app'), `${loc} left column has no doubled brand prefix`);
   // Order: © first, then free-forever, then disclaimer
   const iCopy = footerAbout.indexOf('© 2026');
   const iFree = footerAbout.indexOf(c.freeForever);
@@ -351,10 +351,10 @@ console.log('\n=== 17. Footer right-side social block ===');
     assert(bottomRight.indexOf('social-links') > bottomRight.indexOf(c.madeWith), `${loc} social row is under Made with line`);
     assert(bottomRight.indexOf('social-links') > -1, `${loc} social-links row present on right side`);
     for (const pname of platforms) {
-      assert(bottomRight.includes(`aria-label="TiktMeta ${pname}"`), `${loc} has social icon for ${pname}`);
+      assert(bottomRight.includes(`aria-label="TikNoWatermark.app ${pname}"`), `${loc} has social icon for ${pname}`);
     }
     for (const [, href, attrs] of socialAnchors) {
-      assert(/aria-label="TiktMeta [^"]+"/.test(attrs), `${loc} social link has TiktMeta aria-label`);
+      assert(/aria-label="TikNoWatermark.app [^"]+"/.test(attrs), `${loc} social link has TikNoWatermark.app aria-label`);
       if (href === '#') {
         assert(placeholderMode, `${loc} placeholder # link only in placeholder mode`);
         assert(attrs.includes('data-social-placeholder="true"'), `${loc} placeholder link marked data-social-placeholder`);

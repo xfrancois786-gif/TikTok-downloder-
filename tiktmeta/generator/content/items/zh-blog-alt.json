@@ -1,14 +1,14 @@
 {
   "blog": {
     "alternative-for-savefrom": {
-      "h1": "最佳 SaveFrom.net 替代品：TiktMeta TikTok 下载器",
-      "intro": "SaveFrom.net 曾经是流行的多平台下载器，但在版权方施压下于 2020 年 4 月 28 日终止了美国服务——其主页现在显示已停止服务的通知（© 2008–2020）。如果你因为 SaveFrom 无法使用而寻找替代品，TiktMeta 是免费的浏览器替代方案：粘贴 TikTok 链接即可下载无水印 MP4，无需扩展、注册或应用。",
+      "h1": "最佳 SaveFrom.net 替代品：TikNoWatermark.app TikTok 下载器",
+      "intro": "SaveFrom.net 曾经是流行的多平台下载器，但在版权方施压下于 2020 年 4 月 28 日终止了美国服务——其主页现在显示已停止服务的通知（© 2008–2020）。如果你因为 SaveFrom 无法使用而寻找替代品，TikNoWatermark.app 是免费的浏览器替代方案：粘贴 TikTok 链接即可下载无水印 MP4，无需扩展、注册或应用。",
       "sections": [
-        {"h": "为什么 SaveFrom 用户改用 TiktMeta", "p": "在 2020 年 4 月的一封信中，SaveFrom 表示美国版权方的攻击使继续在美国提供服务在财务上不可行，因此于 2020 年 4 月 28 日结束了美国运营。其网站自此一直显示停止服务通知（© 2008–2020）。因此，通过 SaveFrom 下载 TikTok 已不再是可靠选择——TiktMeta 保留简单的粘贴并下载流程，完全在您的浏览器中完成。"},
-        {"h": "如何改用 TiktMeta 下载 TikTok", "p": "在应用或网页中打开 TikTok，找到要保存的视频，点击分享并选择复制链接——在桌面端也可以从地址栏复制 URL。然后将链接粘贴到上方 TiktMeta 的输入框并点击下载。视频会从 TikTok 服务器获取并直接保存到您的设备。"},
-        {"h": "粘贴 TikTok 链接", "p": "将复制的链接粘贴到输入框。无需账户、电子邮件或浏览器扩展——TiktMeta 直接在任意设备的浏览器标签页中运行，无需安装任何内容。"},
+        {"h": "为什么 SaveFrom 用户改用 TikNoWatermark.app", "p": "在 2020 年 4 月的一封信中，SaveFrom 表示美国版权方的攻击使继续在美国提供服务在财务上不可行，因此于 2020 年 4 月 28 日结束了美国运营。其网站自此一直显示停止服务通知（© 2008–2020）。因此，通过 SaveFrom 下载 TikTok 已不再是可靠选择——TikNoWatermark.app 保留简单的粘贴并下载流程，完全在您的浏览器中完成。"},
+        {"h": "如何改用 TikNoWatermark.app 下载 TikTok", "p": "在应用或网页中打开 TikTok，找到要保存的视频，点击分享并选择复制链接——在桌面端也可以从地址栏复制 URL。然后将链接粘贴到上方 TikNoWatermark.app 的输入框并点击下载。视频会从 TikTok 服务器获取并直接保存到您的设备。"},
+        {"h": "粘贴 TikTok 链接", "p": "将复制的链接粘贴到输入框。无需账户、电子邮件或浏览器扩展——TikNoWatermark.app 直接在任意设备的浏览器标签页中运行，无需安装任何内容。"},
         {"h": "下载视频", "p": "在手机上长按输入框粘贴；在桌面端使用 Ctrl+V（Windows）或 Cmd+V（Mac）。点击下载并等待几秒钟——您的无水印 MP4 会出现在设备的下载文件夹中。"},
-        {"h": "SaveFrom.net 与 TiktMeta 对比", "table": {"headers": ["功能", "SaveFrom.net", "TiktMeta"], "rows": [
+        {"h": "SaveFrom.net 与 TikNoWatermark.app 对比", "table": {"headers": ["功能", "SaveFrom.net", "TikNoWatermark.app"], "rows": [
           ["服务状态", "在美国已停服（2020年4月）", "运行中，基于浏览器"],
           ["当前 TikTok 下载", "不再提供", "支持 — 无水印 MP4"],
           ["其主页目前显示", "停止服务通知", "可用的下载器"],
@@ -19,19 +19,19 @@
       "faqs": [
         ["SaveFrom.net 还能用吗？", "在美国不能。SaveFrom 于 2020 年 4 月 28 日终止了美国服务，其主页现在显示停止服务通知。在那里通过 SaveFrom 下载 TikTok 已不可用。"],
         ["SaveFrom 发生了什么？", "SaveFrom 表示美国版权方的攻击使美国运营在财务上不可行，因此于 2020 年 4 月在美国终止了服务。"],
-        ["TiktMeta 像 SaveFrom 以前那样免费吗？", "是的——完全免费，无订阅、付费或注册。"],
-        ["我需要安装什么吗？", "不需要。一切都在浏览器中运行：复制 TikTok 链接，粘贴到 TiktMeta，然后下载。"]
+        ["TikNoWatermark.app 像 SaveFrom 以前那样免费吗？", "是的——完全免费，无订阅、付费或注册。"],
+        ["我需要安装什么吗？", "不需要。一切都在浏览器中运行：复制 TikTok 链接，粘贴到 TikNoWatermark.app，然后下载。"]
       ]
     },
     "alternative-for-snaptik": {
-      "h1": "最佳 SnapTik 替代品：TiktMeta TikTok 下载器",
-      "intro": "SnapTik (snaptik.app) 是免费的浏览器 TikTok 下载器，提供高清无水印 MP4——无需安装，尽管它会显示广告并推广其移动应用。其局限：只能逐个下载（无批量模式），且不提供官方 MP3 工具。TiktMeta 提供相同的下载，并增加了专用 MP3/音频工具，以及 10 种语言的完全本地化页面。",
+      "h1": "最佳 SnapTik 替代品：TikNoWatermark.app TikTok 下载器",
+      "intro": "SnapTik (snaptik.app) 是免费的浏览器 TikTok 下载器，提供高清无水印 MP4——无需安装，尽管它会显示广告并推广其移动应用。其局限：只能逐个下载（无批量模式），且不提供官方 MP3 工具。TikNoWatermark.app 提供相同的下载，并增加了专用 MP3/音频工具，以及 10 种语言的完全本地化页面。",
       "sections": [
-        {"h": "为什么用户会寻找 SnapTik 之外的选择", "p": "SnapTik 通过广告保持免费，包括醒目的广告位和不断提示安装其应用。两个实际不足很明显：它一次不能下载多个视频，而且其常见问题表示不会提供 MP3 解决方案。在 iPhone 上通过 Safari 下载还需要 iOS 13 或更高版本。TiktMeta 保持同样简单的流程，同时增加了音频工具和播放列表下载器。"},
-        {"h": "如何用 TiktMeta 下载 TikTok", "p": "从应用的分享菜单复制 TikTok 链接（或在桌面端从浏览器地址栏复制），将其粘贴到上方 TiktMeta 的输入框，然后点击下载。您的无水印 MP4 会在几秒内准备好并直接保存到设备。"},
-        {"h": "粘贴 TikTok 链接", "p": "将复制的链接粘贴到输入框，TiktMeta 会自动识别 TikTok URL——包括短链接 vm.tiktok.com 和 vt.tiktok.com。无需账户或电子邮件。"},
+        {"h": "为什么用户会寻找 SnapTik 之外的选择", "p": "SnapTik 通过广告保持免费，包括醒目的广告位和不断提示安装其应用。两个实际不足很明显：它一次不能下载多个视频，而且其常见问题表示不会提供 MP3 解决方案。在 iPhone 上通过 Safari 下载还需要 iOS 13 或更高版本。TikNoWatermark.app 保持同样简单的流程，同时增加了音频工具和播放列表下载器。"},
+        {"h": "如何用 TikNoWatermark.app 下载 TikTok", "p": "从应用的分享菜单复制 TikTok 链接（或在桌面端从浏览器地址栏复制），将其粘贴到上方 TikNoWatermark.app 的输入框，然后点击下载。您的无水印 MP4 会在几秒内准备好并直接保存到设备。"},
+        {"h": "粘贴 TikTok 链接", "p": "将复制的链接粘贴到输入框，TikNoWatermark.app 会自动识别 TikTok URL——包括短链接 vm.tiktok.com 和 vt.tiktok.com。无需账户或电子邮件。"},
         {"h": "下载视频", "p": "点击下载并等待结果。在手机上长按输入框粘贴；在桌面端使用 Ctrl+V 或 Cmd+V。文件会保存到您通常的下载文件夹。"},
-        {"h": "SnapTik 与 TiktMeta 对比", "table": {"headers": ["功能", "SnapTik", "TiktMeta"], "rows": [
+        {"h": "SnapTik 与 TikNoWatermark.app 对比", "table": {"headers": ["功能", "SnapTik", "TikNoWatermark.app"], "rows": [
           ["类型", "基于浏览器（应用可选）", "仅浏览器"],
           ["无水印 MP4", "支持", "支持"],
           ["高清画质", "最高至源画质", "最高至源画质"],
@@ -43,21 +43,21 @@
         ]}}
       ],
       "faqs": [
-        ["SnapTik 不安装应用能用吗？", "可以——SnapTik 网站可在浏览器中使用；其 Android 和 iOS 应用是可选的。TiktMeta 仅使用浏览器，无需安装。"],
-        ["我能从 TikTok 视频获取 MP3 音频吗？", "SnapTik 表示不会提供 MP3 解决方案。TiktMeta 有专用音频工具，可从 TikTok 视频提取 MP3。"],
-        ["我能一次下载多个 TikTok 吗？", "SnapTik 一次下载一个视频。TiktMeta 包含播放列表下载器，还有照片、幻灯片、封面和字幕的独立工具。"],
-        ["TiktMeta 像 SnapTik 一样免费吗？", "是的——免费，无订阅、付费或注册。"]
+        ["SnapTik 不安装应用能用吗？", "可以——SnapTik 网站可在浏览器中使用；其 Android 和 iOS 应用是可选的。TikNoWatermark.app 仅使用浏览器，无需安装。"],
+        ["我能从 TikTok 视频获取 MP3 音频吗？", "SnapTik 表示不会提供 MP3 解决方案。TikNoWatermark.app 有专用音频工具，可从 TikTok 视频提取 MP3。"],
+        ["我能一次下载多个 TikTok 吗？", "SnapTik 一次下载一个视频。TikNoWatermark.app 包含播放列表下载器，还有照片、幻灯片、封面和字幕的独立工具。"],
+        ["TikNoWatermark.app 像 SnapTik 一样免费吗？", "是的——免费，无订阅、付费或注册。"]
       ]
     },
     "alternative-for-ssstik": {
-      "h1": "最佳 SSSTik.io 替代品：TiktMeta TikTok 下载器",
-      "intro": "SSSTik.io 自 2018 年以来一直是免费的 TikTok 下载器：基于浏览器、无限无水印 MP4 和 MP3、无需账户。TiktMeta 在这些基础上更进一步，提供照片、幻灯片、封面、字幕和文字稿的专用工具——每个工具都有 10 种语言的本地化页面。",
+      "h1": "最佳 SSSTik.io 替代品：TikNoWatermark.app TikTok 下载器",
+      "intro": "SSSTik.io 自 2018 年以来一直是免费的 TikTok 下载器：基于浏览器、无限无水印 MP4 和 MP3、无需账户。TikNoWatermark.app 在这些基础上更进一步，提供照片、幻灯片、封面、字幕和文字稿的专用工具——每个工具都有 10 种语言的本地化页面。",
       "sections": [
-        {"h": "TiktMeta 与 SSSTik 的区别", "p": "对于基本的视频和 MP3 下载，两者类似——都免费、基于浏览器且无需账户，并且都只能处理公开视频。区别在于广度：SSSTik 专注于视频、MP3 和快拍（现在还推广 APK 应用），而 TiktMeta 提供照片、幻灯片、封面、字幕和文字稿的独立工具，并有 10 种语言的本地化 URL 和内容。"},
-        {"h": "如何用 TiktMeta 下载 TikTok", "p": "在 TikTok 中打开视频，点击分享并选择复制链接（桌面端可从地址栏复制 URL）。将其粘贴到上方 TiktMeta 的输入框，点击下载即可保存无水印文件。"},
+        {"h": "TikNoWatermark.app 与 SSSTik 的区别", "p": "对于基本的视频和 MP3 下载，两者类似——都免费、基于浏览器且无需账户，并且都只能处理公开视频。区别在于广度：SSSTik 专注于视频、MP3 和快拍（现在还推广 APK 应用），而 TikNoWatermark.app 提供照片、幻灯片、封面、字幕和文字稿的独立工具，并有 10 种语言的本地化 URL 和内容。"},
+        {"h": "如何用 TikNoWatermark.app 下载 TikTok", "p": "在 TikTok 中打开视频，点击分享并选择复制链接（桌面端可从地址栏复制 URL）。将其粘贴到上方 TikNoWatermark.app 的输入框，点击下载即可保存无水印文件。"},
         {"h": "粘贴 TikTok 链接", "p": "将链接粘贴到输入框——完整的 tiktok.com URL 和短链接 vm.tiktok.com / vt.tiktok.com 都可以使用。无需创建账户或电子邮件。"},
         {"h": "下载视频", "p": "点击下载并稍等片刻查看结果。在手机上长按粘贴，或在桌面端使用 Ctrl+V / Cmd+V。MP4 会以原始画质保存到您的设备。"},
-        {"h": "SSSTik.io 与 TiktMeta 对比", "table": {"headers": ["功能", "SSSTik.io", "TiktMeta"], "rows": [
+        {"h": "SSSTik.io 与 TikNoWatermark.app 对比", "table": {"headers": ["功能", "SSSTik.io", "TikNoWatermark.app"], "rows": [
           ["无水印 MP4", "支持", "支持"],
           ["MP3 提取", "支持", "支持"],
           ["幻灯片/照片下载", "通过其应用", "支持 — 专用浏览器工具"],
@@ -68,21 +68,21 @@
         ]}}
       ],
       "faqs": [
-        ["SSSTik 免费吗？", "是的——SSSTik 免费且无限，TiktMeta 也免费，两者都无需注册。"],
-        ["SSSTik 和 TiktMeta 有什么区别？", "核心的 MP4/MP3 下载类似。TiktMeta 增加了照片、幻灯片、封面、字幕和文字稿的专用工具，每个都有本地化页面。"],
+        ["SSSTik 免费吗？", "是的——SSSTik 免费且无限，TikNoWatermark.app 也免费，两者都无需注册。"],
+        ["SSSTik 和 TikNoWatermark.app 有什么区别？", "核心的 MP4/MP3 下载类似。TikNoWatermark.app 增加了照片、幻灯片、封面、字幕和文字稿的专用工具，每个都有本地化页面。"],
         ["我能下载私密的 TikTok 吗？", "不能——两个工具都只能处理公开视频。"],
-        ["我需要安装 SSSTik 的应用吗？", "不需要——SSSTik 可在浏览器中使用（其 APK 可选）。TiktMeta 也仅使用浏览器。"]
+        ["我需要安装 SSSTik 的应用吗？", "不需要——SSSTik 可在浏览器中使用（其 APK 可选）。TikNoWatermark.app 也仅使用浏览器。"]
       ]
     },
     "alternative-for-tikmate": {
-      "h1": "最佳 TikMate 替代品：TiktMeta TikTok 下载器",
-      "intro": "TikMate 的网站目前无法访问：其 .net 域名显示注册已到期的通知，.com 域名无法加载（2026 年 12 月检查状态）。如果你因为旧工具无法使用而寻找 TikMate 替代品，TiktMeta 是免费的浏览器替代方案——粘贴 TikTok 链接即可下载无水印 MP4，无需应用和账户。",
+      "h1": "最佳 TikMate 替代品：TikNoWatermark.app TikTok 下载器",
+      "intro": "TikMate 的网站目前无法访问：其 .net 域名显示注册已到期的通知，.com 域名无法加载（2026 年 12 月检查状态）。如果你因为旧工具无法使用而寻找 TikMate 替代品，TikNoWatermark.app 是免费的浏览器替代方案——粘贴 TikTok 链接即可下载无水印 MP4，无需应用和账户。",
       "sections": [
-        {"h": "TikMate 发生了什么", "p": "截至 2026 年 12 月，tikmate.net 显示 Namecheap 的“域名注册已到期”页面，tikmate.com 返回服务器错误，因此没有可访问的 TikMate 网站可供下载。TiktMeta 直接在您的浏览器中填补这一空白，无需安装。"},
-        {"h": "如何改用 TiktMeta 下载 TikTok", "p": "从 TikTok 的分享菜单复制链接（或从浏览器地址栏复制），将其粘贴到上方 TiktMeta 的输入框，然后点击下载。视频会从 TikTok 服务器获取并直接保存到您的设备。"},
+        {"h": "TikMate 发生了什么", "p": "截至 2026 年 12 月，tikmate.net 显示 Namecheap 的“域名注册已到期”页面，tikmate.com 返回服务器错误，因此没有可访问的 TikMate 网站可供下载。TikNoWatermark.app 直接在您的浏览器中填补这一空白，无需安装。"},
+        {"h": "如何改用 TikNoWatermark.app 下载 TikTok", "p": "从 TikTok 的分享菜单复制链接（或从浏览器地址栏复制），将其粘贴到上方 TikNoWatermark.app 的输入框，然后点击下载。视频会从 TikTok 服务器获取并直接保存到您的设备。"},
         {"h": "粘贴 TikTok 链接", "p": "将复制的 URL 粘贴到输入框——完整的 tiktok.com 链接和短链接 vm.tiktok.com / vt.tiktok.com 都可接受。无需账户或电子邮件。"},
         {"h": "下载视频", "p": "在手机上长按输入框粘贴；在桌面端使用 Ctrl+V 或 Cmd+V。点击下载，等待几秒钟，您的无水印 MP4 就会出现在下载文件夹中。"},
-        {"h": "TikMate 与 TiktMeta 对比", "table": {"headers": ["功能", "TikMate", "TiktMeta"], "rows": [
+        {"h": "TikMate 与 TikNoWatermark.app 对比", "table": {"headers": ["功能", "TikMate", "TikNoWatermark.app"], "rows": [
           ["网站状态（2026年12月）", "无法访问 — 域名已到期", "在线，基于浏览器"],
           ["当前 TikTok 下载", "其网站不再提供", "支持 — 无水印 MP4"],
           ["需要账户", "—", "不需要"],
@@ -91,20 +91,20 @@
       ],
       "faqs": [
         ["TikMate 挂了吗？", "TikMate 的 .net 域名目前显示注册已到期通知，.com 域名无法加载，因此网站无法访问（2026 年 12 月检查）。"],
-        ["TiktMeta 免费吗？", "是的——完全免费，无订阅、付费或注册。"],
+        ["TikNoWatermark.app 免费吗？", "是的——完全免费，无订阅、付费或注册。"],
         ["我需要安装什么吗？", "不需要——一切都在浏览器标签页中运行。复制链接，粘贴，然后下载。"],
         ["我能下载私密的 TikTok 吗？", "不能——仅限公开视频。"]
       ]
     },
     "alternative-for-tiksnap": {
-      "h1": "最佳 TikSnap 替代品：TiktMeta TikTok 下载器",
-      "intro": "TikSnap 的网站目前不提供任何内容——其域名未加载可用的下载器（2026 年 12 月检查状态），因此目前无法通过 TikSnap 下载 TikTok。TiktMeta 是免费的浏览器替代方案：粘贴 TikTok 链接即可瞬间下载无水印 MP4，无需应用和账户。",
+      "h1": "最佳 TikSnap 替代品：TikNoWatermark.app TikTok 下载器",
+      "intro": "TikSnap 的网站目前不提供任何内容——其域名未加载可用的下载器（2026 年 12 月检查状态），因此目前无法通过 TikSnap 下载 TikTok。TikNoWatermark.app 是免费的浏览器替代方案：粘贴 TikTok 链接即可瞬间下载无水印 MP4，无需应用和账户。",
       "sections": [
-        {"h": "TikSnap 发生了什么", "p": "2026 年 12 月检查时，TikSnap 的域名没有返回任何可用页面，没有可供下载的 TikSnap 网站。如果 TikSnap 对您已无法使用，TiktMeta 在浏览器中提供相同的粘贴并下载流程。"},
-        {"h": "如何改用 TiktMeta 下载 TikTok", "p": "在 TikTok 中找到视频，点击分享，选择复制链接，然后将该链接粘贴到上方 TiktMeta 的输入框并点击下载。在桌面端也可以从浏览器地址栏复制 URL。"},
+        {"h": "TikSnap 发生了什么", "p": "2026 年 12 月检查时，TikSnap 的域名没有返回任何可用页面，没有可供下载的 TikSnap 网站。如果 TikSnap 对您已无法使用，TikNoWatermark.app 在浏览器中提供相同的粘贴并下载流程。"},
+        {"h": "如何改用 TikNoWatermark.app 下载 TikTok", "p": "在 TikTok 中找到视频，点击分享，选择复制链接，然后将该链接粘贴到上方 TikNoWatermark.app 的输入框并点击下载。在桌面端也可以从浏览器地址栏复制 URL。"},
         {"h": "粘贴 TikTok 链接", "p": "将复制的链接粘贴到输入框。接受长短 TikTok URL（包括 vm.tiktok.com 和 vt.tiktok.com），无需注册。"},
         {"h": "下载视频", "p": "点击下载并等待结果。在手机上长按粘贴，或在桌面端使用 Ctrl+V / Cmd+V——无水印 MP4 会保存到设备的下载文件夹。"},
-        {"h": "TikSnap 与 TiktMeta 对比", "table": {"headers": ["功能", "TikSnap", "TiktMeta"], "rows": [
+        {"h": "TikSnap 与 TikNoWatermark.app 对比", "table": {"headers": ["功能", "TikSnap", "TikNoWatermark.app"], "rows": [
           ["网站状态（2026年12月）", "无法访问 — 无内容", "在线，基于浏览器"],
           ["当前 TikTok 下载", "其网站不再提供", "支持 — 无水印 MP4"],
           ["需要账户", "—", "不需要"],
@@ -113,20 +113,20 @@
       ],
       "faqs": [
         ["TikSnap 挂了吗？", "TikSnap 的网站目前不提供任何内容（2026 年 12 月检查），因此现在无法用它下载 TikTok 视频。"],
-        ["TiktMeta 免费吗？", "是的——免费，无订阅、付费或注册。"],
-        ["我需要安装什么吗？", "不需要——TiktMeta 完全在浏览器中运行。复制链接，粘贴，然后下载。"],
-        ["TiktMeta 能下载私密视频吗？", "不能——仅限公开视频，与其他浏览器下载器相同。"]
+        ["TikNoWatermark.app 免费吗？", "是的——免费，无订阅、付费或注册。"],
+        ["我需要安装什么吗？", "不需要——TikNoWatermark.app 完全在浏览器中运行。复制链接，粘贴，然后下载。"],
+        ["TikNoWatermark.app 能下载私密视频吗？", "不能——仅限公开视频，与其他浏览器下载器相同。"]
       ]
     },
     "alternative-for-trendsee": {
-      "h1": "最佳 TrendSee 替代品：TiktMeta TikTok 下载器",
-      "intro": "TrendSee 的网站目前无法访问——其域名返回服务器错误（2026 年 12 月检查状态），因此现在没有可用的 TrendSee 下载器。TiktMeta 是免费的浏览器替代方案：粘贴 TikTok 链接即可瞬间下载无水印 MP4，无需应用、扩展或账户。",
+      "h1": "最佳 TrendSee 替代品：TikNoWatermark.app TikTok 下载器",
+      "intro": "TrendSee 的网站目前无法访问——其域名返回服务器错误（2026 年 12 月检查状态），因此现在没有可用的 TrendSee 下载器。TikNoWatermark.app 是免费的浏览器替代方案：粘贴 TikTok 链接即可瞬间下载无水印 MP4，无需应用、扩展或账户。",
       "sections": [
-        {"h": "TrendSee 发生了什么", "p": "2026 年 12 月检查时，TrendSee 的域名以服务器错误失败，无法访问任何可用网站。寻找 TrendSee 替代品通常意味着旧工具已无响应——TiktMeta 现在即可使用，完全在您的浏览器中。"},
-        {"h": "如何改用 TiktMeta 下载 TikTok", "p": "在 TikTok 中点击视频的分享并选择复制链接（或从桌面浏览器地址栏复制 URL）。将其粘贴到上方 TiktMeta 的输入框，点击下载即可获取文件。"},
+        {"h": "TrendSee 发生了什么", "p": "2026 年 12 月检查时，TrendSee 的域名以服务器错误失败，无法访问任何可用网站。寻找 TrendSee 替代品通常意味着旧工具已无响应——TikNoWatermark.app 现在即可使用，完全在您的浏览器中。"},
+        {"h": "如何改用 TikNoWatermark.app 下载 TikTok", "p": "在 TikTok 中点击视频的分享并选择复制链接（或从桌面浏览器地址栏复制 URL）。将其粘贴到上方 TikNoWatermark.app 的输入框，点击下载即可获取文件。"},
         {"h": "粘贴 TikTok 链接", "p": "将链接粘贴到输入框。完整的 tiktok.com URL 和短链接 vm.tiktok.com / vt.tiktok.com 都可以使用，且无需注册或电子邮件。"},
         {"h": "下载视频", "p": "点击下载并等待几秒钟。在手机上长按输入框粘贴，或在桌面端使用 Ctrl+V / Cmd+V——您的无水印 MP4 会保存在本地。"},
-        {"h": "TrendSee 与 TiktMeta 对比", "table": {"headers": ["功能", "TrendSee", "TiktMeta"], "rows": [
+        {"h": "TrendSee 与 TikNoWatermark.app 对比", "table": {"headers": ["功能", "TrendSee", "TikNoWatermark.app"], "rows": [
           ["网站状态（2026年12月）", "无法访问 — 服务器错误", "在线，基于浏览器"],
           ["当前 TikTok 下载", "其网站不再提供", "支持 — 无水印 MP4"],
           ["需要账户", "—", "不需要"],
@@ -135,8 +135,8 @@
       ],
       "faqs": [
         ["TrendSee 挂了吗？", "TrendSee 的网站目前无法访问（2026 年 12 月检查），因此现在无法用它下载 TikTok 视频。"],
-        ["TiktMeta 免费吗？", "是的——完全免费，无订阅、付费或注册。"],
-        ["我需要安装什么吗？", "不需要——TiktMeta 在浏览器标签页中运行。粘贴链接即可下载。"],
+        ["TikNoWatermark.app 免费吗？", "是的——完全免费，无订阅、付费或注册。"],
+        ["我需要安装什么吗？", "不需要——TikNoWatermark.app 在浏览器标签页中运行。粘贴链接即可下载。"],
         ["我能下载私密的 TikTok 吗？", "不能——仅限公开视频。"]
       ]
     }

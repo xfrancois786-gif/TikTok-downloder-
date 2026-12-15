@@ -26,7 +26,7 @@
       "tools": "ٹولز",
       "rights": "تمام حقوق محفوظ ہیں۔",
       "freeForever": "تیز ڈاؤن لوڈ۔ ہمیشہ مفت۔",
-      "independent": "TiktMeta ایک آزاد سروس ہے اور TikTok یا ByteDance Ltd. سے وابستہ، اسپانسرڈ یا منسلک نہیں ہے۔",
+      "independent": "TikNoWatermark.app ایک آزاد سروس ہے اور TikTok یا ByteDance Ltd. سے وابستہ، اسپانسرڈ یا منسلک نہیں ہے۔",
       "madeWith": "اس کے ساتھ بنایا گیا",
       "otherTools": "مزید ٹولز",
       "otherToolsLead": "TikTok سے جو کچھ بھی محفوظ کیا جا سکتا ہے، ہر فارمیٹ کے لیے ایک مخصوص ٹول۔",
@@ -337,7 +337,7 @@
   "faqPage": [
     [
       "کیا TikTok ویڈیوز ڈاؤن لوڈ کرنا مفت ہے؟",
-      "جی ہاں۔ TiktMeta ۱۰۰% مفت ہے جس میں کوئی سائن اپ یا سبسکرپشن نہیں ہے۔"
+      "جی ہاں۔ TikNoWatermark.app ۱۰۰% مفت ہے جس میں کوئی سائن اپ یا سبسکرپشن نہیں ہے۔"
     ],
     [
       "کیا مجھے ایپ انسٹال کرنے کی ضرورت ہے؟",
@@ -461,8 +461,8 @@
     "can-you-download-tiktok-without-app": "کیا آپ ایپ بغیر TikTok ڈاؤن لوڈ کر سکتے ہیں؟",
     "tiktok-downloader-vs-screen-recording": "TikTok ڈاؤن لوڈر بمقابلہ اسکرین ریکارڈنگ",
     "best-tiktok-downloader-in-2026": "۲۰۲۶ کا بہترین TikTok ڈاؤن لوڈر",
-    "tiksnap-vs-tiktmeta-comparison": "TikSnap بمقابلہ TiktMeta موازنه",
-    "snaptik-vs-tiktmeta-comparison": "Snaptik بمقابلہ TiktMeta موازنه",
+    "tiksnap-vs-tiktmeta-comparison": "TikSnap بمقابلہ TikNoWatermark.app موازنه",
+    "snaptik-vs-tiktmeta-comparison": "Snaptik بمقابلہ TikNoWatermark.app موازنه",
     "tiktok-copyright-rules-you-must-know": "TikTok کاپی رائیٹ کے قوانین جن کے بارے میں آپ کو جاننا ضروری ہے",
     "how-to-give-credit-to-tiktok-creator": "TikTok تخلیق کار کو کریڈٹ دینے کا طریقہ",
     "how-to-use-downloaded-tiktok-for-school": "اسکول کے لیے ڈاؤن لوڈ شدہ TikTok استعمال کرنے کا طریقہ",

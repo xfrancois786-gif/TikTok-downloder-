@@ -53,7 +53,7 @@ export default {
       return withCors(
         json({
           ok: true,
-          name: 'TiktMeta API',
+          name: 'TikNoWatermark.app API',
           endpoints: Object.keys(ROUTES),
           upstream: (env.TIKLIVE_API_KEY || env.DOWNLOAD_API_KEY) ? 'configured' : 'missing',
         })

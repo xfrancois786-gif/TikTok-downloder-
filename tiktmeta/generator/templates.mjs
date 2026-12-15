@@ -7,7 +7,7 @@ import { headerJS, renderHeader } from './header.mjs';
 import { icon, CATEGORY_ICON } from './icons.mjs';
 import { buildToolJsonLd } from './lib/schema/toolSchema.mjs';
 
-const SITE = 'TiktMeta';
+const SITE = 'TikNoWatermark.app';
 const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.com').replace(/\/$/, '');
 const ASSET_V = process.env.ASSET_V || 'v1';
 
@@ -23,7 +23,7 @@ function orgLd(locale) {
     '@type': 'Organization',
     name: SITE,
     url: DOMAIN + '/',
-    logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/logo.svg', width: 64, height: 64 },
+    logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/logo.png', width: 1536, height: 512 },
     description: ui.footer?.tagline || '',
     knowsAbout: ui.orgKnowsAbout || ['TikTok', 'Video downloading', 'Video and audio formats', 'Copyright for creators'],
     contactPoint: { '@type': 'ContactPoint', contactType: 'Customer Support', availableLanguage: SITE_LANGUAGES },
@@ -103,15 +103,15 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   <meta property="og:description" content="${esc(metaDesc)}" />
   <meta property="og:url" content="${canonical}" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="${DOMAIN}/assets/img/og-image.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image" content="${DOMAIN}/assets/img/og-image.png" />
+  <meta property="og:image:width" content="1536" />
+  <meta property="og:image:height" content="512" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(metaDesc)}" />
-  <meta name="twitter:image" content="${DOMAIN}/assets/img/og-image.jpg" />
+  <meta name="twitter:image" content="${DOMAIN}/assets/img/og-image.png" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="sitemap" type="application/xml" href="${DOMAIN}/sitemap.xml" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
@@ -151,7 +151,7 @@ function footer(locale) {
   }).join('')}</nav>`;
   return `<footer class="site-footer"><div class="wrap footer-grid">
         <div class="footer-col footer-about">
-          <div class="brand"><span class="brand-mark ico-wrap">${icon('download', 22, 'ico')}</span><span class="brand-name">${SITE}</span></div>
+          <div class="brand"><img class="brand-mark" src="/assets/img/logo.png" alt="${SITE}" height="28" /><span class="brand-name">${SITE}</span></div>
           <p class="muted">${ui.footer.tagline}</p>
           <div class="badges"><span class="badge">${icon('shield', 14, 'ico')}${ui.common.safePrivate}</span><span class="badge">${icon('user-check', 14, 'ico')}${ui.common.noReg}</span></div>
           <p class="fineprint">© 2026 ${SITE}. ${esc(ui.common.rights)}</p>
@@ -293,7 +293,7 @@ export function home(locale) {
   // No aggregateRating — there is no real user-rating system, and Google
   // treats fabricated ratings as structured-data spam (field is optional).
   const metaDescription = ui.metaDescription || ui.hero.subtitle;
-  const ld = { '@context': 'https://schema.org', '@id': DOMAIN + lp(locale, '/') + '#webapp', '@type': ['SoftwareApplication', 'WebApplication'], name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'], browserRequirements: 'Requires JavaScript. Requires HTML5.', isAccessibleForFree: true, screenshot: DOMAIN + '/assets/img/og-image.svg', softwareHelp: { '@type': 'CreativeWork', url: DOMAIN + lp(locale, '/') }, publisher: { '@id': DOMAIN + '/#organization' }, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: metaDescription, featureList: (home.features || []).map((f) => `${f.title}: ${firstSentence(f.text)}`).filter((s) => s.length > 3) };
+  const ld = { '@context': 'https://schema.org', '@id': DOMAIN + lp(locale, '/') + '#webapp', '@type': ['SoftwareApplication', 'WebApplication'], name: SITE, url: DOMAIN + lp(locale, '/'), inLanguage: hreflangTag(locale), applicationCategory: 'MultimediaApplication', operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'], browserRequirements: 'Requires JavaScript. Requires HTML5.', isAccessibleForFree: true, screenshot: DOMAIN + '/assets/img/og-image.png', softwareHelp: { '@type': 'CreativeWork', url: DOMAIN + lp(locale, '/') }, publisher: { '@id': DOMAIN + '/#organization' }, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: metaDescription, featureList: (home.features || []).map((f) => `${f.title}: ${firstSentence(f.text)}`).filter((s) => s.length > 3) };
   const steps = c.catCopy.video.steps;
   const features = (home.features || [])
     .map((f) => `<div class="card feature-card"><span class="feature-ico ico-wrap">${icon(f.icon, 22, 'ico')}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`)

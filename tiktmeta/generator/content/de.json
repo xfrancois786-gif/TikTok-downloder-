@@ -312,7 +312,7 @@
           "steps": [
             "Öffne tiktok.com in deinem Browser (Chrome, Firefox, Edge oder Safari) und finde das Video. Wenn du es auf deinem Phone entdeckt hast, schicke dir den Link per WhatsApp oder Telegram und öffne ihn am Computer.",
             "Kopiere die URL direkt aus der Adressleiste oder nutze den Teilen → Link kopieren-Button des Videos selbst.",
-            "Gehe zu TiktMeta, füge den Link mit Strg+V (Cmd+V auf dem Mac) ein und drücke Suchen.",
+            "Gehe zu TikNoWatermark.app, füge den Link mit Strg+V (Cmd+V auf dem Mac) ein und drücke Suchen.",
             "Wähle HD-Video oder MP3-Audio. Die Datei landet in deinem Downloads-Ordner mit der Endung .mp4 oder .mp3, bereit zum Ziehen in CapCut, Premiere oder DaVinci.",
             "Wenn sich das Video in einem neuen Browser-Tab öffnet, anstatt herunterzuladen, klicke mit der rechten Maustaste auf das Bild und wähle Video speichern unter, um es dort zu speichern, wo du möchtest."
           ],
@@ -323,7 +323,7 @@
           "p": "Android verarbeitet Downloads sauber über Chrome, und die Datei erscheint innerhalb von Sekunden in deiner Galerie.",
           "steps": [
             "Öffne TikTok, finde das Video und tippe auf Teilen → Link kopieren.",
-            "Öffne Chrome (oder deinen gewohnten Browser), gehe zu TiktMeta und drücke lange auf das Suchfeld, um Einfügen zu wählen.",
+            "Öffne Chrome (oder deinen gewohnten Browser), gehe zu TikNoWatermark.app und drücke lange auf das Suchfeld, um Einfügen zu wählen.",
             "Tippe auf Suchen und wähle dein Format. Beim ersten Mal fragt der Browser möglicherweise um Erlaubnis, Dateien herunterzuladen oder auf den Speicher zuzugreifen: Akzeptiere sie, da er nur einmal fragt.",
             "Die Datei landet im Download-Ordner deines internen Speichers. MP4-Videos erscheinen in deiner Galerie-App oder in Google Photos, sobald das System sie indexiert, gewöhnlich innerhalb von Sekunden.",
             "Wenn du sie nicht in der Galerie siehst, öffne die Dateien-App deines Telefons, gehe zu Downloads und öffne sie von dort. Du kannst sie auch nach Videos oder DCIM verschieben, um Dinge ordentlich zu halten."
@@ -336,7 +336,7 @@
           "steps": [
             "Öffne TikTok, finde das Video und tippe auf Teilen → Link kopieren.",
             "Öffne Safari. Unter iOS ist Safari der Browser, der Dateidownloads verarbeitet; andere Browser bieten möglicherweise nicht die Option zum Speichern.",
-            "Gehe zu TiktMeta, drücke lange auf das Suchfeld, tippe auf Einfügen und dann auf Suchen.",
+            "Gehe zu TikNoWatermark.app, drücke lange auf das Suchfeld, tippe auf Einfügen und dann auf Suchen.",
             "Tippe auf Herunterladen. Safari wird dich um Bestätigung bitten und, sobald du akzeptiert hast, erscheint ein Pfeil neben der Adressleiste, der den Fortschritt anzeigt.",
             "Die Datei wird in der Dateien-App gespeichert, unter Auf meinem iPhone oder iCloud Drive (je nach deinen Einstellungen), im Ordner Downloads.",
             "Um sie in deine Galerie zu verschieben, öffne Dateien, drücke lange auf das Video, tippe auf Teilen und wähle Video speichern. iOS wird beim ersten Mal um Erlaubnis zum Zugriff auf Fotos bitten; danach ist der Vorgang sofort abgeschlossen."
@@ -353,19 +353,19 @@
         },
         {
           "h": "JPG-Bilder von Karussells",
-          "p": "Wenn du den Link eines Sliders oder Karussells einfügst, erkennt TiktMeta jedes Bild und lässt es dich eine nach der anderen als hochauflösende JPGs herunterladen. Ein Karussell ist kein MP4: TikTok veröffentlicht es als separate Bilder plus eine Audiospur, sodass du den Ton auch separat als MP3 abgreifen kannst. Und wenn die erste Folie Bewegung hat, ist es ein Live-Foto, sodass du sowohl das Standfoto als auch das kurze MP4-Video mit der Animation speichern kannst. Die Bilder sind durchnummeriert, was es einfach macht, die ursprüngliche Reihenfolge beizubehalten."
+          "p": "Wenn du den Link eines Sliders oder Karussells einfügst, erkennt TikNoWatermark.app jedes Bild und lässt es dich eine nach der anderen als hochauflösende JPGs herunterladen. Ein Karussell ist kein MP4: TikTok veröffentlicht es als separate Bilder plus eine Audiospur, sodass du den Ton auch separat als MP3 abgreifen kannst. Und wenn die erste Folie Bewegung hat, ist es ein Live-Foto, sodass du sowohl das Standfoto als auch das kurze MP4-Video mit der Animation speichern kannst. Die Bilder sind durchnummeriert, was es einfach macht, die ursprüngliche Reihenfolge beizubehalten."
         },
         {
           "h": "Was die Auflösung bestimmt",
-          "p": "Was der Ersteller hochgeladen hat, sonst nichts. TikTok behält das Video in der Auflösung des ursprünglichen Beitrags bei (1080 bei 1920, wenn es vertikal mit einem aktuellen Telefon gefilmt wurde), und TiktMeta findet die beste Version dieser Datei, die existiert. Wenn das Video in 720p aufgenommen, von einer Drittanbieter-App veröffentlicht oder von TikTok neu komprimiert wurde, gibt es keine 1080p-Kopie auf irgendeinem Server, und kein ehrlicher Downloader kann eine herstellen: Hochskalierung bläht nur die Dateigröße auf und verwischt das Bild. Also die Qualität, die du in der App siehst, ist die Qualität, die du herunterlädst."
+          "p": "Was der Ersteller hochgeladen hat, sonst nichts. TikTok behält das Video in der Auflösung des ursprünglichen Beitrags bei (1080 bei 1920, wenn es vertikal mit einem aktuellen Telefon gefilmt wurde), und TikNoWatermark.app findet die beste Version dieser Datei, die existiert. Wenn das Video in 720p aufgenommen, von einer Drittanbieter-App veröffentlicht oder von TikTok neu komprimiert wurde, gibt es keine 1080p-Kopie auf irgendeinem Server, und kein ehrlicher Downloader kann eine herstellen: Hochskalierung bläht nur die Dateigröße auf und verwischt das Bild. Also die Qualität, die du in der App siehst, ist die Qualität, die du herunterlädst."
         },
         {
           "h": "Lösungen für häufige Probleme",
-          "p": "Der Download startet nicht: Prüfe, ob das Video öffentlich ist und ob der Link auf einen bestimmten Beitrag und nicht auf ein Profil verweist. Verwende auf dem iPhone Safari, den Browser, der Downloads unter iOS verarbeitet. Wenn nichts passiert, wenn du auf Herunterladen tippst, hat dein Browser es wahrscheinlich blockiert, also suche den Hinweis neben der Adressleiste und erlaube es. Als letztes Mittel kopiere den Link erneut von TikToks Teilen-Schaltfläche und wiederhole den Vorgang.\\n\\nDas Video sieht unscharf oder von schlechter Qualität aus: TiktMeta lädt die höchste Qualität herunter, die TikTok für dieses Video anbietet, ohne es neu zu komprimieren. Wenn das Original in niedriger Auflösung hochgeladen wurde, existiert keine bessere Kopie auf irgendeinem Server. Prüfe, wie das Video in der App selbst aussieht; wenn es dort auch nicht scharf ist, das ist die tatsächliche Qualität der Datei.\\n\\nDer Link wird nicht erkannt: Kopiere ihn aus der Option Link kopieren der Teilen-Schaltfläche. Lange Links (tiktok.com/@benutzername/video/...) funktionieren, ebenso wie die kurzen Links vm.tiktok.com und vt.tiktok.com, die die mobile App generiert. Was nicht funktioniert: Links, die über andere Dienste wie bit.ly erneut verkürzt wurden, oder Links zu Profilen oder Hashtags. Die URL muss auf einen bestimmten Beitrag verweisen.\\n\\nDer kurze Link gibt einen Fehler aus: Diese kurzen Links werden von der mobilen App generiert, wenn du teilst, und TiktMeta akzeptiert und löst sie automatisch auf. Wenn ein bestimmter Link fehlschlägt, liegt es normalerweise daran, dass er unvollständig kopiert wurde oder TikToks Weiterleitung abgelaufen ist. Die schnelle Lösung ist, den Link in deinem Browser zu öffnen, um das Video zu erreichen, die lange URL aus der Adressleiste zu kopieren und stattdessen diese einzufügen.\\n\\nIch habe ein MP4 erwartet, aber separate Fotos erhalten: Der Beitrag ist ein Karussell, kein Video. TikTok veröffentlicht Diashows als separate JPG-Bilder mit eigenem Audio, und so werden sie geliefert. Es ist kein fehlgeschlagener Download; es ist das Format, in dem der Inhalt vorliegt.\\n\\nDer Download bricht in der Mitte ab: Bei einer instabilen Verbindung kann der Browser die Übertragung unterbrechen und eine unvollständige Datei hinterlassen, die nicht abgespielt werden kann. Lösche diese Datei, prüfe deine Verbindung oder wechsle von mobilen Daten auf WLAN, und lade erneut herunter. Auf einem Computer erlauben viele Browser das Fortsetzen eines unterbrochenen Downloads aus ihrem Downloads-Panel.\\n\\nDas Video war privat oder existiert nicht mehr: Wenn der Ersteller das Video gelöscht, privat gemacht oder den Zugriff eingeschränkt hat, stellt TikTok die Datei nicht mehr bereit und es gibt nichts mehr zum Herunterladen. TiktMeta greift nur auf öffentliche Inhalte zu und behält keine Kopien, von Design aus. Der Check ist einfach: Wenn der Link das Video auf TikTok ohne Anmeldung nicht öffnet, kann kein legitimes Tool es herunterladen."
+          "p": "Der Download startet nicht: Prüfe, ob das Video öffentlich ist und ob der Link auf einen bestimmten Beitrag und nicht auf ein Profil verweist. Verwende auf dem iPhone Safari, den Browser, der Downloads unter iOS verarbeitet. Wenn nichts passiert, wenn du auf Herunterladen tippst, hat dein Browser es wahrscheinlich blockiert, also suche den Hinweis neben der Adressleiste und erlaube es. Als letztes Mittel kopiere den Link erneut von TikToks Teilen-Schaltfläche und wiederhole den Vorgang.\\n\\nDas Video sieht unscharf oder von schlechter Qualität aus: TikNoWatermark.app lädt die höchste Qualität herunter, die TikTok für dieses Video anbietet, ohne es neu zu komprimieren. Wenn das Original in niedriger Auflösung hochgeladen wurde, existiert keine bessere Kopie auf irgendeinem Server. Prüfe, wie das Video in der App selbst aussieht; wenn es dort auch nicht scharf ist, das ist die tatsächliche Qualität der Datei.\\n\\nDer Link wird nicht erkannt: Kopiere ihn aus der Option Link kopieren der Teilen-Schaltfläche. Lange Links (tiktok.com/@benutzername/video/...) funktionieren, ebenso wie die kurzen Links vm.tiktok.com und vt.tiktok.com, die die mobile App generiert. Was nicht funktioniert: Links, die über andere Dienste wie bit.ly erneut verkürzt wurden, oder Links zu Profilen oder Hashtags. Die URL muss auf einen bestimmten Beitrag verweisen.\\n\\nDer kurze Link gibt einen Fehler aus: Diese kurzen Links werden von der mobilen App generiert, wenn du teilst, und TikNoWatermark.app akzeptiert und löst sie automatisch auf. Wenn ein bestimmter Link fehlschlägt, liegt es normalerweise daran, dass er unvollständig kopiert wurde oder TikToks Weiterleitung abgelaufen ist. Die schnelle Lösung ist, den Link in deinem Browser zu öffnen, um das Video zu erreichen, die lange URL aus der Adressleiste zu kopieren und stattdessen diese einzufügen.\\n\\nIch habe ein MP4 erwartet, aber separate Fotos erhalten: Der Beitrag ist ein Karussell, kein Video. TikTok veröffentlicht Diashows als separate JPG-Bilder mit eigenem Audio, und so werden sie geliefert. Es ist kein fehlgeschlagener Download; es ist das Format, in dem der Inhalt vorliegt.\\n\\nDer Download bricht in der Mitte ab: Bei einer instabilen Verbindung kann der Browser die Übertragung unterbrechen und eine unvollständige Datei hinterlassen, die nicht abgespielt werden kann. Lösche diese Datei, prüfe deine Verbindung oder wechsle von mobilen Daten auf WLAN, und lade erneut herunter. Auf einem Computer erlauben viele Browser das Fortsetzen eines unterbrochenen Downloads aus ihrem Downloads-Panel.\\n\\nDas Video war privat oder existiert nicht mehr: Wenn der Ersteller das Video gelöscht, privat gemacht oder den Zugriff eingeschränkt hat, stellt TikTok die Datei nicht mehr bereit und es gibt nichts mehr zum Herunterladen. TikNoWatermark.app greift nur auf öffentliche Inhalte zu und behält keine Kopien, von Design aus. Der Check ist einfach: Wenn der Link das Video auf TikTok ohne Anmeldung nicht öffnet, kann kein legitimes Tool es herunterladen."
         },
         {
           "h": "Verantwortungsvolle Nutzung heruntergeladener Inhalte",
-          "p": "TiktMeta macht es einfach, öffentliche Inhalte von TikTok herunterzuladen. Nutzer sind verantwortlich für die Einhaltung von Urheberrechtsgesetzen und TikToks Nutzungsbedingungen. Wir empfehlen, heruntergeladene Inhalte für den persönlichen Gebrauch zu verwenden, dem ursprünglichen Ersteller Anerkennung zu geben oder eine Erlaubnis für kommerzielle Nutzung einzuholen. Wir fördern keine Urheberrechtsverletzungen."
+          "p": "TikNoWatermark.app macht es einfach, öffentliche Inhalte von TikTok herunterzuladen. Nutzer sind verantwortlich für die Einhaltung von Urheberrechtsgesetzen und TikToks Nutzungsbedingungen. Wir empfehlen, heruntergeladene Inhalte für den persönlichen Gebrauch zu verwenden, dem ursprünglichen Ersteller Anerkennung zu geben oder eine Erlaubnis für kommerzielle Nutzung einzuholen. Wir fördern keine Urheberrechtsverletzungen."
         }
       ],
       "features": [
@@ -393,11 +393,11 @@
       "faqs": [
         [
           "Kann ich TikTok-Videos auf meinem Telefon herunterladen?",
-          "Ja. TiktMeta funktioniert auf jedem Telefon direkt über den Browser, ohne etwas zu installieren. Unter Android gelangen Dateien in den Downloads-Ordner und Videos erscheinen in deiner Galerie, sobald das System sie indexiert. Auf dem iPhone verwende Safari: Dateien werden in der Dateien-App gespeichert, und von dort kannst du sie mit Teilen → Video speichern nach Fotos verschieben."
+          "Ja. TikNoWatermark.app funktioniert auf jedem Telefon direkt über den Browser, ohne etwas zu installieren. Unter Android gelangen Dateien in den Downloads-Ordner und Videos erscheinen in deiner Galerie, sobald das System sie indexiert. Auf dem iPhone verwende Safari: Dateien werden in der Dateien-App gespeichert, und von dort kannst du sie mit Teilen → Video speichern nach Fotos verschieben."
         ],
         [
           "Muss ich eine App installieren?",
-          "Nein. TiktMeta ist ein zu 100 % webbasiertes Tool: Du brauchst nur einen modernen Browser wie Chrome, Safari, Firefox oder Edge. Keine Anmeldung, keine Installation und keine Erweiterungen, weshalb es auf einem Telefon, Tablet oder Computer gleich funktioniert."
+          "Nein. TikNoWatermark.app ist ein zu 100 % webbasiertes Tool: Du brauchst nur einen modernen Browser wie Chrome, Safari, Firefox oder Edge. Keine Anmeldung, keine Installation und keine Erweiterungen, weshalb es auf einem Telefon, Tablet oder Computer gleich funktioniert."
         ],
         [
           "Wie lange dauert der Download?",
@@ -423,23 +423,23 @@
       "subtitle": "Der schnelle, saubere und unkomplizierte TikTok-Downloader.",
       "sections": [
         [
-          "Was ist TiktMeta?",
-          "TiktMeta ist ein Online-TikTok-Downloader, der Videos, Fotos, Stories, Karussells, Live-Fotos und MP3-Audio ohne das Wasserzeichen speichert. Er funktioniert direkt über den Browser, ohne etwas zu installieren, auf jedem Gerät: Telefon, Tablet oder Computer. Du fügst einen öffentlichen Link ein, drückst auf Suchen, und die Originaldatei gelangt direkt von TikTok auf dein Gerät.\\n\\nDie Idee ist bewusst begrenzt. Es gibt eine einzige Aufgabe — eine saubere Kopie eines öffentlichen TikTok-Videos zu bekommen — und das Tool erledigt sie ohne Konten, Abonnements oder einen Knopf-Dschungel. Alles andere auf der Seite existiert, um diese Aufgabe klar zu erklären und dir zu helfen, das Ergebnis verantwortungsvoll zu nutzen."
+          "Was ist TikNoWatermark.app?",
+          "TikNoWatermark.app ist ein Online-TikTok-Downloader, der Videos, Fotos, Stories, Karussells, Live-Fotos und MP3-Audio ohne das Wasserzeichen speichert. Er funktioniert direkt über den Browser, ohne etwas zu installieren, auf jedem Gerät: Telefon, Tablet oder Computer. Du fügst einen öffentlichen Link ein, drückst auf Suchen, und die Originaldatei gelangt direkt von TikTok auf dein Gerät.\\n\\nDie Idee ist bewusst begrenzt. Es gibt eine einzige Aufgabe — eine saubere Kopie eines öffentlichen TikTok-Videos zu bekommen — und das Tool erledigt sie ohne Konten, Abonnements oder einen Knopf-Dschungel. Alles andere auf der Seite existiert, um diese Aufgabe klar zu erklären und dir zu helfen, das Ergebnis verantwortungsvoll zu nutzen."
         ],
         [
-          "Warum existiert TiktMeta?",
-          "TiktMeta wurde geschaffen, damit Ersteller und alltägliche Nutzer eine Kopie ihrer eigenen Videos und von öffentlichen Inhalten, die sie behalten dürfen, in Originalqualität und ohne Umwege speichern können. Viele bestehende Tools setzen Download-Limits, vergraben die Datei unter Werbung oder verlangen eine Registrierung, bevor sie etwas tun. Diese Reibung ist unnötig für eine Aufgabe, die ein paar Sekunden dauern sollte.\\n\\nDas Ziel ist einfach: Jeder sollte in der Lage sein, seinen TikTok-Inhalt in der besten vorhandenen Qualität auf jedem Gerät kostenlos und ohne Überraschungen zu speichern. Das Tool ist eine kleine, datenschutzfreundliche Alternative zu den überladenen Optionen, die existieren — schnell zu nutzen, ehrlich über seine Grenzen und klar darüber, was es tun und nicht tun wird."
+          "Warum existiert TikNoWatermark.app?",
+          "TikNoWatermark.app wurde geschaffen, damit Ersteller und alltägliche Nutzer eine Kopie ihrer eigenen Videos und von öffentlichen Inhalten, die sie behalten dürfen, in Originalqualität und ohne Umwege speichern können. Viele bestehende Tools setzen Download-Limits, vergraben die Datei unter Werbung oder verlangen eine Registrierung, bevor sie etwas tun. Diese Reibung ist unnötig für eine Aufgabe, die ein paar Sekunden dauern sollte.\\n\\nDas Ziel ist einfach: Jeder sollte in der Lage sein, seinen TikTok-Inhalt in der besten vorhandenen Qualität auf jedem Gerät kostenlos und ohne Überraschungen zu speichern. Das Tool ist eine kleine, datenschutzfreundliche Alternative zu den überladenen Optionen, die existieren — schnell zu nutzen, ehrlich über seine Grenzen und klar darüber, was es tun und nicht tun wird."
         ],
         [
           "Wie bleibt es kostenlos?",
-          "TiktMeta ist für alle kostenlos, ohne Konten und ohne Gebühren pro Download. Der Dienst wird durch diskrete Werbung am Laufen gehalten, die die Kosten für Server und Domain deckt, also bittet das Tool niemals um Zahlung. Es gibt keine Premium-Stufe, die eine bessere Datei freischaltet, weil die saubere Originalkopie das Standardangebot ist, kein Zusatzprodukt.\\n\\nEine leichte Anti-Missbrauch-Maßnahme hält den Dienst für alle reaktionsschnell, und normale Nutzung bemerkt sie nie. Das Ziel ist ein Tool, das schnell und verfügbar bleibt, ohne den Download zu einer Transaktion zu machen. Kostenlos sollte nicht langsam, limitiert oder voller Pop-ups bedeuten, und diese Seite ist dafür gebaut, es zu beweisen."
+          "TikNoWatermark.app ist für alle kostenlos, ohne Konten und ohne Gebühren pro Download. Der Dienst wird durch diskrete Werbung am Laufen gehalten, die die Kosten für Server und Domain deckt, also bittet das Tool niemals um Zahlung. Es gibt keine Premium-Stufe, die eine bessere Datei freischaltet, weil die saubere Originalkopie das Standardangebot ist, kein Zusatzprodukt.\\n\\nEine leichte Anti-Missbrauch-Maßnahme hält den Dienst für alle reaktionsschnell, und normale Nutzung bemerkt sie nie. Das Ziel ist ein Tool, das schnell und verfügbar bleibt, ohne den Download zu einer Transaktion zu machen. Kostenlos sollte nicht langsam, limitiert oder voller Pop-ups bedeuten, und diese Seite ist dafür gebaut, es zu beweisen."
         ],
         [
           "Datenschutz und verantwortungsvolle Nutzung",
-          "TiktMeta speichert keine Videos, Bilder oder persönlichen Daten auf seinen Servern. Alle Inhalte gelangen direkt von TikTok auf dein Gerät, und kein Download-Verlauf oder keine Aktivität wird gespeichert. Wenn du den Tab schließt, gibt es keine Aufzeichnung dessen, was du gesucht hast. Das schützt deine Privatsphäre und, als Bonus, macht Downloads schneller.\\n\\nWir empfehlen, heruntergeladene Inhalte ethisch zu nutzen: Respektiere Urheberrecht, gib dem ursprünglichen Ersteller Anerkennung, wenn du teilst, und hole vor jeglicher kommerziellen Nutzung eine Erlaubnis ein. Das Tool funktioniert nur mit öffentlichen Inhalten und fördert keine Urheberrechtsverletzungen. Menschenverstand und Respekt gegenüber den Personen hinter den Videos ist alles, worum wir bitten."
+          "TikNoWatermark.app speichert keine Videos, Bilder oder persönlichen Daten auf seinen Servern. Alle Inhalte gelangen direkt von TikTok auf dein Gerät, und kein Download-Verlauf oder keine Aktivität wird gespeichert. Wenn du den Tab schließt, gibt es keine Aufzeichnung dessen, was du gesucht hast. Das schützt deine Privatsphäre und, als Bonus, macht Downloads schneller.\\n\\nWir empfehlen, heruntergeladene Inhalte ethisch zu nutzen: Respektiere Urheberrecht, gib dem ursprünglichen Ersteller Anerkennung, wenn du teilst, und hole vor jeglicher kommerziellen Nutzung eine Erlaubnis ein. Das Tool funktioniert nur mit öffentlichen Inhalten und fördert keine Urheberrechtsverletzungen. Menschenverstand und Respekt gegenüber den Personen hinter den Videos ist alles, worum wir bitten."
         ]
       ],
-      "featuresTitle": "Was kannst du mit TiktMeta tun?",
+      "featuresTitle": "Was kannst du mit TikNoWatermark.app tun?",
       "features": [
         {
           "icon": "video",
@@ -482,19 +482,19 @@
       ]
     },
     "faq": {
-      "subtitle": "Alles, was du über TiktMeta wissen musst: Wie es funktioniert, was legal ist, wie wir deine Privatsphäre schützen und was zu tun ist, wenn etwas nicht funktioniert.",
+      "subtitle": "Alles, was du über TikNoWatermark.app wissen musst: Wie es funktioniert, was legal ist, wie wir deine Privatsphäre schützen und was zu tun ist, wenn etwas nicht funktioniert.",
       "groups": [
         {
           "title": "Allgemein",
-          "desc": "Die Grundlagen: Was ist TiktMeta, was kostet es und auf welchen Geräten kannst du es nutzen.",
+          "desc": "Die Grundlagen: Was ist TikNoWatermark.app, was kostet es und auf welchen Geräten kannst du es nutzen.",
           "items": [
             [
-              "Was ist TiktMeta und wofür dient es?",
-              "TiktMeta ist ein kostenloses Web-Tool, mit dem du öffentliche Videos, Fotos und Audio von TikTok direkt über deinen Browser herunterladen kannst. Kopiere den Link, drücke eine Taste, und du erhältst die Datei in Originalqualität, ohne Wasserzeichen, bereit zum Speichern auf deinem Gerät. Es ist für Ersteller konzipiert, die eine Kopie ihres eigenen Inhalts behalten möchten, um Videos zu archivieren, die du magst, und um sie offline anzusehen. Wenn du eine Schritt-für-Schritt-Anleitung möchtest, besuche unsere Seite zum Herunterladen."
+              "Was ist TikNoWatermark.app und wofür dient es?",
+              "TikNoWatermark.app ist ein kostenloses Web-Tool, mit dem du öffentliche Videos, Fotos und Audio von TikTok direkt über deinen Browser herunterladen kannst. Kopiere den Link, drücke eine Taste, und du erhältst die Datei in Originalqualität, ohne Wasserzeichen, bereit zum Speichern auf deinem Gerät. Es ist für Ersteller konzipiert, die eine Kopie ihres eigenen Inhalts behalten möchten, um Videos zu archivieren, die du magst, und um sie offline anzusehen. Wenn du eine Schritt-für-Schritt-Anleitung möchtest, besuche unsere Seite zum Herunterladen."
             ],
             [
-              "Ist TiktMeta wirklich kostenlos?",
-              "Ja, vollständig. Es gibt keine Premium-Stufe, kein verstecktes Abo und kein Feature hinter einer Bezahlschranke. Jede Option — Video ohne Wasserzeichen, HD-Qualität, Karussell-Fotos und MP3-Audio — ist für jeden Nutzer kostenlos verfügbar. Der Dienst wird durch die auf der Seite angezeigte Werbung finanziert, daher fragen wir niemals nach Zahlungsdetails oder schicken dich zu einer Kasse. Wenn du jemals auf eine Seite stößt, die vorgibt, TiktMeta zu sein und Geld verlangt, ist es nicht unsere."
+              "Ist TikNoWatermark.app wirklich kostenlos?",
+              "Ja, vollständig. Es gibt keine Premium-Stufe, kein verstecktes Abo und kein Feature hinter einer Bezahlschranke. Jede Option — Video ohne Wasserzeichen, HD-Qualität, Karussell-Fotos und MP3-Audio — ist für jeden Nutzer kostenlos verfügbar. Der Dienst wird durch die auf der Seite angezeigte Werbung finanziert, daher fragen wir niemals nach Zahlungsdetails oder schicken dich zu einer Kasse. Wenn du jemals auf eine Seite stößt, die vorgibt, TikNoWatermark.app zu sein und Geld verlangt, ist es nicht unsere."
             ],
             [
               "Gibt es ein tägliches Download-Limit?",
@@ -502,15 +502,15 @@
             ],
             [
               "Muss ich ein Konto erstellen oder mich anmelden?",
-              "Nein. TiktMeta funktioniert ohne Registrierung, ohne E-Mail und ohne TikTok-Anmeldung. Du musst niemals dein TikTok-Konto verbinden oder uns Zugang dazu geben. Ein einfaches Tool sollte nicht verlangen, dass du deine Daten preisgibst, nur um es zu nutzen. Öffne die Seite, füge den Link ein und lade herunter. Dies ist auch Teil unseres Engagements für den Datenschutz, das du in unserer Datenschutzrichtlinie lesen kannst."
+              "Nein. TikNoWatermark.app funktioniert ohne Registrierung, ohne E-Mail und ohne TikTok-Anmeldung. Du musst niemals dein TikTok-Konto verbinden oder uns Zugang dazu geben. Ein einfaches Tool sollte nicht verlangen, dass du deine Daten preisgibst, nur um es zu nutzen. Öffne die Seite, füge den Link ein und lade herunter. Dies ist auch Teil unseres Engagements für den Datenschutz, das du in unserer Datenschutzrichtlinie lesen kannst."
             ],
             [
               "Funktioniert es auf allen Geräten und Betriebssystemen?",
-              "Ja. Da es eine Web-App ist, funktioniert TiktMeta auf jedem Gerät mit einem modernen Browser: iPhone und iPad (Safari), Android (Chrome, Samsung Internet, Firefox), Windows, macOS und Linux. Es hängt nicht von einem App-Store-App oder einer Browser-Erweiterung ab, daher spielt deine Betriebssystemversion keine Rolle, solange der Browser einigermaßen aktuell ist. Das Layout passt sich automatisch an die Bildschirmgröße an, sodass die Erfahrung auf dem Mobiltelefon genauso komfortabel ist wie am Computer."
+              "Ja. Da es eine Web-App ist, funktioniert TikNoWatermark.app auf jedem Gerät mit einem modernen Browser: iPhone und iPad (Safari), Android (Chrome, Samsung Internet, Firefox), Windows, macOS und Linux. Es hängt nicht von einem App-Store-App oder einer Browser-Erweiterung ab, daher spielt deine Betriebssystemversion keine Rolle, solange der Browser einigermaßen aktuell ist. Das Layout passt sich automatisch an die Bildschirmgröße an, sodass die Erfahrung auf dem Mobiltelefon genauso komfortabel ist wie am Computer."
             ],
             [
-              "Warum gibt es Werbung auf TiktMeta?",
-              "Weil sie unsere einzige Einnahmequelle ist. Der Betrieb der Server, die Videos verarbeiten, der Bandbreite und der Domain hat reale monatliche Kosten, und die Werbung deckt sie ab. Keine Werbung ist für den Download erforderlich: Die Download-Schaltflächen befinden sich in den eigenen Ergebnissen von TiktMeta. Wenn du eine irreführende Werbung mit gefälschten Download-Schaltflächen siehst, stammt sie nicht von unseren Ergebnissen, und wir wären dir dankbar, wenn du sie über die Kontaktseite meldest."
+              "Warum gibt es Werbung auf TikNoWatermark.app?",
+              "Weil sie unsere einzige Einnahmequelle ist. Der Betrieb der Server, die Videos verarbeiten, der Bandbreite und der Domain hat reale monatliche Kosten, und die Werbung deckt sie ab. Keine Werbung ist für den Download erforderlich: Die Download-Schaltflächen befinden sich in den eigenen Ergebnissen von TikNoWatermark.app. Wenn du eine irreführende Werbung mit gefälschten Download-Schaltflächen siehst, stammt sie nicht von unseren Ergebnissen, und wir wären dir dankbar, wenn du sie über die Kontaktseite meldest."
             ]
           ]
         },
@@ -520,7 +520,7 @@
           "items": [
             [
               "Ist es legal, TikTok-Videos herunterzuladen?",
-              "Das Herunterladen eines öffentlichen Videos für den privaten Gebrauch, das Speichern einer Kopie deines eigenen Inhalts oder die Verwendung mit ausdrücklicher Erlaubnis des Erstellers ist im Allgemeinen eine akzeptable Praxis. Was möglicherweise illegal ist, ist das, was danach passiert: Neuverbreitung, Monetarisierung oder die Beanspruchung der Arbeit anderer ohne Genehmigung ist eine Urheberrechtsverletzung. TiktMeta stellt nur technischen Zugriff auf die Datei bereit; die Verantwortung für die Nutzung liegt beim Nutzer. Bitte respektiere die Gesetze deines Landes und TikToks Nutzungsbedingungen. Weitere Details findest du in unseren Nutzungsbedingungen."
+              "Das Herunterladen eines öffentlichen Videos für den privaten Gebrauch, das Speichern einer Kopie deines eigenen Inhalts oder die Verwendung mit ausdrücklicher Erlaubnis des Erstellers ist im Allgemeinen eine akzeptable Praxis. Was möglicherweise illegal ist, ist das, was danach passiert: Neuverbreitung, Monetarisierung oder die Beanspruchung der Arbeit anderer ohne Genehmigung ist eine Urheberrechtsverletzung. TikNoWatermark.app stellt nur technischen Zugriff auf die Datei bereit; die Verantwortung für die Nutzung liegt beim Nutzer. Bitte respektiere die Gesetze deines Landes und TikToks Nutzungsbedingungen. Weitere Details findest du in unseren Nutzungsbedingungen."
             ],
             [
               "Kann ich Videos anderer Leute auf meinen eigenen Konten neu veröffentlichen?",
@@ -528,37 +528,37 @@
             ],
             [
               "Ich bin Ersteller und jemand hat mein Video heruntergeladen. Was kann ich tun?",
-              "Erstens: TiktMeta speichert oder hostt deinen Inhalt nicht: Es verarbeitet nur vorübergehend den öffentlichen Link, den der Nutzer einfügt, daher gibt es nichts auf unseren Servern zu löschen. Wenn du jemanden findest, der deine Arbeit ohne Erlaubnis neu veröffentlicht, muss die Beschwerde an die Plattform gehen, auf der sie veröffentlicht wurde. Wenn du jedoch glaubst, dass TiktMeta genutzt wird, um deine Rechte zu verletzen, haben wir ein formales Beschwerdeverfahren, das auf unserer DMCA-Seite beschrieben ist, und wir beantworten jede legitime Anfrage."
+              "Erstens: TikNoWatermark.app speichert oder hostt deinen Inhalt nicht: Es verarbeitet nur vorübergehend den öffentlichen Link, den der Nutzer einfügt, daher gibt es nichts auf unseren Servern zu löschen. Wenn du jemanden findest, der deine Arbeit ohne Erlaubnis neu veröffentlicht, muss die Beschwerde an die Plattform gehen, auf der sie veröffentlicht wurde. Wenn du jedoch glaubst, dass TikNoWatermark.app genutzt wird, um deine Rechte zu verletzen, haben wir ein formales Beschwerdeverfahren, das auf unserer DMCA-Seite beschrieben ist, und wir beantworten jede legitime Anfrage."
             ],
             [
-              "Ist TiktMeta mit TikTok oder ByteDance verbunden?",
-              "Nein. TiktMeta ist ein vollständig unabhängiger Dienst ohne kommerzielle, rechtliche oder technische Verbindung zu TikTok, ByteDance oder einem ihrer verbundenen Unternehmen. Wir werden von ihnen weder befürwortet, gesponsert noch unterstützt. TikTok ist eine eingetragene Marke seines Eigentümers, und wir erwähnen sie nur, um die Plattform zu beschreiben, mit der unser Tool kompatibel ist. Unser Dienst beschränkt sich darauf, bereits öffentlich im Internet verfügbare Inhalte zuzugreifen und deren Herunterladen durch den Nutzer zu erleichtern."
+              "Ist TikNoWatermark.app mit TikTok oder ByteDance verbunden?",
+              "Nein. TikNoWatermark.app ist ein vollständig unabhängiger Dienst ohne kommerzielle, rechtliche oder technische Verbindung zu TikTok, ByteDance oder einem ihrer verbundenen Unternehmen. Wir werden von ihnen weder befürwortet, gesponsert noch unterstützt. TikTok ist eine eingetragene Marke seines Eigentümers, und wir erwähnen sie nur, um die Plattform zu beschreiben, mit der unser Tool kompatibel ist. Unser Dienst beschränkt sich darauf, bereits öffentlich im Internet verfügbare Inhalte zuzugreifen und deren Herunterladen durch den Nutzer zu erleichtern."
             ],
             [
               "Kann ich Videos von privaten Konten herunterladen?",
-              "Nein. TiktMeta kann nur öffentliche Inhalte auf TikTok verarbeiten, d. h. Videos, die jeder ohne Anmeldung ansehen kann. Wenn ein Profil privat ist, ein Video nur für Freunde sichtbar ist oder der Ersteller die Sichtbarkeit nach Region oder Alter eingeschränkt hat, kann unser System nicht darauf zugreifen und wird einen Fehler anzeigen. Wir bieten und werden niemals eine Möglichkeit anbieten, diese Einstellungen zu umgehen, da dies gegen die Privatsphäre verstieße, die der Ersteller für seinen Inhalt gewählt hat."
+              "Nein. TikNoWatermark.app kann nur öffentliche Inhalte auf TikTok verarbeiten, d. h. Videos, die jeder ohne Anmeldung ansehen kann. Wenn ein Profil privat ist, ein Video nur für Freunde sichtbar ist oder der Ersteller die Sichtbarkeit nach Region oder Alter eingeschränkt hat, kann unser System nicht darauf zugreifen und wird einen Fehler anzeigen. Wir bieten und werden niemals eine Möglichkeit anbieten, diese Einstellungen zu umgehen, da dies gegen die Privatsphäre verstieße, die der Ersteller für seinen Inhalt gewählt hat."
             ]
           ]
         },
         {
           "title": "Datenschutz und Sicherheit",
-          "desc": "Welche Daten wir berühren, welche Daten wir nicht berühren, und warum du TiktMeta mit gutem Gewissen nutzen kannst.",
+          "desc": "Welche Daten wir berühren, welche Daten wir nicht berühren, und warum du TikNoWatermark.app mit gutem Gewissen nutzen kannst.",
           "items": [
             [
-              "Speichert TiktMeta meine Videos oder die Links, die ich einfüge?",
+              "Speichert TikNoWatermark.app meine Videos oder die Links, die ich einfüge?",
               "Nein. Wenn du einen Link einfügst, durchsucht unser Server ihn, ruft die URL der Originaldatei ab und stellt sie dir bereit, sodass der Download direkt auf dein Gerät erfolgt. Diese Verarbeitung ist vorübergehend und dauert einige Sekunden; wir behalten keine Videokopien, keinen Link-Verlauf, der mit dir verknüpft ist, und kein Profil dessen, was du herunterlädst. Die einzigen Aufzeichnungen, die existieren, sind die Standard-Serverprotokolle, die kurzzeitig zur Erkennung von Fehlern und Missbrauch aufbewahrt werden."
             ],
             [
               "Muss ich etwas auf meinem Gerät installieren?",
-              "Nein, absolut gar nichts. TiktMeta läuft vollständig im Browser, daher gibt es keine Apps, Erweiterungen, Programme oder Konfigurationsprofile zu installieren. Das ist für die Sicherheit wichtig: Viele TikTok-Download-Apps enthalten Adware oder fordern unnötige Berechtigungen auf deinem Telefon an. Bei einem Web-Tool besteht dieses Risiko nicht, da nichts außerhalb des Browser-Tabs ausgeführt wird. Wenn eine Seite dich auffordert, eine APK-Datei oder eine Erweiterung zu installieren, um TiktMeta zu nutzen, schließe sie: Es ist nicht unsere."
+              "Nein, absolut gar nichts. TikNoWatermark.app läuft vollständig im Browser, daher gibt es keine Apps, Erweiterungen, Programme oder Konfigurationsprofile zu installieren. Das ist für die Sicherheit wichtig: Viele TikTok-Download-Apps enthalten Adware oder fordern unnötige Berechtigungen auf deinem Telefon an. Bei einem Web-Tool besteht dieses Risiko nicht, da nichts außerhalb des Browser-Tabs ausgeführt wird. Wenn eine Seite dich auffordert, eine APK-Datei oder eine Erweiterung zu installieren, um TikNoWatermark.app zu nutzen, schließe sie: Es ist nicht unsere."
             ],
             [
-              "Ist TiktMeta sicher zu nutzen?",
+              "Ist TikNoWatermark.app sicher zu nutzen?",
               "Ja. Jede Verbindung zwischen deinem Gerät und unseren Servern ist mit HTTPS verschlüsselt, derselben Technologie, die Online-Banking schützt. Wir fordern keine Registrierung, kein Passwort und keine persönlichen Daten an, daher gibt es keine Anmeldeinformationen, die geleakt werden könnten. Wir begrenzen außerdem Anfragen pro IP-Adresse, um Missbrauch und automatisierte Angriffe einzudämmen. Die Dateien, die du herunterlädst, sind dieselben, die TikTok seiner eigenen App bereitstellt, ohne Änderungen und ohne zusätzlichen Code."
             ],
             [
-              "Welche Cookies verwendet TiktMeta?",
-              "TiktMeta setzt selbst keine Tracking-Cookies. Unser Werbenetzwerk kann Cookies und Kennungen verwenden, und wenn du aus Europa zugreifst, werden sie nicht geladen, bevor du zugestimmt hast, das du jederzeit in den Datenschutzeinstellungen im Fußzeil ändern kannst. Besucherstats werden mit datenschutzfreundlichen Analysen gemessen, die keine Cookies setzen und keine Nutzer identifizieren. Wir verwenden keine Cookies, um dich persönlich zu identifizieren oder deine Downloads zu verfolgen. Alle Details findest du in unserer Cookie-Richtlinie und unserer Datenschutzrichtlinie."
+              "Welche Cookies verwendet TikNoWatermark.app?",
+              "TikNoWatermark.app setzt selbst keine Tracking-Cookies. Unser Werbenetzwerk kann Cookies und Kennungen verwenden, und wenn du aus Europa zugreifst, werden sie nicht geladen, bevor du zugestimmt hast, das du jederzeit in den Datenschutzeinstellungen im Fußzeil ändern kannst. Besucherstats werden mit datenschutzfreundlichen Analysen gemessen, die keine Cookies setzen und keine Nutzer identifizieren. Wir verwenden keine Cookies, um dich persönlich zu identifizieren oder deine Downloads zu verfolgen. Alle Details findest du in unserer Cookie-Richtlinie und unserer Datenschutzrichtlinie."
             ],
             [
               "Erheben wir personenbezogene Daten von Nutzern?",
@@ -576,15 +576,15 @@
             ],
             [
               "Das heruntergeladene Video hat ein Logo oder eine Marke. Warum?",
-              "TiktMeta lädt die ursprüngliche Version des Videos genau so herunter, wie der Ersteller sie veröffentlicht hat, ohne das Wasserzeichen, das TikTok beim Teilen hinzufügt. Wenn der Ersteller jedoch ein Logo, einen Benutzernamen oder eine Signatur während der Bearbeitung eingefügt hat — zum Beispiel in CapCut oder einem anderen Editor — ist dieses Element Teil der Videorahmen selbst und keine separate Ebene. Es wird daher in jedem Download erscheinen, da es vom Autor erstellter Inhalt ist. Es gibt keine Möglichkeit, dieses Video ohne diese Marke zu erhalten, da es sie nie ohne sie gegeben hat."
+              "TikNoWatermark.app lädt die ursprüngliche Version des Videos genau so herunter, wie der Ersteller sie veröffentlicht hat, ohne das Wasserzeichen, das TikTok beim Teilen hinzufügt. Wenn der Ersteller jedoch ein Logo, einen Benutzernamen oder eine Signatur während der Bearbeitung eingefügt hat — zum Beispiel in CapCut oder einem anderen Editor — ist dieses Element Teil der Videorahmen selbst und keine separate Ebene. Es wird daher in jedem Download erscheinen, da es vom Autor erstellter Inhalt ist. Es gibt keine Möglichkeit, dieses Video ohne diese Marke zu erhalten, da es sie nie ohne sie gegeben hat."
             ],
             [
               "Auf dem iPhone öffnet sich das Video im Browser anstatt herunterzuladen",
-              "Das ist normales Verhalten von Safari unter iOS, kein Fehler von TiktMeta. Wenn das Video in einem neuen Tab geöffnet wird, drücke lange darauf und wähle In Fotos speichern oder Verknüpfte Datei herunterladen. Du kannst auch auf das Download-Symbol, den Pfeil in der oberen Leiste von Safari, tippen und dort auf Teilen → Video speichern tippen. Wenn du Chrome auf dem iPhone verwendest, gelangt die Datei in die Dateien-App, von wo du sie nach Fotos verschieben kannst. Der gesamte Prozess wird Schritt für Schritt auf unserer Seite zum Herunterladen erklärt."
+              "Das ist normales Verhalten von Safari unter iOS, kein Fehler von TikNoWatermark.app. Wenn das Video in einem neuen Tab geöffnet wird, drücke lange darauf und wähle In Fotos speichern oder Verknüpfte Datei herunterladen. Du kannst auch auf das Download-Symbol, den Pfeil in der oberen Leiste von Safari, tippen und dort auf Teilen → Video speichern tippen. Wenn du Chrome auf dem iPhone verwendest, gelangt die Datei in die Dateien-App, von wo du sie nach Fotos verschieben kannst. Der gesamte Prozess wird Schritt für Schritt auf unserer Seite zum Herunterladen erklärt."
             ],
             [
               "Es heißt, das Video existiert nicht mehr oder wurde gelöscht",
-              "Diese Meldung erscheint, wenn TikTok das Video nicht mehr unter der von dir eingefügten Adresse bereitstellt. Die häufigsten Ursachen sind, dass der Ersteller es gelöscht, privat gemacht, seinen Benutzernamen geändert oder TikTok es wegen Verstoßes gegen seine Richtlinien entfernt hat. Dies passiert auch bei Videos, die nach Region oder Alter eingeschränkt sind. TiktMeta behält keine Inhaltskopien, daher können wir es nicht wiederherstellen, wenn das Video nicht mehr öffentlich verfügbar ist. Wenn du glaubst, dass es immer noch online ist, öffne den Link in deinem Browser, um dies zu bestätigen, und kopiere ihn erneut."
+              "Diese Meldung erscheint, wenn TikTok das Video nicht mehr unter der von dir eingefügten Adresse bereitstellt. Die häufigsten Ursachen sind, dass der Ersteller es gelöscht, privat gemacht, seinen Benutzernamen geändert oder TikTok es wegen Verstoßes gegen seine Richtlinien entfernt hat. Dies passiert auch bei Videos, die nach Region oder Alter eingeschränkt sind. TikNoWatermark.app behält keine Inhaltskopien, daher können wir es nicht wiederherstellen, wenn das Video nicht mehr öffentlich verfügbar ist. Wenn du glaubst, dass es immer noch online ist, öffne den Link in deinem Browser, um dies zu bestätigen, und kopiere ihn erneut."
             ],
             [
               "Wie melde ich einen Fehler oder schlage eine Verbesserung vor?",
@@ -593,7 +593,7 @@
           ]
         }
       ],
-      "responsible": "TiktMeta macht es einfach, öffentliche Inhalte von TikTok herunterzuladen. Nutzer sind verantwortlich für die Einhaltung von Urheberrechtsgesetzen und TikToks Nutzungsbedingungen. Wir empfehlen, heruntergeladene Inhalte für den persönlichen Gebrauch zu verwenden, dem ursprünglichen Ersteller Anerkennung zu geben oder eine Erlaubnis für kommerzielle Nutzung einzuholen. Wir fördern keine Urheberrechtsverletzungen.",
+      "responsible": "TikNoWatermark.app macht es einfach, öffentliche Inhalte von TikTok herunterzuladen. Nutzer sind verantwortlich für die Einhaltung von Urheberrechtsgesetzen und TikToks Nutzungsbedingungen. Wir empfehlen, heruntergeladene Inhalte für den persönlichen Gebrauch zu verwenden, dem ursprünglichen Ersteller Anerkennung zu geben oder eine Erlaubnis für kommerzielle Nutzung einzuholen. Wir fördern keine Urheberrechtsverletzungen.",
       "cta": {
         "title": "Fragen beantwortet? Lade dein erstes Video herunter",
         "text": "Keine Registrierung, nichts zu installieren und kein Wasserzeichen. Link einfügen, fertig.",
@@ -603,15 +603,15 @@
     },
     "privacy-policy": {
       "subtitle": "Letzte Aktualisierung: 27. November 2026",
-      "intro": "Bei TiktMeta hat die Privatsphäre unserer Besucher oberste Priorität. Diese Datenschutzrichtlinie beschreibt im Detail, welche Informationen wir erheben, wie wir sie verwenden, mit wem wir sie teilen und welche Rechte Sie über Ihre personenbezogenen Daten haben.",
+      "intro": "Bei TikNoWatermark.app hat die Privatsphäre unserer Besucher oberste Priorität. Diese Datenschutzrichtlinie beschreibt im Detail, welche Informationen wir erheben, wie wir sie verwenden, mit wem wir sie teilen und welche Rechte Sie über Ihre personenbezogenen Daten haben.",
       "sections": [
         {
           "h": "1. Verantwortlicher",
-          "p": "Der Verantwortliche für die Verarbeitung personenbezogener Daten, die über diese Website erhoben werden, ist TiktMeta, ein unabhängiger Dienst, der von der Dominikanischen Republik aus betrieben wird. Für datenschutzbezogene Anfragen können Sie uns über unsere Kontaktseite erreichen. Wir sind bestrebt, jeder legitimen Anfrage innerhalb von 30 Tagen zu antworten."
+          "p": "Der Verantwortliche für die Verarbeitung personenbezogener Daten, die über diese Website erhoben werden, ist TikNoWatermark.app, ein unabhängiger Dienst, der von der Dominikanischen Republik aus betrieben wird. Für datenschutzbezogene Anfragen können Sie uns über unsere Kontaktseite erreichen. Wir sind bestrebt, jeder legitimen Anfrage innerhalb von 30 Tagen zu antworten."
         },
         {
           "h": "2. Informationen, die Sie freiwillig bereitstellen",
-          "p": "TiktMeta wurde mit Datenschutz als grundlegendem Prinzip konzipiert. Wir fordern keine Kontoerstellung oder personenbezogenen Daten für die Nutzung des Download-Tools. Die einzige Information, die Sie freiwillig bereitstellen, ist das, was Sie uns über das Kontaktformular senden: Ihr Name, Ihre E-Mail-Adresse und der Inhalt Ihrer Nachricht. Diese Informationen werden nur verwendet, um auf Ihre Anfrage zu antworten, und werden keiner Marketingliste hinzugefügt."
+          "p": "TikNoWatermark.app wurde mit Datenschutz als grundlegendem Prinzip konzipiert. Wir fordern keine Kontoerstellung oder personenbezogenen Daten für die Nutzung des Download-Tools. Die einzige Information, die Sie freiwillig bereitstellen, ist das, was Sie uns über das Kontaktformular senden: Ihr Name, Ihre E-Mail-Adresse und der Inhalt Ihrer Nachricht. Diese Informationen werden nur verwendet, um auf Ihre Anfrage zu antworten, und werden keiner Marketingliste hinzugefügt."
         },
         {
           "h": "3. Automatisch erhobene Informationen",
@@ -619,11 +619,11 @@
         },
         {
           "h": "4. Informationen, die wir nicht erheben",
-          "p": "Es ist wichtig zu beachten, dass TiktMeta keine heruntergeladenen Videos auf seinen Servern speichert, nicht Ihren Download-Verlauf führt, keine Benutzerkonten verlangt, keine finanziellen oder Zahlungsdaten erhebt und nicht auf Ihr TikTok-Konto oder Ihre Zugangsdaten zugreift. Das Tool funktioniert ausschließlich auf Basis öffentlicher Daten, daher gibt es kein Login und kein Profil dessen, was Sie herunterladen."
+          "p": "Es ist wichtig zu beachten, dass TikNoWatermark.app keine heruntergeladenen Videos auf seinen Servern speichert, nicht Ihren Download-Verlauf führt, keine Benutzerkonten verlangt, keine finanziellen oder Zahlungsdaten erhebt und nicht auf Ihr TikTok-Konto oder Ihre Zugangsdaten zugreift. Das Tool funktioniert ausschließlich auf Basis öffentlicher Daten, daher gibt es kein Login und kein Profil dessen, was Sie herunterladen."
         },
         {
           "h": "5. Cookies und ähnliche Technologien",
-          "p": "TiktMeta verwendet Cookies und ähnliche Technologien, um Ihr Surferlebnis zu verbessern und Drittanbieterdienste zu ermöglichen. Die Hauptkategorien sind:",
+          "p": "TikNoWatermark.app verwendet Cookies und ähnliche Technologien, um Ihr Surferlebnis zu verbessern und Drittanbieterdienste zu ermöglichen. Die Hauptkategorien sind:",
           "steps": [
             "Einwilligungsprotokoll (localStorage, Erstanbieter): Merkt sich, ob Sie Werbung akzeptiert oder abgelehnt haben, damit wir Sie nicht auf jeder Seite fragen müssen. Außerhalb Europas merkt es sich, dass Sie den Cookie-Hinweis bereits gesehen haben. Dauer: 12 Monate.",
             "Verifizierungs-Pass (Cookie, HttpOnly, Erstanbieter): Sobald die Sicherheitsprüfung bestätigt hat, dass Ihr Browser kein Bot ist, verhindert er, dass Sie die Prüfung bei jeder Suche wiederholen. Er funktioniert nur für Ihre Verbindung und Ihren Browser. Dauer: 30 Minuten.",
@@ -636,7 +636,7 @@
         },
         {
           "h": "6. Drittanbieter-Werbung",
-          "p": "TiktMeta wird durch Werbung finanziert, die unsere Server- und Domainkosten deckt. Keine Werbung ist Teil des Download-Prozesses: Die Download-Schaltflächen sind die in den Ergebnissen von TiktMeta angezeigten und erfordern niemals eine Interaktion mit Werbung. Wir laden keine anderen Werbenetzwerke.\\n\\nIn der Europäischen Union, dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich und der Türkei werden Werbe-Cookies nicht geladen, bis Sie dem Cookie-Hinweis zustimmen; wenn Sie ablehnen, wird keine Werbung geladen. Im restlichen Welt laden sie immer, und Sie können Werbe-Cookies in Ihrem Browser oder mit einem Werbeblocker blockieren. Unser Werbeanbieter kann Cookies, lokalen Speicher und Browser-Kennungen verwenden, um Werbung zu schalten, deren Leistung zu messen und zu begrenzen, wie oft Sie sie sehen; wie er diese Daten behandelt und wie Sie Ihre Rechte ausüben können, wird in seiner eigenen Datenschutzrichtlinie erläutert."
+          "p": "TikNoWatermark.app wird durch Werbung finanziert, die unsere Server- und Domainkosten deckt. Keine Werbung ist Teil des Download-Prozesses: Die Download-Schaltflächen sind die in den Ergebnissen von TikNoWatermark.app angezeigten und erfordern niemals eine Interaktion mit Werbung. Wir laden keine anderen Werbenetzwerke.\\n\\nIn der Europäischen Union, dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich und der Türkei werden Werbe-Cookies nicht geladen, bis Sie dem Cookie-Hinweis zustimmen; wenn Sie ablehnen, wird keine Werbung geladen. Im restlichen Welt laden sie immer, und Sie können Werbe-Cookies in Ihrem Browser oder mit einem Werbeblocker blockieren. Unser Werbeanbieter kann Cookies, lokalen Speicher und Browser-Kennungen verwenden, um Werbung zu schalten, deren Leistung zu messen und zu begrenzen, wie oft Sie sie sehen; wie er diese Daten behandelt und wie Sie Ihre Rechte ausüben können, wird in seiner eigenen Datenschutzrichtlinie erläutert."
         },
         {
           "h": "7. Wie wir Ihre Informationen verwenden",
@@ -648,11 +648,11 @@
         },
         {
           "h": "9. Weitergabe von Informationen an Dritte",
-          "p": "TiktMeta verkauft, vermietet oder tauscht Ihre personenbezogenen Daten nicht. Wir geben Informationen nur in begrenzten Fällen weiter: an Hosting- und Infrastruktur-Anbieter, die für den Betrieb der Website erforderlich sind; an unser Werbenetzwerk, das über Cookies und Kennungen Surfdaten erheben kann, um Werbung zu schalten und zu messen; und an unseren Sicherheitsanbieter für die unsichtbare Anti-Bot-Prüfung, die technische Signale wie Ihre IP-Adresse nur zu diesem Zweck verarbeitet.\\n\\nUm einen Beitrag anzuzeigen, fragt unser Server die öffentliche Seite von TikTok ab und, falls erforderlich, Zwischendienste, an die wir nur den von Ihnen gesuchten Link senden. Bilder und einige Downloads werden direkt von den Servern und Content Delivery Networks von TikTok geladen, die Ihre IP-Adresse wie bei jedem TikTok-Besuch erhalten; andere Downloads können über unseren Server laufen, der sie im Flug weiterleitet, ohne sie zu speichern. Wir werden außerdem Informationen, einschließlich IP-Adressen und Zeitstempel, im Rahmen gültiger rechtlicher Anfragen offenlegen, und gemäß unserer Null-Toleranz-Politik melden wir proaktiv jede Aktivität im Zusammenhang mit sexuellen Kindesmissbrauchsmaterialien den Strafverfolgungsbehörden und Organisationen wie dem NCMEC."
+          "p": "TikNoWatermark.app verkauft, vermietet oder tauscht Ihre personenbezogenen Daten nicht. Wir geben Informationen nur in begrenzten Fällen weiter: an Hosting- und Infrastruktur-Anbieter, die für den Betrieb der Website erforderlich sind; an unser Werbenetzwerk, das über Cookies und Kennungen Surfdaten erheben kann, um Werbung zu schalten und zu messen; und an unseren Sicherheitsanbieter für die unsichtbare Anti-Bot-Prüfung, die technische Signale wie Ihre IP-Adresse nur zu diesem Zweck verarbeitet.\\n\\nUm einen Beitrag anzuzeigen, fragt unser Server die öffentliche Seite von TikTok ab und, falls erforderlich, Zwischendienste, an die wir nur den von Ihnen gesuchten Link senden. Bilder und einige Downloads werden direkt von den Servern und Content Delivery Networks von TikTok geladen, die Ihre IP-Adresse wie bei jedem TikTok-Besuch erhalten; andere Downloads können über unseren Server laufen, der sie im Flug weiterleitet, ohne sie zu speichern. Wir werden außerdem Informationen, einschließlich IP-Adressen und Zeitstempel, im Rahmen gültiger rechtlicher Anfragen offenlegen, und gemäß unserer Null-Toleranz-Politik melden wir proaktiv jede Aktivität im Zusammenhang mit sexuellen Kindesmissbrauchsmaterialien den Strafverfolgungsbehörden und Organisationen wie dem NCMEC."
         },
         {
           "h": "10. Ihre Rechte (CCPA)",
-          "p": "Wenn Sie in Kalifornien wohnen, gewährt Ihnen der California Consumer Privacy Act zusätzliche Rechte: das Recht zu erfahren, welche personenbezogenen Informationen wir erheben, verwenden und weitergeben; das Recht, die Löschung Ihrer personenbezogenen Informationen zu verlangen; das Recht, der Verwendung zu widersprechen, wobei darauf hingewiesen wird, dass TiktMeta Ihre personenbezogenen Daten nicht verkauft, Sie jedoch verlangen können, dass Ihre Daten nicht für personalisierte Werbung verwendet werden; und das Recht auf Nichtdiskriminierung, was bedeutet, dass die Ausübung dieser Rechte die Qualität des von Ihnen erhaltenen Dienstes nicht beeinträchtigt. Um diese Rechte auszuüben, kontaktieren Sie uns über unsere Kontaktseite."
+          "p": "Wenn Sie in Kalifornien wohnen, gewährt Ihnen der California Consumer Privacy Act zusätzliche Rechte: das Recht zu erfahren, welche personenbezogenen Informationen wir erheben, verwenden und weitergeben; das Recht, die Löschung Ihrer personenbezogenen Informationen zu verlangen; das Recht, der Verwendung zu widersprechen, wobei darauf hingewiesen wird, dass TikNoWatermark.app Ihre personenbezogenen Daten nicht verkauft, Sie jedoch verlangen können, dass Ihre Daten nicht für personalisierte Werbung verwendet werden; und das Recht auf Nichtdiskriminierung, was bedeutet, dass die Ausübung dieser Rechte die Qualität des von Ihnen erhaltenen Dienstes nicht beeinträchtigt. Um diese Rechte auszuüben, kontaktieren Sie uns über unsere Kontaktseite."
         },
         {
           "h": "11. Datensicherheit",
@@ -676,7 +676,7 @@
         },
         {
           "h": "16. Links zu Websites von Dritten",
-          "p": "Unsere Website kann Links zu anderen Websites enthalten, die wir nicht betreiben, darunter TikTok, soziale Medien und Werbedienste. Wir haben keine Kontrolle über den Inhalt oder die Datenschutzpraktiken dieser Websites und empfehlen Ihnen, die Datenschutzrichtlinie jeder von Ihnen besuchten Website zu lesen. TiktMeta ist nicht verantwortlich für den Inhalt, die Datenschutzrichtlinien oder die Praktiken von Websites von Dritten."
+          "p": "Unsere Website kann Links zu anderen Websites enthalten, die wir nicht betreiben, darunter TikTok, soziale Medien und Werbedienste. Wir haben keine Kontrolle über den Inhalt oder die Datenschutzpraktiken dieser Websites und empfehlen Ihnen, die Datenschutzrichtlinie jeder von Ihnen besuchten Website zu lesen. TikNoWatermark.app ist nicht verantwortlich für den Inhalt, die Datenschutzrichtlinien oder die Praktiken von Websites von Dritten."
         },
         {
           "h": "17. Änderungen dieser Datenschutzrichtlinie",
@@ -699,7 +699,7 @@
     },
     "terms-of-service": {
       "subtitle": "Letzte Aktualisierung: 27. November 2026",
-      "intro": "Willkommen bei TiktMeta. Durch den Zugriff auf und die Nutzung unserer Website und der damit verbundenen Dienste (der „Dienst“) erklären Sie sich mit diesen Nutzungsbedingungen einverstanden. Wenn Sie mit einem Teil davon nicht einverstanden sind, nutzen Sie den Dienst nicht.",
+      "intro": "Willkommen bei TikNoWatermark.app. Durch den Zugriff auf und die Nutzung unserer Website und der damit verbundenen Dienste (der „Dienst“) erklären Sie sich mit diesen Nutzungsbedingungen einverstanden. Wenn Sie mit einem Teil davon nicht einverstanden sind, nutzen Sie den Dienst nicht.",
       "sections": [
         {
           "h": "1. Berechtigung",
@@ -707,7 +707,7 @@
         },
         {
           "h": "2. Beschreibung des Dienstes",
-          "p": "Der Dienst ist ein kostenloses Web-Tool, das es Nutzern ermöglicht, Videos von der Plattform TikTok herunterzuladen und Audio zu extrahieren. Der Dienst fungiert als technischer Mittler: Er verarbeitet öffentliche TikTok-Links und gibt die Mediendatei ohne Hinzufügen von Wasserzeichen zurück. TiktMeta hostt, speichert oder verbreitet keine Inhalte auf eigenen Servern über den für den Download erforderlichen Zeitraum hinaus.\\n\\nDer Dienst wird kostenlos „wie besehen“ und „wie verfügbar“ bereitgestellt. Wir behalten uns das Recht vor, jederzeit Funktionen zu ändern, auszusetzen oder einzustellen, mit oder ohne vorherige Ankündigung."
+          "p": "Der Dienst ist ein kostenloses Web-Tool, das es Nutzern ermöglicht, Videos von der Plattform TikTok herunterzuladen und Audio zu extrahieren. Der Dienst fungiert als technischer Mittler: Er verarbeitet öffentliche TikTok-Links und gibt die Mediendatei ohne Hinzufügen von Wasserzeichen zurück. TikNoWatermark.app hostt, speichert oder verbreitet keine Inhalte auf eigenen Servern über den für den Download erforderlichen Zeitraum hinaus.\\n\\nDer Dienst wird kostenlos „wie besehen“ und „wie verfügbar“ bereitgestellt. Wir behalten uns das Recht vor, jederzeit Funktionen zu ändern, auszusetzen oder einzustellen, mit oder ohne vorherige Ankündigung."
         },
         {
           "h": "3. Lizenz zur Nutzung",
@@ -715,10 +715,10 @@
         },
         {
           "h": "4. Zulässige Nutzung",
-          "p": "Durch die Nutzung von TiktMeta erklären Sie sich bereit, den Dienst verantwortungsvoll und im Einklang mit dem Gesetz zu nutzen. Sie erklären sich damit einverstanden, dass:",
+          "p": "Durch die Nutzung von TikNoWatermark.app erklären Sie sich bereit, den Dienst verantwortungsvoll und im Einklang mit dem Gesetz zu nutzen. Sie erklären sich damit einverstanden, dass:",
           "steps": [
             "Sie heruntergeladene Inhalte nur für persönliche und nicht kommerzielle Zwecke verwenden, es sei denn, Sie haben eine ausdrückliche Genehmigung des Rechteinhabers.",
-            "Es liegt in Ihrer Verantwortung zu überprüfen, ob Sie die erforderlichen Rechte haben, um Inhalte, die Sie über TiktMeta erhalten, herunterzuladen und zu verwenden.",
+            "Es liegt in Ihrer Verantwortung zu überprüfen, ob Sie die erforderlichen Rechte haben, um Inhalte, die Sie über TikNoWatermark.app erhalten, herunterzuladen und zu verwenden.",
             "Sie heruntergeladene Inhalte nicht weiterverbreiten, weiterverkaufen oder in irgendeiner Weise nutzen, die gegen die Rechte Dritter verstößt.",
             "Sie den Dienst nicht für illegale, betrügerische oder böswillige Zwecke nutzen.",
             "Sie den Betrieb des Dienstes nicht stören, einschließlich durch Bots, Crawler, automatisierte Skripte oder jede Methode, die eine übermäßige Belastung unserer Infrastruktur verursacht."
@@ -728,7 +728,7 @@
           "h": "5. Nutzerverhalten und Null-Toleranz-Politik",
           "p": "Das Folgende ist strikt und ausdrücklich verboten:",
           "steps": [
-            "Null-Toleranz gegenüber Material des sexuellen Missbrauchs von Kindern: Die Nutzung des Dienstes zum Herunterladen, Verarbeiten, Ansehen oder Verbreiten von Inhalten, die Minderjährige sexualisieren oder ausbeuten, ist absolut verboten. TiktMeta befürwortet, erleichtert oder beteiligt sich unter keinen Umständen an solchen Handlungen.",
+            "Null-Toleranz gegenüber Material des sexuellen Missbrauchs von Kindern: Die Nutzung des Dienstes zum Herunterladen, Verarbeiten, Ansehen oder Verbreiten von Inhalten, die Minderjährige sexualisieren oder ausbeuten, ist absolut verboten. TikNoWatermark.app befürwortet, erleichtert oder beteiligt sich unter keinen Umständen an solchen Handlungen.",
             "Die Nutzung des Dienstes zum Herunterladen geschützter Inhalte mit der Absicht, Urheberrechte zu verletzen.",
             "Das Erstellen konkurrierender Dienste, Repliken oder Derivate unter Verwendung unserer Infrastruktur oder unseres Codes.",
             "Das Umgehen, Deaktivieren oder Beeinträchtigen von Sicherheitsmaßnahmen, Nutzungslimits oder technischen Einschränkungen des Dienstes.",
@@ -737,19 +737,19 @@
             "Das Einbringen von Viren, Malware oder jedem Code, der dazu dient, die Funktionalität des Dienstes oder Dritter zu stören, zu beschädigen oder einzuschränken.",
             "Die Nutzung des Dienstes, um andere Nutzer oder Dritte zu belästigen, zu bedrohen oder zu schädigen."
           ],
-          "tip": "Rechtlicher Hinweis und Zusammenarbeit mit Strafverfolgungsbehörden: Wir behalten uns das Recht vor, den Dienst zu überwachen, IP-Adressen zu protokollieren und Aktivitäten zu analysieren, um verbotene Nutzungen zu erkennen. Wenn wir Downloads von Inhalten mit Minderjährigen in illegalen Situationen erkennen, wird TiktMeta den Zugriff des Verstößers dauerhaft sperren und mit der Bereitstellung von Protokollen, IP-Adressen und Zeitstempeln an die zuständigen Behörden und internationalen Organisationen zur Strafverfolgung zusammenarbeiten."
+          "tip": "Rechtlicher Hinweis und Zusammenarbeit mit Strafverfolgungsbehörden: Wir behalten uns das Recht vor, den Dienst zu überwachen, IP-Adressen zu protokollieren und Aktivitäten zu analysieren, um verbotene Nutzungen zu erkennen. Wenn wir Downloads von Inhalten mit Minderjährigen in illegalen Situationen erkennen, wird TikNoWatermark.app den Zugriff des Verstößers dauerhaft sperren und mit der Bereitstellung von Protokollen, IP-Adressen und Zeitstempeln an die zuständigen Behörden und internationalen Organisationen zur Strafverfolgung zusammenarbeiten."
         },
         {
           "h": "6. Geistiges Eigentum",
-          "p": "Alle Inhalte der TiktMeta-Website, einschließlich Design, Logos, Text, Grafiken, Quellcode, Schnittstellen und der Marke TiktMeta, sind ausschließliches Eigentum von TiktMeta und durch Urheberrechtsgesetze geschützt. Die nicht autorisierte Vervielfältigung, Änderung oder Nutzung ist verboten.\\n\\nÜber den Dienst heruntergeladene Videos gehören ihren jeweiligen Erstellern oder Rechteinhabern. TiktMeta erhebt keinen Anspruch auf Eigentum an diesen Inhalten. TikTok und sein Logo sind eingetragene Marken von ByteDance Ltd. TiktMeta ist nicht mit TikTok oder ByteDance verbunden, gesponsert oder assoziiert."
+          "p": "Alle Inhalte der TikNoWatermark.app-Website, einschließlich Design, Logos, Text, Grafiken, Quellcode, Schnittstellen und der Marke TikNoWatermark.app, sind ausschließliches Eigentum von TikNoWatermark.app und durch Urheberrechtsgesetze geschützt. Die nicht autorisierte Vervielfältigung, Änderung oder Nutzung ist verboten.\\n\\nÜber den Dienst heruntergeladene Videos gehören ihren jeweiligen Erstellern oder Rechteinhabern. TikNoWatermark.app erhebt keinen Anspruch auf Eigentum an diesen Inhalten. TikTok und sein Logo sind eingetragene Marken von ByteDance Ltd. TikNoWatermark.app ist nicht mit TikTok oder ByteDance verbunden, gesponsert oder assoziiert."
         },
         {
           "h": "7. Urheberrechtsrichtlinie (DMCA)",
-          "p": "TiktMeta respektiert die Urheberrechte Dritter und hält den Digital Millennium Copyright Act (DMCA) ein. Wenn Sie der Ansicht sind, dass Ihr Inhalt ohne Genehmigung über den Dienst verbreitet wird, lesen Sie unsere DMCA-Seite, um eine Verletzungsmeldung einzureichen. Wir bearbeiten gültige Meldungen innerhalb von maximal 48 Werktagen."
+          "p": "TikNoWatermark.app respektiert die Urheberrechte Dritter und hält den Digital Millennium Copyright Act (DMCA) ein. Wenn Sie der Ansicht sind, dass Ihr Inhalt ohne Genehmigung über den Dienst verbreitet wird, lesen Sie unsere DMCA-Seite, um eine Verletzungsmeldung einzureichen. Wir bearbeiten gültige Meldungen innerhalb von maximal 48 Werktagen."
         },
         {
           "h": "8. Haftungsbeschränkung",
-          "p": "Der Dienst wird „WIE BESEHEN“ und „WIE VERFÜGBAR“ ohne jegliche Garantie bereitgestellt, weder ausdrücklich noch stillschweigend, einschließlich, aber nicht beschränkt auf, Garantien der Marktgängigkeit, der Eignung für einen bestimmten Zweck und der Nichtverletzung. Wir garantieren nicht, dass der Dienst unterbrechungsfrei, fehlerfrei oder sicher ist. TiktMeta haftet in keinem Fall für:",
+          "p": "Der Dienst wird „WIE BESEHEN“ und „WIE VERFÜGBAR“ ohne jegliche Garantie bereitgestellt, weder ausdrücklich noch stillschweigend, einschließlich, aber nicht beschränkt auf, Garantien der Marktgängigkeit, der Eignung für einen bestimmten Zweck und der Nichtverletzung. Wir garantieren nicht, dass der Dienst unterbrechungsfrei, fehlerfrei oder sicher ist. TikNoWatermark.app haftet in keinem Fall für:",
           "steps": [
             "Direkte, indirekte, zufällige, spezielle oder Folgeschäden, die aus der Nutzung oder der Unmöglichkeit der Nutzung des Dienstes entstehen.",
             "Die Genauigkeit, Vollständigkeit oder Nützlichkeit des verarbeiteten Inhalts.",
@@ -762,15 +762,15 @@
         },
         {
           "h": "9. Freistellung",
-          "p": "Sie erklären sich damit einverstanden, TiktMeta, seine Eigentümer, Mitwirkenden und verbundenen Unternehmen von allen Ansprüchen, Forderungen, Verlusten oder Ausgaben (einschließlich angemessener Anwaltsgebühren) freizustellen, zu verteidigen und schadlos zu halten, die sich aus folgenden Gründen ergeben: (i) Ihrer Nutzung des Dienstes, (ii) Ihrem Verstoß gegen diese Bedingungen, (iii) Ihrem Verstoß gegen die Rechte Dritter oder (iv) jeglichem Inhalt, den Sie über den Dienst herunterladen oder teilen."
+          "p": "Sie erklären sich damit einverstanden, TikNoWatermark.app, seine Eigentümer, Mitwirkenden und verbundenen Unternehmen von allen Ansprüchen, Forderungen, Verlusten oder Ausgaben (einschließlich angemessener Anwaltsgebühren) freizustellen, zu verteidigen und schadlos zu halten, die sich aus folgenden Gründen ergeben: (i) Ihrer Nutzung des Dienstes, (ii) Ihrem Verstoß gegen diese Bedingungen, (iii) Ihrem Verstoß gegen die Rechte Dritter oder (iv) jeglichem Inhalt, den Sie über den Dienst herunterladen oder teilen."
         },
         {
           "h": "10. Werbung und Links von Dritten",
-          "p": "TiktMeta wird durch Werbung finanziert. Keine Werbung ist Teil des Download-Prozesses: Die Download-Schaltflächen sind die in den Ergebnissen von TiktMeta angezeigten und erfordern niemals eine Interaktion mit Werbung. Die Werbung kann personalisiert sein, und wenn Sie aus Europa zugreifen, wird sie nicht geladen, bevor Sie dem Hinweis zustimmen, den Sie in den Datenschutzeinstellungen im Fußzeil ändern können. Lesen Sie unsere Datenschutzrichtlinie für weitere Informationen zu Cookies und Werbung. Wir haben keine Kontrolle über den Inhalt von Anzeigen, die von Drittanbietern geschaltet werden."
+          "p": "TikNoWatermark.app wird durch Werbung finanziert. Keine Werbung ist Teil des Download-Prozesses: Die Download-Schaltflächen sind die in den Ergebnissen von TikNoWatermark.app angezeigten und erfordern niemals eine Interaktion mit Werbung. Die Werbung kann personalisiert sein, und wenn Sie aus Europa zugreifen, wird sie nicht geladen, bevor Sie dem Hinweis zustimmen, den Sie in den Datenschutzeinstellungen im Fußzeil ändern können. Lesen Sie unsere Datenschutzrichtlinie für weitere Informationen zu Cookies und Werbung. Wir haben keine Kontrolle über den Inhalt von Anzeigen, die von Drittanbietern geschaltet werden."
         },
         {
           "h": "11. Vertraulichkeit",
-          "p": "Ihre Nutzung des Dienstes unterliegt unserer Datenschutzrichtlinie, die Teil dieser Bedingungen ist. Durch die Nutzung von TiktMeta erklären Sie sich mit den darin beschriebenen Praktiken einverstanden."
+          "p": "Ihre Nutzung des Dienstes unterliegt unserer Datenschutzrichtlinie, die Teil dieser Bedingungen ist. Durch die Nutzung von TikNoWatermark.app erklären Sie sich mit den darin beschriebenen Praktiken einverstanden."
         },
         {
           "h": "12. Änderungen der Bedingungen",
@@ -786,7 +786,7 @@
         },
         {
           "h": "15. Gesamte Vereinbarung",
-          "p": "Diese Bedingungen stellen die gesamte Vereinbarung zwischen Ihnen und TiktMeta in Bezug auf die Nutzung des Dienstes dar und ersetzen alle vorherigen Vereinbarungen. Ein Verzicht auf eine Bestimmung stellt keinen Verzicht auf eine andere dar."
+          "p": "Diese Bedingungen stellen die gesamte Vereinbarung zwischen Ihnen und TikNoWatermark.app in Bezug auf die Nutzung des Dienstes dar und ersetzen alle vorherigen Vereinbarungen. Ein Verzicht auf eine Bestimmung stellt keinen Verzicht auf eine andere dar."
         },
         {
           "h": "Kontakt",
@@ -801,11 +801,11 @@
     },
     "dmca": {
       "subtitle": "Letzte Aktualisierung: 27. November 2026",
-      "intro": "TiktMeta respektiert die geistigen Eigentumsrechte Dritter und hält den Digital Millennium Copyright Act (DMCA) ein. Diese Seite erklärt, wie Sie eine Verletzungsmeldung einreichen, wie wir reagieren und wie Sie eine Gegenmeldung einreichen können.",
+      "intro": "TikNoWatermark.app respektiert die geistigen Eigentumsrechte Dritter und hält den Digital Millennium Copyright Act (DMCA) ein. Diese Seite erklärt, wie Sie eine Verletzungsmeldung einreichen, wie wir reagieren und wie Sie eine Gegenmeldung einreichen können.",
       "sections": [
         {
           "h": "1. Unsere Richtlinie",
-          "p": "TiktMeta respektiert die Urheberrechte Dritter und hält den Digital Millennium Copyright Act (DMCA) ein. Unser Dienst fungiert als technischer Mittler: Er verarbeitet öffentliche TikTok-Links und gibt nur die offiziellen Medien-URLs zurück, von denen aus Ihr Browser den Inhalt herunterlädt oder anzeigt. TiktMeta hostt, speichert oder überträgt keine Medien auf eigenen Servern.\\n\\nWenn Sie Rechteinhaber sind und der Ansicht sind, dass unser Dienst den unerlaubten Zugriff auf Ihren Inhalt erleichtert, können Sie uns eine Verletzungsmeldung gemäß dem unten beschriebenen Verfahren senden. Wir nehmen jede gültige Meldung ernst und reagieren schnell."
+          "p": "TikNoWatermark.app respektiert die Urheberrechte Dritter und hält den Digital Millennium Copyright Act (DMCA) ein. Unser Dienst fungiert als technischer Mittler: Er verarbeitet öffentliche TikTok-Links und gibt nur die offiziellen Medien-URLs zurück, von denen aus Ihr Browser den Inhalt herunterlädt oder anzeigt. TikNoWatermark.app hostt, speichert oder überträgt keine Medien auf eigenen Servern.\\n\\nWenn Sie Rechteinhaber sind und der Ansicht sind, dass unser Dienst den unerlaubten Zugriff auf Ihren Inhalt erleichtert, können Sie uns eine Verletzungsmeldung gemäß dem unten beschriebenen Verfahren senden. Wir nehmen jede gültige Meldung ernst und reagieren schnell."
         },
         {
           "h": "2. Wie Sie eine Verletzungsmeldung einreichen",
@@ -840,15 +840,15 @@
     },
     "cookie-policy": {
       "subtitle": "Letzte Aktualisierung: 27. November 2026",
-      "intro": "Diese Cookie-Richtlinie beschreibt die von TiktMeta verwendeten Speichertechnologien, warum wir sie verwenden und welche Wahlmöglichkeiten Sie haben, um sie zu steuern. Sie sollte zusammen mit unserer Datenschutzrichtlinie gelesen werden, die die allgemeine Verarbeitung personenbezogener Daten regelt.",
+      "intro": "Diese Cookie-Richtlinie beschreibt die von TikNoWatermark.app verwendeten Speichertechnologien, warum wir sie verwenden und welche Wahlmöglichkeiten Sie haben, um sie zu steuern. Sie sollte zusammen mit unserer Datenschutzrichtlinie gelesen werden, die die allgemeine Verarbeitung personenbezogener Daten regelt.",
       "sections": [
         {
           "h": "1. Was sind Cookies?",
-          "p": "Ein Cookie ist eine kleine Textdatei, die eine Website in Ihrem Browser platziert, wenn Sie sie besuchen. Seine Aufgabe ist es, der Website zu ermöglichen, sich zwischen einem Besuch und dem nächsten an etwas zu erinnern, etwa an eine von Ihnen gewählte Einstellung oder die Tatsache, dass Sie bereits eine Sicherheitsprüfung bestanden haben. Cookies können Sitzungscookies sein, die gelöscht werden, wenn Sie den Browser schließen, oder permanente Cookies, die für einen bestimmten Zeitraum gespeichert werden, und sie können Erstanbieter-Cookies sein, die von TiktMeta gesetzt werden, oder Drittanbieter-Cookies, die von einem anderen Dienst gesetzt werden, der auf unserer Seite geladen wird.\\n\\nNeben Cookies gibt es ähnliche Technologien wie localStorage, einen in den Browser integrierten Speicherbereich, der ähnlich funktioniert, aber nicht bei jeder Anfrage an den Server gesendet wird. In dieser gesamten Richtlinie verwenden wir das Wort Cookies, um all diese Technologien zusammenzufassen."
+          "p": "Ein Cookie ist eine kleine Textdatei, die eine Website in Ihrem Browser platziert, wenn Sie sie besuchen. Seine Aufgabe ist es, der Website zu ermöglichen, sich zwischen einem Besuch und dem nächsten an etwas zu erinnern, etwa an eine von Ihnen gewählte Einstellung oder die Tatsache, dass Sie bereits eine Sicherheitsprüfung bestanden haben. Cookies können Sitzungscookies sein, die gelöscht werden, wenn Sie den Browser schließen, oder permanente Cookies, die für einen bestimmten Zeitraum gespeichert werden, und sie können Erstanbieter-Cookies sein, die von TikNoWatermark.app gesetzt werden, oder Drittanbieter-Cookies, die von einem anderen Dienst gesetzt werden, der auf unserer Seite geladen wird.\\n\\nNeben Cookies gibt es ähnliche Technologien wie localStorage, einen in den Browser integrierten Speicherbereich, der ähnlich funktioniert, aber nicht bei jeder Anfrage an den Server gesendet wird. In dieser gesamten Richtlinie verwenden wir das Wort Cookies, um all diese Technologien zusammenzufassen."
         },
         {
-          "h": "2. Wie TiktMeta Cookies verwendet",
-          "p": "TiktMeta ist ein einfaches Tool: Es benötigt kein Konto, erstellt keine Nutzerprofile und verwendet nur ein kurzes technisches Cookie von uns selbst, den Anti-Bot-Verifizierungs-Pass. Die folgende Liste beschreibt alles, was auf Ihrem Gerät gespeichert werden kann, wenn Sie die Seite nutzen:",
+          "h": "2. Wie TikNoWatermark.app Cookies verwendet",
+          "p": "TikNoWatermark.app ist ein einfaches Tool: Es benötigt kein Konto, erstellt keine Nutzerprofile und verwendet nur ein kurzes technisches Cookie von uns selbst, den Anti-Bot-Verifizierungs-Pass. Die folgende Liste beschreibt alles, was auf Ihrem Gerät gespeichert werden kann, wenn Sie die Seite nutzen:",
           "steps": [
             "Einwilligungsprotokoll (localStorage, Erstanbieter): Merkt sich, ob Sie Werbung akzeptiert oder abgelehnt haben, damit wir Sie nicht auf jeder Seite fragen müssen. Außerhalb Europas merkt es sich, dass Sie den Cookie-Hinweis bereits gesehen haben. Dauer: 12 Monate.",
             "Verifizierungs-Pass (Cookie, HttpOnly, Erstanbieter): Sobald die Sicherheitsprüfung bestätigt hat, dass Ihr Browser kein Bot ist, verhindert er, dass Sie die Prüfung bei jeder Suche wiederholen. Er funktioniert nur für Ihre Verbindung und Ihren Browser. Dauer: 30 Minuten.",
@@ -861,15 +861,15 @@
         },
         {
           "h": "3. Kategorien von Cookies",
-          "p": "Wir gruppieren den Speicher, den wir verwenden, in drei Kategorien. Der wesentliche Speicher ist erforderlich, damit die Website funktioniert und geschützt wird: die Aufzeichnung Ihrer Werbeauswahl und der Anti-Bot-Verifizierungs-Pass, der erstellt wird, wenn die Sicherheitsprüfung bestätigt, dass Ihr Browser kein Bot ist. Diese erfordern keine Einwilligung, da sie notwendig sind, um Ihre Entscheidung zu respektieren und den Dienst sicher zu halten.\\n\\nDer analytische Speicher hilft uns zu verstehen, wie TiktMeta genutzt wird, zum Beispiel welche Seiten die meisten Besuche erhalten und wie lange die Seite zum Laden braucht. Wir verwenden datenschutzfreundliche Analysen, die mit aggregierten Daten arbeiten und keine Cookies setzen und einzelne Nutzer nicht über Websites hinweg verfolgen.\\n\\nDer Werbe-Speicher wird von unserem Werbenetzwerk gesetzt, das es uns ermöglicht, Werbung zu schalten und unsere Server- und Domainkosten zu decken. Er wird verwendet, um die Werbeleistung zu messen, zu vermeiden, dass Ihnen dieselbe Werbung zu oft angezeigt wird, und, je nach Anbieter, Werbung an Ihre Interessen anzupassen. Wenn Sie aus Europa zugreifen, wird er nicht geladen, bis Sie zustimmen."
+          "p": "Wir gruppieren den Speicher, den wir verwenden, in drei Kategorien. Der wesentliche Speicher ist erforderlich, damit die Website funktioniert und geschützt wird: die Aufzeichnung Ihrer Werbeauswahl und der Anti-Bot-Verifizierungs-Pass, der erstellt wird, wenn die Sicherheitsprüfung bestätigt, dass Ihr Browser kein Bot ist. Diese erfordern keine Einwilligung, da sie notwendig sind, um Ihre Entscheidung zu respektieren und den Dienst sicher zu halten.\\n\\nDer analytische Speicher hilft uns zu verstehen, wie TikNoWatermark.app genutzt wird, zum Beispiel welche Seiten die meisten Besuche erhalten und wie lange die Seite zum Laden braucht. Wir verwenden datenschutzfreundliche Analysen, die mit aggregierten Daten arbeiten und keine Cookies setzen und einzelne Nutzer nicht über Websites hinweg verfolgen.\\n\\nDer Werbe-Speicher wird von unserem Werbenetzwerk gesetzt, das es uns ermöglicht, Werbung zu schalten und unsere Server- und Domainkosten zu decken. Er wird verwendet, um die Werbeleistung zu messen, zu vermeiden, dass Ihnen dieselbe Werbung zu oft angezeigt wird, und, je nach Anbieter, Werbung an Ihre Interessen anzupassen. Wenn Sie aus Europa zugreifen, wird er nicht geladen, bis Sie zustimmen."
         },
         {
           "h": "4. Einwilligungshinweis (Europa)",
-          "p": "Wenn Sie TiktMeta aus der Europäischen Union, dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich oder der Türkei besuchen, je nach Zeitzone Ihres Geräts oder dem Land, von dem aus Sie zugreifen, zeigen wir einen Hinweis mit gleichberechtigten Buttons Akzeptieren und Ablehnen an. Bis Sie sich entscheiden, wird keine Werbung geladen und keine Werbe-Cookies gespeichert. Das bloße Surfen auf der Website zählt nicht als Einwilligung. In dieser Richtlinie bezeichnen wir diese Länder als Europa.\\n\\nWenn Sie zustimmen, laden wir die Werbung. Wenn Sie ablehnen, wird sie nicht geladen und wir fragen Sie für 12 Monate nicht erneut. Im Rest der Welt laden die Anzeigen immer und wir zeigen einen einmaligen Informationshinweis an; wenn Sie keine Werbe-Cookies möchten, können Sie diese in den Einstellungen Ihres Browsers oder mit einem Werbeblocker blockieren. Ihre Auswahl wird in Ihrem Browser gespeichert und Sie können sie jederzeit über den Link Datenschutzeinstellungen im Fußzeil ändern. Wenn Sie Ihre Einwilligung zurückziehen, laden wir die Seite neu, sodass die Werbung nicht mehr geladen wird, und bereits gespeicherte Cookies können über die Einstellungen Ihres Browsers gelöscht werden."
+          "p": "Wenn Sie TikNoWatermark.app aus der Europäischen Union, dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich oder der Türkei besuchen, je nach Zeitzone Ihres Geräts oder dem Land, von dem aus Sie zugreifen, zeigen wir einen Hinweis mit gleichberechtigten Buttons Akzeptieren und Ablehnen an. Bis Sie sich entscheiden, wird keine Werbung geladen und keine Werbe-Cookies gespeichert. Das bloße Surfen auf der Website zählt nicht als Einwilligung. In dieser Richtlinie bezeichnen wir diese Länder als Europa.\\n\\nWenn Sie zustimmen, laden wir die Werbung. Wenn Sie ablehnen, wird sie nicht geladen und wir fragen Sie für 12 Monate nicht erneut. Im Rest der Welt laden die Anzeigen immer und wir zeigen einen einmaligen Informationshinweis an; wenn Sie keine Werbe-Cookies möchten, können Sie diese in den Einstellungen Ihres Browsers oder mit einem Werbeblocker blockieren. Ihre Auswahl wird in Ihrem Browser gespeichert und Sie können sie jederzeit über den Link Datenschutzeinstellungen im Fußzeil ändern. Wenn Sie Ihre Einwilligung zurückziehen, laden wir die Seite neu, sodass die Werbung nicht mehr geladen wird, und bereits gespeicherte Cookies können über die Einstellungen Ihres Browsers gelöscht werden."
         },
         {
           "h": "5. Ihre Einwilligung und wie Sie sie ändern",
-          "p": "TiktMeta verlangt keine Erlaubnis, um Ihnen Benachrichtigungen anzuzeigen. Wenn Sie diese Erlaubnis zuvor erteilt haben, können Sie sie jederzeit in den Einstellungen Ihres Browsers widerrufen.\\n\\nSie können Ihre Werbeauswahl jederzeit über den Link Datenschutzeinstellungen im Fußzeil ändern und alle bestehenden Cookies in den Einstellungen Ihres Browsers löschen. Rechtsgrundlage: Wenn Sie sich in der Europäischen Union befinden, werden Werbe-Cookies auf der Grundlage Ihrer Einwilligung verwendet, während wesentliche Cookies auf unserem berechtigten Interesse beruhen, einen sicheren und funktionierenden Dienst bereitzustellen. Wenn das lokale Gesetz klare Informationen und eine vorherige Einwilligung für nicht von der Einwilligung befreite Cookies verlangt, befolgen wir dies."
+          "p": "TikNoWatermark.app verlangt keine Erlaubnis, um Ihnen Benachrichtigungen anzuzeigen. Wenn Sie diese Erlaubnis zuvor erteilt haben, können Sie sie jederzeit in den Einstellungen Ihres Browsers widerrufen.\\n\\nSie können Ihre Werbeauswahl jederzeit über den Link Datenschutzeinstellungen im Fußzeil ändern und alle bestehenden Cookies in den Einstellungen Ihres Browsers löschen. Rechtsgrundlage: Wenn Sie sich in der Europäischen Union befinden, werden Werbe-Cookies auf der Grundlage Ihrer Einwilligung verwendet, während wesentliche Cookies auf unserem berechtigten Interesse beruhen, einen sicheren und funktionierenden Dienst bereitzustellen. Wenn das lokale Gesetz klare Informationen und eine vorherige Einwilligung für nicht von der Einwilligung befreite Cookies verlangt, befolgen wir dies."
         },
         {
           "h": "6. Cookies in Ihrem Browser verwalten",
@@ -877,7 +877,7 @@
         },
         {
           "h": "7. Cookies von Drittanbietern und externe Links",
-          "p": "Die Datenverarbeitung durch unsere Werbe- und Analyseanbieter unterliegt ihren eigenen Datenschutzrichtlinien, über die TiktMeta keine Kontrolle hat. Ebenso enthält unsere Website Links zu externen Seiten, einschließlich TikTok, sozialen Medien und Hilferessourcen, die möglicherweise ihre eigenen Cookies setzen, wenn Sie sie besuchen. Wir empfehlen Ihnen, die Cookie-Richtlinie jeder Website zu lesen, die Sie von TiktMeta aus aufrufen."
+          "p": "Die Datenverarbeitung durch unsere Werbe- und Analyseanbieter unterliegt ihren eigenen Datenschutzrichtlinien, über die TikNoWatermark.app keine Kontrolle hat. Ebenso enthält unsere Website Links zu externen Seiten, einschließlich TikTok, sozialen Medien und Hilferessourcen, die möglicherweise ihre eigenen Cookies setzen, wenn Sie sie besuchen. Wir empfehlen Ihnen, die Cookie-Richtlinie jeder Website zu lesen, die Sie von TikNoWatermark.app aus aufrufen."
         },
         {
           "h": "8. Änderungen dieser Richtlinie",
@@ -885,7 +885,7 @@
         },
         {
           "h": "9. Kontakt",
-          "p": "Wenn Sie Fragen dazu haben, wie TiktMeta Cookies verwendet, kontaktieren Sie uns über unsere Kontaktseite, und wir helfen Ihnen gerne weiter."
+          "p": "Wenn Sie Fragen dazu haben, wie TikNoWatermark.app Cookies verwendet, kontaktieren Sie uns über unsere Kontaktseite, und wir helfen Ihnen gerne weiter."
         }
       ],
       "cta": {
@@ -898,7 +898,7 @@
   "faqPage": [
     [
       "Ist das Herunterladen von TikTok-Videos kostenlos?",
-      "Ja. TiktMeta ist zu 100 % kostenlos, ohne Anmeldung und ohne Abos."
+      "Ja. TikNoWatermark.app ist zu 100 % kostenlos, ohne Anmeldung und ohne Abos."
     ],
     [
       "Muss ich eine App installieren?",
@@ -1023,7 +1023,7 @@
       ]
     },
     "responsible": "Das Tool erleichtert das Herunterladen öffentlicher Inhalte von TikTok. Nutzer sind verantwortlich für die Einhaltung von Urheberrechtsgesetzen und TikToks Nutzungsbedingungen. Wir empfehlen, heruntergeladene Inhalte für den persönlichen Gebrauch zu verwenden, dem ursprünglichen Ersteller Anerkennung zu geben oder eine Erlaubnis für kommerzielle Nutzung einzuholen. Wir fördern keine Urheberrechtsverletzungen.",
-    "featuresTitle": "Warum TiktMeta wählen?"
+    "featuresTitle": "Warum TikNoWatermark.app wählen?"
   },
   "toolPage": {
     "features": [
@@ -1050,7 +1050,7 @@
     ],
     "compat": {
       "title": "Kompatibilität",
-      "lead": "TiktMeta ist ein Web-Tool: Es funktioniert auf jedem Gerät mit einem modernen Browser. Es gibt keine Versionen zum Installieren und keine Unterschiede zwischen den Plattformen.",
+      "lead": "TikNoWatermark.app ist ein Web-Tool: Es funktioniert auf jedem Gerät mit einem modernen Browser. Es gibt keine Versionen zum Installieren und keine Unterschiede zwischen den Plattformen.",
       "items": [
         [
           "iPhone und iPad",
@@ -1078,7 +1078,7 @@
         ]
       ]
     },
-    "responsible": "TiktMeta macht es einfach, öffentliche Inhalte von TikTok herunterzuladen. Nutzer sind verantwortlich für die Einhaltung von Urheberrechtsgesetzen und TikToks Nutzungsbedingungen. Wir empfehlen, heruntergeladene Inhalte für den persönlichen Gebrauch zu verwenden, dem ursprünglichen Ersteller Anerkennung zu geben oder eine Erlaubnis für kommerzielle Nutzung einzuholen. Wir fördern keine Urheberrechtsverletzungen."
+    "responsible": "TikNoWatermark.app macht es einfach, öffentliche Inhalte von TikTok herunterzuladen. Nutzer sind verantwortlich für die Einhaltung von Urheberrechtsgesetzen und TikToks Nutzungsbedingungen. Wir empfehlen, heruntergeladene Inhalte für den persönlichen Gebrauch zu verwenden, dem ursprünglichen Ersteller Anerkennung zu geben oder eine Erlaubnis für kommerzielle Nutzung einzuholen. Wir fördern keine Urheberrechtsverletzungen."
   },
   "toolTitles": {
     "tiktok-video-downloader": "TikTok Video Downloader",
@@ -1202,8 +1202,8 @@
     "can-you-download-tiktok-without-app": "Kann man TikTok ohne App herunterladen",
     "tiktok-downloader-vs-screen-recording": "TikTok-Downloader vs. Bildschirmaufnahme",
     "best-tiktok-downloader-in-2026": "Bester TikTok-Downloader 2026",
-    "tiksnap-vs-tiktmeta-comparison": "Tiksnap vs. TiktMeta Vergleich",
-    "snaptik-vs-tiktmeta-comparison": "SnapTik vs. TiktMeta Vergleich",
+    "tiksnap-vs-tiktmeta-comparison": "Tiksnap vs. TikNoWatermark.app Vergleich",
+    "snaptik-vs-tiktmeta-comparison": "SnapTik vs. TikNoWatermark.app Vergleich",
     "tiktok-copyright-rules-you-must-know": "TikTok-Urheberrechtsregeln, die man kennen muss",
     "how-to-give-credit-to-tiktok-creator": "Wie man dem TikTok-Ersteller Anerkennung gibt",
     "how-to-use-downloaded-tiktok-for-school": "Wie man heruntergeladenes TikTok für die Schule nutzt",
@@ -1222,16 +1222,16 @@
     "fix-blurry-tiktok-videos": "Wie man unscharfe TikTok-Videos behebt",
     "tiktok-upload-quality-settings": "TikTok-Uploadqualität Einstellungen",
     "top-10-tiktok-downloaders-2026": "Top 10 TikTok Downloader 2026",
-    "tiktmeta-vs-snaptik": "TiktMeta vs SnapTik",
-    "tiktmeta-vs-ssstik": "TiktMeta vs SSSTik",
-    "tiktmeta-vs-savefrom": "TiktMeta vs SaveFrom",
+    "tiktmeta-vs-snaptik": "TikNoWatermark.app vs SnapTik",
+    "tiktmeta-vs-ssstik": "TikNoWatermark.app vs SSSTik",
+    "tiktmeta-vs-savefrom": "TikNoWatermark.app vs SaveFrom",
     "browser-vs-apk-tiktok-downloader": "Browser vs APK für TikTok Downloader",
-    "alternative-for-snaptik": "Beste SnapTik-Alternative: TiktMeta",
-    "alternative-for-tiksnap": "Beste TikSnap-Alternative: TiktMeta",
-    "alternative-for-savefrom": "Beste SaveFrom-Alternative: TiktMeta",
-    "alternative-for-ssstik": "Beste SSSTik-Alternative: TiktMeta",
-    "alternative-for-tikmate": "Beste TikMate-Alternative: TiktMeta",
-    "alternative-for-trendsee": "Beste TrendSee-Alternative: TiktMeta"
+    "alternative-for-snaptik": "Beste SnapTik-Alternative: TikNoWatermark.app",
+    "alternative-for-tiksnap": "Beste TikSnap-Alternative: TikNoWatermark.app",
+    "alternative-for-savefrom": "Beste SaveFrom-Alternative: TikNoWatermark.app",
+    "alternative-for-ssstik": "Beste SSSTik-Alternative: TikNoWatermark.app",
+    "alternative-for-tikmate": "Beste TikMate-Alternative: TikNoWatermark.app",
+    "alternative-for-trendsee": "Beste TrendSee-Alternative: TikNoWatermark.app"
   },
   "toolSlugs": {
     "tiktok-video-downloader": "tiktok-herunterladen",

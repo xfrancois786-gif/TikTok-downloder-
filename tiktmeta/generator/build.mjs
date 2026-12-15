@@ -8,6 +8,7 @@ import { LOCALES, DEFAULT_LOCALE, lp, RTL, hreflangTag } from './i18n.mjs';
 import { localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import * as T from './templates.mjs';
 import { CSS, MAIN_JS, DL_JS, LOGO, OG, HERO, JPG_B64, MIN_CSS, MIN_MAIN_JS, MIN_DL_JS } from './assets.mjs';
+import { LOGO_PNG_B64 } from './logo-b64.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT = join(__dirname, '..', 'frontend');
@@ -83,13 +84,17 @@ async function writeAssets() {
   await w('assets/js/main.js', MIN_MAIN_JS);
   await w('assets/js/downloader.js', MIN_DL_JS);
   await w('assets/img/logo.svg', LOGO);
+  await w('assets/img/logo.png', Buffer.from(LOGO_PNG_B64, 'base64'));
   await w('assets/img/og-image.svg', OG);
   await w('assets/img/hero.svg', HERO);
-  await w('assets/img/og-image.jpg', Buffer.from(JPG_B64, 'base64'));
+  await w('assets/img/og-image.png', Buffer.from(LOGO_PNG_B64, 'base64'));
+  await w('assets/img/og-image.jpg', Buffer.from(LOGO_PNG_B64, 'base64'));
   await w('assets/img/hero.jpg', Buffer.from(JPG_B64, 'base64'));
   await w('favicon.svg', LOGO);
-  await w('favicon.ico', Buffer.from(JPG_B64, 'base64'));
-  await w('manifest.json', JSON.stringify({ name: 'TiktMeta', short_name: 'TiktMeta', start_url: '/', display: 'standalone', background_color: '#0b0b10', theme_color: '#e11d48', icons: [{ src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' }] }, null, 2));
+  await w('favicon.png', Buffer.from(LOGO_PNG_B64, 'base64'));
+  await w('favicon.ico', Buffer.from(LOGO_PNG_B64, 'base64'));
+  await w('apple-touch-icon.png', Buffer.from(LOGO_PNG_B64, 'base64'));
+  await w('manifest.json', JSON.stringify({ name: 'TikNoWatermark.app', short_name: 'TikNoWatermark', start_url: '/', display: 'standalone', background_color: '#0b0b10', theme_color: '#e11d48', icons: [{ src: '/favicon.png', sizes: 'any', type: 'image/png' }] }, null, 2));
   await w('404.html', T.notFound());
   await w('feed.xml', buildFeed());
 }

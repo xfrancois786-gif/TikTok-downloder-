@@ -1,4 +1,4 @@
-// TiktMeta i18n — locales + UI strings.
+// TikNoWatermark.app i18n — locales + UI strings.
 // English is the default (served at root). Other locales are subfolders.
 
 export const DEFAULT_LOCALE = 'en';
