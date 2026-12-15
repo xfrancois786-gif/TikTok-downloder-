@@ -1017,6 +1017,10 @@
         [
           "Does it work with private videos or private accounts?",
           "No, and it is a deliberate decision, not a technical gap we plan to fix. The tool only accesses what TikTok serves publicly without logging in. If a creator set their account to private or limited a video to friends, that privacy setting is respected. The same goes for deleted videos: since we keep copies of nothing, if the content is no longer on TikTok, there is nothing to download."
+        ],
+        [
+          "Why do some TikTok videos only download with a watermark?",
+          "When a creator uploads a video, TikTok may only expose a watermarked rendition for that post (for example, for certain regions, duets, stitches, or age-restricted content). TiktNoWatermark.app returns the highest-quality, cleanest file TikTok actually serves for that link — it cannot create a watermark-free copy that TikTok never provided. If the result still shows a watermark, that is the source file TikTok delivered, not a limitation of this tool. Trying a different mirror or the original creator upload is the only way to obtain a clean version in that case."
         ]
       ]
     },
