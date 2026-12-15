@@ -52,6 +52,7 @@ const socialIconSvg = (s) => s.stroke
   : `<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${s.path}"/></svg>`;
 const WEBSITE_LD = {
   '@context': 'https://schema.org',
+  '@id': DOMAIN + '/#website',
   '@type': 'WebSite',
   name: SITE,
   url: DOMAIN + '/',
@@ -84,7 +85,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   const robots = noindex
     ? '<meta name="robots" content="noindex, follow" />'
     : '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />';
-  const graph = [orgLd(locale), WEBSITE_LD, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
+  const graph = [orgLd(locale), WEBSITE_LD, { '@context': 'https://schema.org', '@type': 'WebPage', '@id': canonical + '#webpage', url: canonical, name: title, description: metaDesc, inLanguage: hreflangTag(locale), isPartOf: { '@id': DOMAIN + '/#website' }, datePublished: '2026-12-15', dateModified: '2026-12-15', primaryImageOfPage: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/og-image.webp' } }, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
   const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
   return `<!doctype html>
 <html lang="${hreflangTag(locale)}" dir="${RTL.has(locale) ? 'rtl' : 'ltr'}">
