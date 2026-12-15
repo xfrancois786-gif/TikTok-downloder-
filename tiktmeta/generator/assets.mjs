@@ -97,7 +97,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .footer-col a{display:block;color:var(--muted);font-size:14px;padding:3px 0}
 .footer-about .brand{margin-bottom:10px;display:flex;align-items:center;gap:10px}
 .brand-mark{height:28px;width:auto;display:block}
-.tm-logo{height:20px;width:auto;display:block}
+.tm-logo{height:40px;width:auto;display:block}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 .badge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--muted)}
 .fineprint{color:var(--muted);font-size:13px;margin:4px 0}
