@@ -19,7 +19,7 @@ export function buildToolJsonLd({ locale, origin, tool, breadcrumbs, faqs, featu
     operatingSystem: ['Windows', 'macOS', 'Linux', 'Android', 'iOS'],
     browserRequirements: 'Requires JavaScript. Requires HTML5.',
     isAccessibleForFree: true,
-    screenshot: origin + '/assets/img/og-image.png',
+    screenshot: origin + '/assets/img/og-image.webp',
     softwareHelp: { '@type': 'CreativeWork', url: locale && locale !== 'en' ? `${origin}/${locale}/` : `${origin}/` },
     publisher: { '@id': origin + '/#organization' },
     offers: {

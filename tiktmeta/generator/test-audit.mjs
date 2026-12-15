@@ -260,7 +260,7 @@ console.log('\n=== 14. SoftwareApplication schema integrity ===');
       assert(apps[0].featureList[0].length > 40, `${loc} homepage featureList uses full descriptive sentences`);
       assert(typeof apps[0]['@id'] === 'string' && apps[0]['@id'].endsWith('#webapp'), `${loc} homepage SoftwareApplication @id #webapp`);
       assert(Array.isArray(apps[0]['@type']) && apps[0]['@type'].includes('WebApplication'), `${loc} homepage SoftwareApplication also WebApplication`);
-      assert(typeof apps[0].screenshot === 'string' && apps[0].screenshot.endsWith('/assets/img/og-image.png'), `${loc} homepage SoftwareApplication screenshot`);
+      assert(typeof apps[0].screenshot === 'string' && apps[0].screenshot.endsWith('/assets/img/og-image.webp'), `${loc} homepage SoftwareApplication screenshot`);
       assert(apps[0].softwareHelp && apps[0].softwareHelp['@type'] === 'CreativeWork' && apps[0].softwareHelp.url, `${loc} homepage SoftwareApplication softwareHelp`);
       const orgs = parseOrg(homeHtml);
       assert(orgs.length >= 1 && !!orgs[0].description, `${loc} Organization has description`);
