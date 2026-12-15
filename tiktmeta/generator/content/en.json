@@ -1021,16 +1021,12 @@
           "First, check that the link points to a specific post, not a profile, and that the video is public. On iPhone, use Safari, since it is the browser that handles downloads on iOS. If your browser warns that it blocked an automatic download, allow it from the notice next to the address bar. If none of that works, copy the link again from TikTok's Share button and try once more; the short vm.tiktok.com and vt.tiktok.com links work too."
         ],
         [
-          "Why is a video sometimes only available with a watermark?",
-          "Because in some cases TikTok only exposes the logo-stamped copy of a particular video publicly. It happens with certain older videos, with restrictions the creator turned on, or with occasional changes in how TikTok serves its files. When that happens, the tool offers the best version that actually exists at that moment, instead of trying to erase the logo with editing, which always degrades the image. Sometimes it resolves itself if you copy the link again from the app or try a while later."
+          "Why do some TikTok videos only download with a watermark?",
+          "When a creator uploads a video, TikTok may only expose a watermarked rendition for that post (for example, for certain regions, duets, stitches, or age-restricted content). TiktNoWatermark.app returns the highest-quality, cleanest file TikTok actually serves for that link — it cannot create a watermark-free copy that TikTok never provided. If the result still shows a watermark, that is the source file TikTok delivered, not a limitation of this tool. Sometimes copying the link again from the app or trying a while later resolves it. Trying a different mirror or the original creator upload is the only way to obtain a clean version in that case."
         ],
         [
           "Does it work with private videos or private accounts?",
           "No, and it is a deliberate decision, not a technical gap we plan to fix. The tool only accesses what TikTok serves publicly without logging in. If a creator set their account to private or limited a video to friends, that privacy setting is respected. The same goes for deleted videos: since we keep copies of nothing, if the content is no longer on TikTok, there is nothing to download."
-        ],
-        [
-          "Why do some TikTok videos only download with a watermark?",
-          "When a creator uploads a video, TikTok may only expose a watermarked rendition for that post (for example, for certain regions, duets, stitches, or age-restricted content). TiktNoWatermark.app returns the highest-quality, cleanest file TikTok actually serves for that link — it cannot create a watermark-free copy that TikTok never provided. If the result still shows a watermark, that is the source file TikTok delivered, not a limitation of this tool. Trying a different mirror or the original creator upload is the only way to obtain a clean version in that case."
         ]
       ]
     },
