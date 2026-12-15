@@ -10,6 +10,7 @@ import { buildToolJsonLd } from './lib/schema/toolSchema.mjs';
 const SITE = 'TikNoWatermark.app';
 const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiknowatermark.app').replace(/\/$/, '');
 const ASSET_V = process.env.ASSET_V || 'v1';
+const GA_ID = process.env.GA_MEASUREMENT_ID || 'G-KPJHHSDQDE';
 
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -125,6 +126,8 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
     .comparison-table td:first-child{font-weight:600}
   </style>
   ${ld}
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');</script>
 </head>`;
 }
 
