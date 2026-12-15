@@ -8,7 +8,7 @@ import { icon, CATEGORY_ICON } from './icons.mjs';
 import { buildToolJsonLd } from './lib/schema/toolSchema.mjs';
 
 const SITE = 'TikNoWatermark.app';
-const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.com').replace(/\/$/, '');
+const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiknowatermark.app').replace(/\/$/, '');
 const ASSET_V = process.env.ASSET_V || 'v1';
 
 const esc = (s) =>
