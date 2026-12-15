@@ -46,7 +46,7 @@ export const UI = {
       home: 'Home', tools: 'Tools', blog: 'Blog', howto: 'How to Use',
       about: 'About', contact: 'Contact', faq: 'FAQ',
     },
-    metaDescription: 'Free TikTok downloader — save videos without watermark in HD/original quality, plus MP3, photos and stories. No sign-up or app; paste a link to download.',
+    metaDescription: 'Free TikTok downloader — save videos, photos and content without watermark in HD quality, plus MP3. No sign-up or app; paste a link.',
     hero: {
       title: 'TikTok Downloader — Download Videos Without Watermark · Free',
       subtitle:
