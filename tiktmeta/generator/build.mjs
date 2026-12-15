@@ -8,7 +8,7 @@ import { LOCALES, DEFAULT_LOCALE, lp, RTL, hreflangTag } from './i18n.mjs';
 import { localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import * as T from './templates.mjs';
 import { CSS, MAIN_JS, DL_JS, LOGO, OG, HERO, JPG_B64, MIN_CSS, MIN_MAIN_JS, MIN_DL_JS } from './assets.mjs';
-import { LOGO_PNG_B64, LOGO_WEBP_B64 } from './logo-b64.mjs';
+import { LOGO_PNG_B64, LOGO_WEBP_B64, LOGO_SM_WEBP_B64 } from './logo-b64.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT = join(__dirname, '..', 'frontend');
@@ -85,6 +85,7 @@ async function writeAssets() {
   await w('assets/js/downloader.js', MIN_DL_JS);
   await w('assets/img/logo.png', Buffer.from(LOGO_PNG_B64, 'base64'));
   await w('assets/img/logo.webp', Buffer.from(LOGO_WEBP_B64, 'base64'));
+  await w('assets/img/logo-sm.webp', Buffer.from(LOGO_SM_WEBP_B64, 'base64'));
   await w('assets/img/og-image.png', Buffer.from(LOGO_PNG_B64, 'base64'));
   await w('assets/img/og-image.webp', Buffer.from(LOGO_WEBP_B64, 'base64'));
   await w('assets/img/hero.svg', HERO);

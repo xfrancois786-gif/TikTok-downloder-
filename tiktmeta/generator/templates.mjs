@@ -151,7 +151,7 @@ function footer(locale) {
   }).join('')}</nav>`;
   return `<footer class="site-footer"><div class="wrap footer-grid">
         <div class="footer-col footer-about">
-          <div class="brand"><img class="brand-mark" src="/assets/img/logo.webp" alt="${SITE} logo" height="28" /></div>
+          <div class="brand"><img class="brand-mark" src="/assets/img/logo-sm.webp" alt="${SITE} logo" height="28" srcset="/assets/img/logo-sm.webp 1x, /assets/img/logo.webp 2x" /></div>
           <p class="muted">${ui.footer.tagline}</p>
           <div class="badges"><span class="badge">${icon('shield', 14, 'ico')}${ui.common.safePrivate}</span><span class="badge">${icon('user-check', 14, 'ico')}${ui.common.noReg}</span></div>
           <p class="fineprint">© 2026 ${SITE}. ${esc(ui.common.rights)}</p>
