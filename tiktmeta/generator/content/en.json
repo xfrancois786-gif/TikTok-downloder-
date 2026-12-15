@@ -122,7 +122,7 @@
       "steps": [
         [
           "Open TikTok",
-          "Find the video you want to save in the app or on tiktok.com."
+          "Find the video, slideshow, photo carousel, or story you want to save in the app or on tiktok.com."
         ],
         [
           "Copy the link",
@@ -130,7 +130,7 @@
         ],
         [
           "Paste & download",
-          "Paste the link above — downloading starts automatically, then choose your format."
+          "Paste the URL above — downloading starts automatically, then choose HD MP4, MP3 audio, or images."
         ]
       ]
     },
@@ -303,7 +303,7 @@
             "Open TikTok and find the video, carousel, or story you want to save, in the app or on tiktok.com.",
             "Copy the link: tap Share → Copy link. The app's short vm.tiktok.com and vt.tiktok.com links work too.",
             "Paste the URL into the field above and press Search to read the post.",
-            "Download: choose HD Video, MP3, or images. The file goes straight to your device."
+            "Download: choose HD Video, MP3, or images. The file goes straight to your device as MP4, MP3, or JPG/PNG."
           ]
         },
         {
@@ -324,7 +324,7 @@
           "steps": [
             "Open TikTok, find the video, and tap Share → Copy link.",
             "Open Chrome (or your usual browser), go to TikNoWatermark.app, and long-press the search field to choose Paste.",
-            "Tap Search and pick your format. The first time, the browser may ask permission to download files or access storage: accept it, since it only asks once.",
+            "Tap Search and pick your format: HD Video (MP4) or MP3 Audio. The first time, the browser may ask permission to download files or access storage: accept it, since it only asks once.",
             "The file ends up in the Download folder of your internal storage. MP4 videos show up in your Gallery app or Google Photos as soon as the system indexes them, usually within seconds.",
             "If you do not see it in the gallery, open your phone's Files app, go to Downloads, and open it from there. You can also move it to Movies or DCIM to keep things tidy."
           ],
@@ -919,17 +919,27 @@
     "features": [
       {
         "icon": "video",
-        "title": "No Watermark",
-        "text": "You get the creator's original version — the same clean file TikTok plays inside the app, not the logo-stamped copy the Save button generates. It is ready for your personal archive or for re-editing your own content, with no overlay to crop or cover."
+        "title": "No Watermark — Clean MP4",
+        "text": "You get the creator's original version — the same clean file TikTok plays inside the app, not the logo-stamped copy the Save button generates. It is ready for your personal archive or for re-editing your own content, with no overlay to crop or cover. Remove watermark instantly."
       },
       {
         "icon": "zap",
-        "title": "HD Quality",
+        "title": "HD / 1080p Quality",
         "text": "The file downloads exactly as it was published, with no re-compression. If the creator uploaded 1080p, you get 1080p; if they filmed in 720p, that is the real ceiling. What you see in the app is what you save, with no intermediate step to degrade the image."
       },
       {
+        "icon": "music",
+        "title": "MP3 Audio & Sound Extraction",
+        "text": "Extract the audio track from any TikTok video as a high-quality MP3 file. Save music, voice-overs, or sounds for offline listening or remixing — free, no login required."
+      },
+      {
+        "icon": "image",
+        "title": "Slideshow, Photo & Carousel Support",
+        "text": "Download TikTok slideshows and carousels as individual images (JPG/PNG). Each photo is saved in its original resolution without watermark, ready for your gallery or editing."
+      },
+      {
         "icon": "user-check",
-        "title": "Free, No Sign-up",
+        "title": "Free, No Sign-up, No Login",
         "text": "No accounts, no subscriptions, no per-download charges. Save your content as many times as you need, always free. We only apply a light anti-abuse protection that normal use never notices, so the tool stays fast and available for everyone."
       },
       {
@@ -970,11 +980,11 @@
         },
         {
           "h": "What Quality Do You Actually Get?",
-          "p": "Whatever the creator uploaded, no more and no less. TikTok stores videos as MP4 with the H.264 codec, usually in vertical 1080 by 1920 when posted from a recent phone. The tool locates the best available version of that file, and that is the one you download, with no intermediate steps to degrade the image.\n\nNow the honest part. If the creator filmed in 720p, posted from a third-party app, or TikTok re-compressed the upload, there is no 1080p copy on any server. No downloader can enhance a video beyond its original, and anyone promising that is just upscaling the image, which only inflates the file size and blurs it."
+          "p": "Whatever the creator uploaded, no more and no less. TikTok stores videos as MP4 (H.264 codec), usually in vertical 1080 by 1920 when posted from a recent phone. The tool locates the best available version of that file, and that is the one you download, with no intermediate steps to degrade the image.\n\nNow the honest part. If the creator filmed in 720p, posted from a third-party app, or TikTok re-compressed the upload, there is no 1080p copy on any server. No downloader can enhance a video beyond its original - we do not upscale, we just deliver the original MP4/HD file., and anyone promising that is just upscaling the image, which only inflates the file size and blurs it."
         },
         {
           "h": "What It Cannot Do",
-          "p": "Private videos or private accounts: no, and it is deliberate, not a technical limitation we plan to fix. We only access what TikTok serves publicly without logging in. If a creator restricts their content, that decision is respected. Deleted content is the same: if the video is no longer on TikTok, there is no file left to download, because we keep copies of nothing.\n\nWe also do not bypass age or region restrictions placed on a video, and we do not invent resolution the original never had. These are not bugs to work around; they are the boundaries that keep the tool honest and safe."
+          "p": "Private videos or private accounts: no, and it is deliberate, not a technical limitation we plan to fix. We only access what TikTok serves publicly without logging in. If a creator restricts their content, that decision is respected. Deleted content is the same: if the video is no longer on TikTok, there is no file left to download, because we keep copies of nothing.\n\nWe also do not bypass age or region restrictions placed on a video, and we do not invent resolution the original never had. The tool respects TikTok restrictions and only delivers what TikTok serves publicly. These are not bugs to work around; they are the boundaries that keep the tool honest and safe."
         },
         {
           "h": "Use It Responsibly",
