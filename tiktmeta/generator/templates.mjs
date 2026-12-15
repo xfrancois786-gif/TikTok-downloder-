@@ -110,7 +110,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(metaDesc)}" />
   <meta name="twitter:image" content="${DOMAIN}/assets/img/og-image.png" />
-  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="sitemap" type="application/xml" href="${DOMAIN}/sitemap.xml" />
