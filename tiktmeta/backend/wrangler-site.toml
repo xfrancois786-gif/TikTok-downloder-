@@ -6,6 +6,10 @@ main = "src/site.js"
 [observability.logs]
 enabled = true
 invocation_logs = true
+[observability.issues]
+enabled = true
+[observability.traces]
+enabled = true
 
 # Static site with redirect worker
 
