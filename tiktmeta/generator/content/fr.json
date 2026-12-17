@@ -445,6 +445,14 @@
         [
           "Utilisation & limites",
           "L'outil est limité à 200 requêtes par minute par adresse IP pour maintenir le service rapide et disponible pour tous. Un usage personnel normal n'atteint jamais cette limite. Si vous recevez un message de limitation, attendez une minute et réessayez. Les corps de requête sont limités à 200 KB. Le service échoue de manière sécurisée : si le limiteur n'est pas disponible, les requêtes sont rejetées plutôt que passées sans contrôle. Nous ne stockons rien de ce que vous téléchargez — les fichiers voyagent directement de TikTok à votre appareil, et aucun historique de téléchargement ou de recherche n'est conservé."
+        ],
+        [
+          "Documentation API",
+          "TikNoWatermark.app expose des endpoints d'API publics sous https://tiktmeta-api.xfrancois786.workers.dev. Tous sont en POST sauf /api/health (GET). Envoyez l'URL TikTok dans le corps comme JSON: {\"url\": \"https://tiktok.com/@user/video/...\"}.\n\nEndpoints:\n• /api/download-video — retourne l'URL MP4 de vidéo propre sans filigrane.\n• /api/download-music — retourne l'URL audio MP3 extraite d'une vidéo.\n• /api/download-photo — retourne les URLs d'images JPG/PNG de carrousels et publications avec photos.\n• /api/post-detail — retourne les métadonnées du post (auteur, légende, statistiques, URLs médias).\n• /api/user-info — retourne les informations publiques du profil TikTok.\n• /api/transcript — retourne les sous-titres (SRT) d'une vidéo.\n• /api/health — endpoint GET retournant l'état du service.\n\nLimite de vitesse: 200 requêtes/minute par IP. Taille max du corps: 200 KB. Les erreurs sont sanifiées (pas de traces de pile ni de détails internes). CORS est restreint au domaine frontend de TikNoWatermark.app."
+        ],
+        [
+          "Sources de données et fiabilité",
+          "Toutes les données TikTok sont récupérées en temps réel depuis les endpoints publics de TikTok — les mêmes données que l'app et le site web TikTok servent à tout visiteur. Nous ne scrapons pas, ne contourneons pas les comptes privés et n'accédons pas à du contenu non public. Si une vidéo est supprimée, rendue privée ou restreinte par région par son créateur, l'endpoint retourne une erreur; nous ne servons jamais de données en cache ou fabriquées pour du contenu indisponible. Les données de réponse proviennent directement du CDN et des pages publiques de TikTok, donc la précision dépend de la disponibilité des données de TikTok."
         ]
       ],
       "featuresTitle": "Que pouvez-vous faire avec TikNoWatermark.app ?",

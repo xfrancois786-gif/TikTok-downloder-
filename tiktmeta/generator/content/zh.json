@@ -445,6 +445,14 @@
         [
           "使用 & 限制",
           "该工具每个 IP 地址每分钟限制 200 次请求，以保持服务对所有人都快速且可用。正常个人使用永远不会达到此限制。如果收到限流消息，请等待一分钟后重试。请求正文限制为 200 KB。服务在限流器不可用时安全失败：请求会被拒绝，而不是放行。我们不存储你下载的任何内容 — 文件直接从 TikTok 传输到你的设备，不保留任何下载或搜索历史。"
+        ],
+        [
+          "API 文档",
+          "TikNoWatermark.app 在 https://tiktmeta-api.xfrancois786.workers.dev 提供公共 API 端点。除 /api/health（GET）外，全部为 POST。在请求正文中以 JSON 形式发送 TikTok URL：{\"url\": \"https://tiktok.com/@user/video/...\"}。\n\n端点:\n• /api/download-video — 返回无水印的干净 MP4 视频 URL。\n• /api/download-music — 返回从视频中提取的 MP3 音频 URL。\n• /api/download-photo — 返回轮播和照片帖子的 JPG/PNG 图片 URL。\n• /api/post-detail — 返回帖子元数据（作者、标题、统计数据、媒体 URL）。\n• /api/user-info — 返回公开的 TikTok 个人资料信息。\n• /api/transcript — 返回视频的字幕/转录（SRT）。\n• /api/health — 返回服务状态的 GET 端点。\n\n限流：每个 IP 地址每分钟 200 次请求。最大请求正文：200 KB。错误经过清理（不泄露堆栈跟踪或内部详情）。CORS 仅限 TikNoWatermark.app 前端域名。"
+        ],
+        [
+          "数据来源与可靠性",
+          "所有 TikTok 数据均实时从 TikTok 的公共 Web 端点获取 — 与 TikTok App 和网站提供给任何访问者的数据相同。我们不抓取，不绕过私有账户，不访问非公开内容。如果视频被删除、设为私有或被创作者限制地区，端点将返回错误；我们绝不为不可用内容提供缓存或捏造的数据。响应数据直接来自 TikTok 的 CDN 和公共页面，因此准确性取决于 TikTok 自身的数据可用性。"
         ]
       ],
       "features": [

@@ -440,6 +440,14 @@
         [
           "Usage & limits",
           "The tool is rate-limited to 200 requests per minute per IP address to keep the service fast and available for everyone. Normal personal use never reaches this limit. If you receive a rate-limit message, wait a minute and try again. Request bodies are limited to 200 KB. The service fails closed: if the rate limiter is unavailable, requests are rejected rather than allowed through unchecked. We store nothing you download — files travel directly from TikTok to your device, and no download or search history is kept."
+        ],
+        [
+          "API documentation",
+          "TikNoWatermark.app exposes a small set of public API endpoints under https://tiktmeta-api.xfrancois786.workers.dev. All endpoints are POST except /api/health (GET). Send the TikTok URL in the request body as JSON: {\"url\": \"https://tiktok.com/@user/video/...\"}.\n\nEndpoints:\n• /api/download-video — returns the clean MP4 video URL without watermark.\n• /api/download-music — returns the MP3 audio URL extracted from a video.\n• /api/download-photo — returns JPG/PNG image URLs from carousels and photo posts.\n• /api/post-detail — returns post metadata (author, caption, stats, media URLs).\n• /api/user-info — returns public TikTok profile information.\n• /api/transcript — returns captions/subtitles (SRT) for a video.\n• /api/health — GET endpoint returning service status.\n\nRate limit: 200 requests/minute per IP. Max body: 200 KB. Errors are sanitized (no stack traces or internal details leaked). CORS is restricted to the TikNoWatermark.app frontend domain."
+        ],
+        [
+          "Data sources & reliability",
+          "All TikTok data is fetched in real time from TikTok's public web endpoints — the same data the TikTok app and website serve to any visitor. We do not scrape, bypass private accounts, or access content that is not publicly available. If a video is deleted, made private, or region-restricted by its creator, the endpoint returns an error; we never serve cached or fabricated data for unavailable content. Response data comes directly from TikTok's CDN and public pages, so accuracy depends on TikTok's own data availability."
         ]
       ],
       "features": [
