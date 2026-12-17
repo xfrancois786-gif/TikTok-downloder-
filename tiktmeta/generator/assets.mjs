@@ -22,7 +22,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .dl-form{position:relative;max-width:620px;margin:0 auto}
 .dl-form input{width:100%;padding:14px 16px;padding-inline-end:56px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
 .dl-form input::placeholder{color:var(--muted)}
-.dl-btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer}
+.dl-btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer;text-shadow:0 1px 3px rgba(0,0,0,0.35)}
 .dl-paste-btn{position:absolute;top:50%;inset-inline-end:6px;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);cursor:pointer}
 .dl-paste-btn:hover{color:var(--text);background:var(--sel)}
 .dl-paste-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
@@ -34,7 +34,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .tool-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
 .post-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-.card a{color:var(--text)}
+.card a{color:var(--text);text-decoration:underline}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .card h3{margin:0 0 6px;font-size:17px}.tool-card h3{color:var(--text)}.card p{margin:0;color:var(--muted);font-size:15px}
 .tool-card .go{display:inline-block;margin-top:10px;color:var(--text);font-weight:700;font-size:14px}
@@ -96,13 +96,14 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .site-footer{border-top:1px solid var(--line);background:var(--footer);margin-top:40px}
 .footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:40px 20px}
 .footer-col .footer-label{margin:0 0 12px;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
-.footer-col a{display:block;color:var(--text);font-size:14px;padding:3px 0}
+.footer-col a{display:block;color:var(--text);font-size:14px;padding:3px 0;text-decoration:underline}
 .footer-about .brand{margin-bottom:10px;display:flex;align-items:center;gap:10px}
 .brand-mark{height:28px;width:auto;display:block}
 .tm-logo{height:40px;width:auto;display:block}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 .badge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--muted)}
 .fineprint{color:var(--muted);font-size:13px;margin:4px 0}
+.fineprint a{text-decoration:underline;color:inherit}
 .footer-bottom{padding:20px;border-top:1px solid var(--line);display:flex;gap:20px;flex-wrap:wrap}
 .footer-bottom-right{margin-inline-start:auto;display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:end}
 .social-links{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
