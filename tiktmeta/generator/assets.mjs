@@ -35,6 +35,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .post-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .card a{color:var(--text)}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .card h3{margin:0 0 6px;font-size:17px}.tool-card h3{color:var(--text)}.card p{margin:0;color:var(--muted);font-size:15px}
 .tool-card .go{display:inline-block;margin-top:10px;color:var(--text);font-weight:700;font-size:14px}
 .step-num{display:inline-block;background:var(--brand);color:#fff;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;font-weight:700;margin-bottom:10px}

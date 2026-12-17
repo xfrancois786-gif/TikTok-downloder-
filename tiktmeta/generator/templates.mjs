@@ -45,7 +45,6 @@ const SOCIALS = [
   { name: 'Instagram', url: 'https://www.instagram.com/tiknowatermark/', stroke: '<rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>' },
   { name: 'Facebook', url: 'https://web.facebook.com/tiknowatermark', path: 'M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z' },
   { name: 'YouTube', url: 'https://www.youtube.com/@Tiknowatermark', path: 'M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z' },
-  { name: 'Telegram', url: '', path: 'M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z' },
 ];
 const socialIconSvg = (s) => s.stroke
   ? `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${s.stroke}</svg>`
@@ -116,8 +115,12 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="sitemap" type="application/xml" href="${DOMAIN}/sitemap.xml" />
+  <link rel="llms" href="${DOMAIN}/llms.txt" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
   <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
+  <link rel="preconnect" href="https://www.googletagmanager.com" />
+  <link rel="preconnect" href="https://www.google-analytics.com" />
+  <link rel="preload" as="image" href="/assets/img/logo-sm.webp" fetchpriority="high" />
   <style>${MIN_CSS}</style>
   <style>
     .comparison-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.95rem}
@@ -159,9 +162,11 @@ function footer(locale) {
   // placeholders (href=#) so no dead links ship. Each entry is independent.
   const socialHtml = `<nav class="social-links" aria-label="${SITE}">${SOCIALS.map((s) => {
     const isReal = /^https:\/\//.test(s.url);
-    const href = isReal ? esc(s.url) : '#';
-    const extra = isReal ? ' target="_blank" rel="noopener"' : ' data-social-placeholder="true" aria-disabled="true"';
-    return `<a class="social-link" href="${href}"${extra} aria-label="${SITE} ${esc(s.name)}">${socialIconSvg(s)}</a>`;
+    if (isReal) {
+      const href = esc(s.url);
+      return `<a class="social-link" href="${href}" target="_blank" rel="noopener" aria-label="${SITE} ${esc(s.name)}">${socialIconSvg(s)}<span class="visually-hidden">${esc(s.name)}</span></a>`;
+    }
+    return `<span class="social-link social-link-disabled" data-social-placeholder="true" aria-disabled="true" aria-label="${SITE} ${esc(s.name)}">${socialIconSvg(s)}<span class="visually-hidden">${esc(s.name)}</span></span>`;
   }).join('')}</nav>`;
   return `<footer class="site-footer"><div class="wrap footer-grid">
         <div class="footer-col footer-about">
@@ -178,10 +183,10 @@ function footer(locale) {
           <a href="${pageUrl('faq')}">${ui.nav.faq}</a>
         </div>
         <div class="footer-col"><p class="footer-label">${ui.common.legal}</p>
-          <a href="${pageUrl('terms')}" rel="nofollow">${esc(ui.common.terms || 'Terms of Service')}</a>
-          <a href="${pageUrl('privacy')}" rel="nofollow">${esc(ui.common.privacy || 'Privacy Policy')}</a>
-          <a href="${pageUrl('dmca')}" rel="nofollow">DMCA</a>
-          <a href="${pageUrl('cookies')}" rel="nofollow">${esc(ui.common.cookies || 'Cookie Policy')}</a>
+          <a href="${pageUrl('terms')}">${esc(ui.common.terms || 'Terms of Service')}</a>
+          <a href="${pageUrl('privacy')}">${esc(ui.common.privacy || 'Privacy Policy')}</a>
+          <a href="${pageUrl('dmca')}">DMCA</a>
+          <a href="${pageUrl('cookies')}">${esc(ui.common.cookies || 'Cookie Policy')}</a>
         </div>
         <div class="footer-col"><p class="footer-label">${ui.common.alternatives || 'Alternatives'}</p>${localizedBlog(locale).filter((b) => ROOT_LEVEL_BLOG_SLUGS.includes(b.slug)).map((b) => `<a href="${lp(locale, '/' + b.urlSlug)}">${esc(b.title)}</a>`).join('')}</div>
         ${cols}
@@ -198,7 +203,7 @@ function footer(locale) {
 function form(locale, kind = 'video') {
   const ui = getContent(locale).ui;
   return `<form id="dl" class="dl-form" data-locale="${locale}" data-kind="${kind}">
-    <input type="text" id="url" name="url" placeholder="${esc(ui.common.paste)}" autocomplete="off" inputmode="url" required />
+    <input type="text" id="url" name="url" aria-label="${esc(ui.common.paste || 'Paste TikTok URL')}" placeholder="${esc(ui.common.paste)}" autocomplete="off" inputmode="url" required />
     <button type="button" class="dl-paste-btn" aria-label="${esc(ui.common.pasteBtn || 'Paste')}">${icon('clipboard-paste', 20, 'ico')}</button>
   </form>
   <div id="result" class="dl-result" hidden></div>`;
