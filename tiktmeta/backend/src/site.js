@@ -780,6 +780,13 @@ function cacheFor(urlPath) {
 
 export default {
   async fetch(request, env) {
+    // Force HTTPS redirect
+    const url = new URL(request.url);
+    if (url.protocol === 'http:') {
+      url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
+    }
+
     // Extract path from request URL, handling non-ASCII characters
     const urlStr = request.url;
     const schemeEnd = urlStr.indexOf('://');

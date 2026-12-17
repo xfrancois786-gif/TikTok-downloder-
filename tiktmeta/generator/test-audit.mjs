@@ -249,7 +249,7 @@ console.log('\n=== 14. SoftwareApplication schema integrity ===');
     .filter((e) => (Array.isArray(e['@type']) ? e['@type'].includes('SoftwareApplication') : e['@type'] === 'SoftwareApplication'));
   const parseOrg = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
     .flatMap((m) => { try { const j = JSON.parse(m[1]); return j['@graph'] || [j]; } catch { return []; } })
-    .filter((e) => e['@type'] === 'Organization');
+    .filter((e) => (Array.isArray(e['@type']) ? e['@type'].includes('Organization') : e['@type'] === 'Organization'));
   for (const loc of ['en', 'es', 'zh']) {
     const pre = loc === DEFAULT_LOCALE ? '' : `${loc}/`;
     const homeHtml = readFileSync(join(ROOT, pre, 'index.html'), 'utf8');

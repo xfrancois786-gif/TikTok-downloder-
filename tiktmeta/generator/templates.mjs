@@ -21,13 +21,19 @@ function orgLd(locale) {
   return {
     '@context': 'https://schema.org',
     '@id': DOMAIN + '/#organization',
-    '@type': 'Organization',
+    '@type': ['Organization', 'LocalBusiness'],
     name: SITE,
     url: DOMAIN + '/',
     logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/img/logo.webp', width: 1024, height: 1024 },
     description: ui.footer?.tagline || '',
     knowsAbout: ui.orgKnowsAbout || ['TikTok', 'Video downloading', 'Video and audio formats', 'Copyright for creators'],
     contactPoint: { '@type': 'ContactPoint', contactType: 'Customer Support', availableLanguage: SITE_LANGUAGES },
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Santo Domingo',
+      addressCountry: 'DO',
+    },
+    priceRange: '$0',
   };
 }
 const firstSentence = (s) => { const p = String(s || '').split(/\.\s+/)[0]; return p && !p.endsWith('.') ? p + '.' : p; };
