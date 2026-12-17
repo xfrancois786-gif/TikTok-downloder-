@@ -12,7 +12,7 @@ import { LOGO_PNG_B64, LOGO_WEBP_B64, LOGO_SM_WEBP_B64 } from './logo-b64.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT = join(__dirname, '..', 'frontend');
-const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.com').replace(/\/$/, '');
+const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.xfrancois786.workers.dev').replace(/\/$/, '');
 
 const args = process.argv.slice(2);
 const only = args.includes('--all') ? null : (args.find((a) => a.startsWith('--locale='))?.split('=')[1] || DEFAULT_LOCALE);

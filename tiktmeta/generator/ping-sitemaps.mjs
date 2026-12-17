@@ -4,7 +4,7 @@
 // Bing + Yandex + others: IndexNow batch endpoint.
 import { fileURLToPath } from 'node:url';
 
-const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.com').replace(/\/$/, '');
+const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.xfrancois786.workers.dev').replace(/\/$/, '');
 // IndexNow key: generate once and host at `${DOMAIN}/<key>.txt` containing the key.
 const INDEXNOW_KEY = process.env.INDEXNOW_KEY || '';
 

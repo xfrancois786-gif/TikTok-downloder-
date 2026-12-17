@@ -117,7 +117,7 @@ for (const slug of altSlugs) {
   for (const loc of LOCALES) {
     let urlSlug = slug;
     try { urlSlug = JSON.parse(readFileSync(join(process.cwd(), 'content', `${loc}.json`), 'utf8')).blogSlugs?.[slug] || slug; } catch {}
-    const expected = loc === DEFAULT_LOCALE ? `https://tiktmeta.com/${urlSlug}` : `https://tiktmeta.com/${loc}/${urlSlug}`;
+    const expected = loc === DEFAULT_LOCALE ? `https://tiktmeta.xfrancois786.workers.dev/${urlSlug}` : `https://tiktmeta.xfrancois786.workers.dev/${loc}/${urlSlug}`;
     assert(sitemap.includes(expected), `Sitemap includes ${loc}/${urlSlug}/`);
   }
 }
