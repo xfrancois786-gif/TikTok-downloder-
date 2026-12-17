@@ -741,12 +741,12 @@ const REDIRECT_MAP = new Map([
 
 const CSP =
   "default-src 'self'; " +
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.buymeacoffee.com; " +
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; " +
   "style-src 'self' 'unsafe-inline'; " +
   "img-src 'self' data: https:; " +
-  "connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com https://cdnjs.buymeacoffee.com; " +
+  "connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com; " +
   "font-src 'self' https:; " +
-  "frame-src 'self' https://cdnjs.buymeacoffee.com https://www.buymeacoffee.com https://buymeacoffee.com; " +
+  "frame-src 'self'; " +
   "frame-ancestors 'self'; " +
   "base-uri 'self'; " +
   "form-action 'self';";
