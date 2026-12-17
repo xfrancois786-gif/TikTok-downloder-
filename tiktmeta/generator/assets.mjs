@@ -3,7 +3,7 @@ export const CSS = `/* TiktMeta styles */
 [data-theme="light"]{--bg:#ffffff;--card:#f6f7f9;--text:#0f1220;--muted:#3d3d3d;--line:#e3e6ea;--header:rgba(255,255,255,.9);--footer:#f0f2f5;--sel:#e9ecf1;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
+a{color:#ff5c7a;text-decoration:underline}a:hover{text-decoration:underline}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .site-header{position:sticky;top:0;z-index:50;background:var(--header);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;position:relative;gap:20px;height:62px}
