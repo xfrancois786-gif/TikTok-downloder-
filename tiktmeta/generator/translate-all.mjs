@@ -114,6 +114,11 @@ const TRANSLATIONS = {
       title: 'Cómo Funciona TikNoWatermark.app',
       lead: 'TikNoWatermark.app es una herramienta web gratuita e independiente que resuelve las URLs de medios públicas que TikTok sirve para una publicación dada y se las entrega a tu navegador para descarga. No aloja, almacena ni recodifica medios en sus propios servidores, y solo funciona con contenido que ya está disponible públicamente en TikTok. Fuente: endpoints web públicos de TikTok y la entrega estándar de medios HTTP usada por tiktok.com.'
     },
+    about: {
+      sections: [
+        ['Uso y límites', 'La herramienta está limitada a 200 solicitudes por minuto por dirección IP para mantener el servicio rápido y disponible para todos. El uso personal normal nunca alcanza este límite. Si recibes un mensaje de límite de velocidad, espera un minuto y vuelve a intentarlo. Los cuerpos de solicitud están limitados a 200 KB. El servicio falla de forma segura: si el limitador de velocidad no está disponible, las solicitudes se rechazan en lugar de permitirse sin control. No almacenamos nada que descargues: los archivos viajan directamente de TikTok a tu dispositivo y no se conserva historial de descargas ni búsquedas.']
+      ]
+    },
     // --- UI common strings ---
     ui: {
       whyChoose: '¿Por Qué Elegir TikNoWatermark.app?',
@@ -259,6 +264,11 @@ const TRANSLATIONS = {
       title: 'Comment Fonctionne TikNoWatermark.app',
       lead: 'TikNoWatermark.app est un outil web gratuit et indépendant qui résout les URLs de médias publiques que TikTok sert pour une publication donnée et les livre à votre navigateur pour téléchargement. Il n\'héberge, ne stocke ni ne recode les médias sur ses propres serveurs, et ne fonctionne qu\'avec du contenu déjà disponible publiquement sur TikTok. Source : endpoints web publics de TikTok et la livraison HTTP standard de médias utilisée par tiktok.com.'
     },
+    about: {
+      sections: [
+        ['Utilisation & limites', 'L\'outil est limité à 200 requêtes par minute par adresse IP pour maintenir le service rapide et disponible pour tous. Un usage personnel normal n\'atteint jamais cette limite. Si vous recevez un message de limitation, attendez une minute et réessayez. Les corps de requête sont limités à 200 KB. Le service échoue de manière sécurisée : si le limiteur n\'est pas disponible, les requêtes sont rejetées plutôt que passées sans contrôle. Nous ne stockons rien de ce que vous téléchargez — les fichiers voyagent directement de TikTok à votre appareil, et aucun historique de téléchargement ou de recherche n\'est conservé.']
+      ]
+    },
     ui: {
       whyChoose: 'Pourquoi Choisir TikNoWatermark.app ?',
       getStarted: 'Commencer',
@@ -401,6 +411,11 @@ const TRANSLATIONS = {
     howItWorks: {
       title: 'Como Funciona o TikNoWatermark.app',
       lead: 'TikNoWatermark.app é uma ferramenta web gratuita e independente que resolve as URLs de mídia públicas que o TikTok serve para uma determinada publicação e as entrega ao seu navegador para download. Não hospeda, armazena nem recodifica mídia em seus próprios servidores, e só funciona com conteúdo que já está disponível publicamente no TikTok. Fonte: endpoints web públicos do TikTok e a entrega padrão de mídia HTTP usada pelo tiktok.com.'
+    },
+    about: {
+      sections: [
+        ['Uso e limites', 'A ferramenta é limitada a 200 solicitações por minuto por endereço IP para manter o serviço rápido e disponível para todos. O uso pessoal normal nunca atinge esse limite. Se receber uma mensagem de limite de taxa, aguarde um minuto e tente novamente. Os corpos de solicitação são limitados a 200 KB. O serviço falha de forma segura: se o limitador de taxa estiver indisponível, as solicitações são rejeitadas em vez de passarem sem controle. Não armazenamos nada do que você baixa — os arquivos viajam diretamente do TikTok para o seu dispositivo, e nenhum histórico de download ou pesquisa é mantido.']
+      ]
     },
     ui: {
       whyChoose: 'Por Que Escolher TikNoWatermark.app?',
@@ -545,6 +560,11 @@ const TRANSLATIONS = {
       title: 'Wie TikNoWatermark.app Funktioniert',
       lead: 'TikNoWatermark.app ist ein kostenloses, unabhängiges Webtool, das die öffentlichen Medien-URLs auflöst, die TikTok für einen bestimmten Post bereitstellt, und sie Ihrem Browser zum Download übergibt. Es hostet, speichert oder rekodiert keine Medien auf eigenen Servern und funktioniert nur mit Inhalten, die bereits öffentlich auf TikTok verfügbar sind. Quelle: öffentliche TikTok-Webendpoints und die standardmäßige HTTP-Medienauslieferung von tiktok.com.'
     },
+    about: {
+      sections: [
+        ['Nutzung & Limits', 'Das Tool ist auf 200 Anfragen pro Minute pro IP-Adresse begrenzt, damit der Dienst für alle schnell und verfügbar bleibt. Eine normale persönliche Nutzung erreicht dieses Limit nie. Wenn Sie eine Ratenlimit-Meldung erhalten, warten Sie eine Minute und versuchen Sie es erneut. Anfragenkörper sind auf 200 KB begrenzt. Der Dienst scheitert sicher: wenn der Ratenlimiter nicht verfügbar ist, werden Anfragen abgelehnt, statt unkontrolliert durchgelassen zu werden. Wir speichern nichts von dem, was Sie herunterladen — Dateien reisen direkt von TikTok zu Ihrem Gerät, und kein Download- oder Suchverlauf wird gespeichert.']
+      ]
+    },
     ui: {
       whyChoose: 'Warum TikNoWatermark.app Wählen?',
       getStarted: 'Loslegen',
@@ -687,6 +707,11 @@ const TRANSLATIONS = {
     howItWorks: {
       title: 'كيف تعمل TikNoWatermark.app',
       lead: 'TikNoWatermark.app هي أداة ويب مجانية ومستقلة تحلل عناوين الوسائط العامة التي يقدمها تيك توك لمنشور معين وتسلمها لمتصفحك للتحميل. لا تستضيف، تخزن أو تعيد ترميز الوسائط على خوادمها الخاصة، وتعمل فقط مع المحتوى المتاح بالفعل علناً على تيك توك. المصدر: نقاط نهاية الويب العامة لتيك توك وتوزيع الوسائط القياسي عبر HTTP المستخدم من tiktok.com.'
+    },
+    about: {
+      sections: [
+        ['الاستخدام والحدود', 'الأداة محدودة بـ 200 طلب في الدقيقة لكل عنوان IP للحفاظ على الخدمة سريعة ومتاحة للجميع. الاستخدام الشخصي العادي لا يصل إلى هذا الحد. إذا تلقيت رسالة حد المعدل، انتظر دقيقة وحاول مرة أخرى. جسيمات الطلب محدودة بـ 200 كيلو بايت. الخدمة تفشل بشكل آمن: إذا كان محدود المعدل غير متاح، يتم رفض الطلبات بدلاً من تمريرها دون تحكم. لا نخزن أي شيء تحمل — الملفات تنتقل مباشرة من تيك توك إلى جهازك، ولا يُحتفظ بسجل للتحميلات أو البحث.']
+      ]
     },
     ui: {
       whyChoose: 'لماذا تختار TikNoWatermark.app؟',
@@ -831,6 +856,11 @@ const TRANSLATIONS = {
       title: 'TikNoWatermark.app कैसे काम करता है',
       lead: 'TikNoWatermark.app एक मुफ्त, स्वतंत्र वेब टूल है जो किसी दिए गए पोस्ट के लिए टिकटॉक द्वारा प्रदान किए गए सार्वजनिक मीडिया URLs को हल करता है और उन्हें डाउनलोड के लिए आपके ब्राउज़र को सौंपता है। यह अपने स्वयं के सर्वर पर मीडिया होस्ट, स्टोर या री-एनकोड नहीं करता है, और केवल उस कंटेंट के साथ काम करता है जो पहले से टिकटॉक पर सार्वजनिक रूप से उपलब्ध है। स्रोत: टिकटॉक के सार्वजनिक वेब एंडपॉइंट और tiktok.com द्वारा उपयोग किया जाने वाला मानक HTTP मीडिया डिलीवरी।'
     },
+    about: {
+      sections: [
+        ['उपयोग और सीमाएं', 'टूल प्रति आईपी पते पर 200 अनुरोध प्रति मिनट तक सीमित है ताकि सेवा सभी के लिए तेज और उपलब्ध रहे। सामान्य व्यक्तिगत उपयोग इस सीमा तक कभी नहीं पहुंचता। यदि आपको दर-सीमा संदेश मिलता है, तो एक मिनट प्रतीक्षा करें और पुनः प्रयास करें। अनुरोध शरीर 200 केबी तक सीमित हैं। सेवा सुरक्षित रूप से विफल होती है: यदि दर-सीमितर उपलब्ध नहीं है, तो अनुरोध अस्वीकार कर दिए जाते हैं बजाय बिना नियंत्रण के गुजरने के। हम आपके द्वारा डाउनलोड किए गए कुछ भी संग्रहीत नहीं करते — फाइलें सीधे टिकटॉक से आपके डिवाइस तक यात्रा करती हैं, और कोई डाउनलोड या खोज इतिहास नहीं रखा जाता।']
+      ]
+    },
     ui: {
       whyChoose: 'TikNoWatermark.app क्यों चुनें?',
       getStarted: 'शुरू करें',
@@ -973,6 +1003,11 @@ const TRANSLATIONS = {
     howItWorks: {
       title: 'TikNoWatermark.app 如何工作',
       lead: 'TikNoWatermark.app 是一个免费的独立 Web 工具，它解析 TikTok 为给定帖子提供的公共媒体 URL，并将其传送到您的浏览器以供下载。它不在自己的服务器上托管、存储或重新编码媒体，仅适用于 TikTok 上已公开可用的内容。来源：TikTok 的公共 Web 端点以及 tiktok.com 使用的标准 HTTP 媒体传送。'
+    },
+    about: {
+      sections: [
+        ['使用 & 限制', '该工具每个 IP 地址每分钟限制 200 次请求，以保持服务对所有人都快速且可用。正常个人使用永远不会达到此限制。如果收到限流消息，请等待一分钟后重试。请求正文限制为 200 KB。服务在限流器不可用时安全失败：请求会被拒绝，而不是放行。我们不存储你下载的任何内容 — 文件直接从 TikTok 传输到你的设备，不保留任何下载或搜索历史。']
+      ]
     },
     ui: {
       whyChoose: '为何选择 TikNoWatermark.app？',
@@ -1117,6 +1152,11 @@ const TRANSLATIONS = {
       title: 'TikNoWatermark.appの仕組み',
       lead: 'TikNoWatermark.appは、特定の投稿に対してTikTokが提供する公開メディアURLを解決し、それをダウンロードのためにブラウザに引き渡す無料の独立したウェブツールです。自社サーバーでメディアをホスト、保存、再エンコードすることはなく、TikTok上で既に公開可能なコンテンツにのみ対応します。情報源：TikTokのパブリックウェブエンドポイントおよびtiktok.comで使用される標準的なHTTPメディア配信。'
     },
+    about: {
+      sections: [
+        ['使用 & 制限', 'このツールは、サービスをすべてのユーザーにとって高速かつ利用可能に保つため、IPアドレスあたり毎分200リクエストに制限されています。通常の個人利用がこの制限に達することはありません。レート制限メッセージを受信した場合は、1分待ってから再試行してください。リクエストボディは200 KBに制限されています。レート制限装置が利用できない場合、リクエストは制限なく通過するのではなく拒否されます（安全に失敗）。ダウンロードしたものは何も保存されません — ファイルはTikTokから直接デバイスに送信され、ダウンロードや検索の履歴は保存されません。']
+      ]
+    },
     ui: {
       whyChoose: 'なぜTikNoWatermark.appを選ぶのか？',
       getStarted: 'はじめる',
@@ -1260,6 +1300,11 @@ const TRANSLATIONS = {
       title: 'Как работает TikNoWatermark.app',
       lead: 'TikNoWatermark.app — это бесплатный独立ный веб-инструмент, который разрешает публичные медиа-URL, которые TikTok предоставляет для данного поста, и передает их вашему браузеру для скачивания. Он не хостит, не хранит и не рекодирует медиа на своих собственных серверах, и работает только с контентом, который уже общедоступен на TikTok. Источник: публичные веб-эндпоинты TikTok и стандартная HTTP-доставка медиа, используемая tiktok.com.'
     },
+    about: {
+      sections: [
+        ['Использование & лимиты', 'Инструмент ограничен 200 запросами в минуту на один IP-адрес, чтобы сервис оставался быстрым и доступным для всех. Обычное личное использование никогда не достигает этого лимита. Если вы получаете сообщение о лимите скорости, подождите минуту и попробуйте снова. Тела запросов ограничены 200 КБ. Сервис безопасно завершается с ошибкой: если лимитер скорости недоступен, запросы отклоняются, а не пропускаются без контроля. Мы не храним ничего из того, что вы скачиваете — файлы идут напрямую от TikTok на ваше устройство, и история загрузок или поиска не сохраняется.']
+      ]
+    },
     ui: {
       whyChoose: 'Почему стоит выбрать TikNoWatermark.app?',
       getStarted: 'Начать',
@@ -1327,6 +1372,8 @@ for (const loc of LOCALES) {
   // Update pageBody howto
   d.pageBody.howto.stats = t.howto.stats;
   d.pageBody.howto.sections = t.howto.sections;
+  // Update pageBody about (usage & limits)
+  d.pageBody.about.sections = t.about.sections;
   // Update trust block (used in templates)
   d.home.trust = t.trust;
   d.home.howItWorks = t.howItWorks;

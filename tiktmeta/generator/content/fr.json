@@ -443,20 +443,8 @@
       "subtitle": "Le téléchargeur TikTok rapide, propre et sans tracas.",
       "sections": [
         [
-          "Qu'est-ce que TikNoWatermark.app ?",
-          "TikNoWatermark.app est un téléchargeur TikTok en ligne qui enregistre des vidéos, photos, stories, carrousels, Live Photos et audio MP3 sans le filigrane. Il fonctionne directement depuis le navigateur, sans rien à installer, sur n'importe quel appareil : téléphone, tablette ou ordinateur. Vous collez un lien public, appuyez sur Rechercher, et le fichier original voyage directement de TikTok à votre appareil.\n\nL'idée est délibérément limitée. Il y a un seul travail — obtenir une copie propre d'une vidéo publique TikTok — et l'outil le fait sans comptes, abonnements ni labyrinthe de boutons. Tout le reste sur le site existe pour expliquer ce travail clairement et vous aider à utiliser le résultat de manière responsable."
-        ],
-        [
-          "Pourquoi TikNoWatermark.app existe-t-il ?",
-          "TikNoWatermark.app a été créé pour que les créateurs et les utilisateurs quotidiens puissent enregistrer une copie de leurs propres vidéos, et du contenu public auquel ils ont la permission de conserver, en qualité originale et sans tracas. Beaucoup d'outils existants imposent des limites de téléchargement, enterrent le fichier sous la publicité, ou exigent un enregistrement avant de faire quoi que ce soit. Cette friction est inutile pour une tâche qui devrait prendre quelques secondes.\n\nL'objectif est donc simple : n'importe qui devrait pouvoir sauvegarder son contenu TikTok dans la meilleure qualité qui existe, sur n'importe quel appareil, gratuitement et sans surprise. L'outil est une petite alternative respectueuse de la vie privée aux options encombrées qui existent — rapide à utiliser, honnête sur ses limites, et clair sur ce qu'il fera et ne fera pas."
-        ],
-        [
-          "Comment reste-t-il gratuit ?",
-          "TikNoWatermark.app est gratuit pour tout le monde, sans comptes et sans frais par téléchargement. Le service est maintenu en fonctionnement grâce à une publicité discrète qui couvre le coût des serveurs et du domaine, donc l'outil ne demande jamais de paiement. Il n'y a pas de niveau premium qui débloque un meilleur fichier, car la copie originale propre est l'offre standard, et non un produit complémentaire.\n\nUne mesure légère contre les abus maintient le service réactif pour tout le monde, et une utilisation normale ne la remarque jamais. Le but est un outil qui reste rapide et disponible sans transformer le téléchargement en une transaction. Gratuit ne doit pas signifier lent, limité ou couvert de pop-ups, et ce site est construit pour le prouver."
-        ],
-        [
-          "Confidentialité et utilisation responsable",
-          "TikNoWatermark.app ne stocke aucune vidéo, image ou donnée personnelle sur ses serveurs. Tout le contenu voyage directement de TikTok vers votre appareil, et aucun historique de téléchargement ou activité n'est conservé. Quand vous fermez l'onglet, il n'y a aucun registre de ce que vous avez recherché. Cela protège votre vie privée et, comme bonus, rend les téléchargements plus rapides.\n\nNous recommandons d'utiliser le contenu téléchargé de manière éthique : respectez le droit d'auteur, créditez le créateur original lorsque vous partagez, et demandez une autorisation avant tout usage commercial. L'outil fonctionne uniquement avec du contenu public et ne favorise pas l'infraction au droit d'auteur. Le bon sens et le respect des personnes derrière les vidéos sont tout ce que nous demandons."
+          "Utilisation & limites",
+          "L'outil est limité à 200 requêtes par minute par adresse IP pour maintenir le service rapide et disponible pour tous. Un usage personnel normal n'atteint jamais cette limite. Si vous recevez un message de limitation, attendez une minute et réessayez. Les corps de requête sont limités à 200 KB. Le service échoue de manière sécurisée : si le limiteur n'est pas disponible, les requêtes sont rejetées plutôt que passées sans contrôle. Nous ne stockons rien de ce que vous téléchargez — les fichiers voyagent directement de TikTok à votre appareil, et aucun historique de téléchargement ou de recherche n'est conservé."
         ]
       ],
       "featuresTitle": "Que pouvez-vous faire avec TikNoWatermark.app ?",

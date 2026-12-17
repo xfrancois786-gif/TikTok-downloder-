@@ -436,6 +436,10 @@
         [
           "Privacy and responsible use",
           "TikNoWatermark.app does not store any video, image, or personal data on its servers. All content travels directly from TikTok to your device, and no download history or activity is kept. When you close the tab, there is no record of what you looked up. That protects your privacy and, as a bonus, makes downloads faster.\n\nWe recommend using downloaded content ethically: respect copyright, give credit to the original creator when you share, and ask for permission before any commercial use. The tool only works with public content and does not promote copyright infringement. Common sense and respect for the people behind the videos are all we ask."
+        ],
+        [
+          "Usage & limits",
+          "The tool is rate-limited to 200 requests per minute per IP address to keep the service fast and available for everyone. Normal personal use never reaches this limit. If you receive a rate-limit message, wait a minute and try again. Request bodies are limited to 200 KB. The service fails closed: if the rate limiter is unavailable, requests are rejected rather than allowed through unchecked. We store nothing you download — files travel directly from TikTok to your device, and no download or search history is kept."
         ]
       ],
       "features": [

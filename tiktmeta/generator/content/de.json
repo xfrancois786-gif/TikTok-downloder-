@@ -448,20 +448,8 @@
       "subtitle": "Der schnelle, saubere und unkomplizierte TikTok-Downloader.",
       "sections": [
         [
-          "Was ist TikNoWatermark.app?",
-          "TikNoWatermark.app ist ein Online-TikTok-Downloader, der Videos, Fotos, Stories, Karussells, Live-Fotos und MP3-Audio ohne das Wasserzeichen speichert. Er funktioniert direkt über den Browser, ohne etwas zu installieren, auf jedem Gerät: Telefon, Tablet oder Computer. Du fügst einen öffentlichen Link ein, drückst auf Suchen, und die Originaldatei gelangt direkt von TikTok auf dein Gerät.\\n\\nDie Idee ist bewusst begrenzt. Es gibt eine einzige Aufgabe — eine saubere Kopie eines öffentlichen TikTok-Videos zu bekommen — und das Tool erledigt sie ohne Konten, Abonnements oder einen Knopf-Dschungel. Alles andere auf der Seite existiert, um diese Aufgabe klar zu erklären und dir zu helfen, das Ergebnis verantwortungsvoll zu nutzen."
-        ],
-        [
-          "Warum existiert TikNoWatermark.app?",
-          "TikNoWatermark.app wurde geschaffen, damit Ersteller und alltägliche Nutzer eine Kopie ihrer eigenen Videos und von öffentlichen Inhalten, die sie behalten dürfen, in Originalqualität und ohne Umwege speichern können. Viele bestehende Tools setzen Download-Limits, vergraben die Datei unter Werbung oder verlangen eine Registrierung, bevor sie etwas tun. Diese Reibung ist unnötig für eine Aufgabe, die ein paar Sekunden dauern sollte.\\n\\nDas Ziel ist einfach: Jeder sollte in der Lage sein, seinen TikTok-Inhalt in der besten vorhandenen Qualität auf jedem Gerät kostenlos und ohne Überraschungen zu speichern. Das Tool ist eine kleine, datenschutzfreundliche Alternative zu den überladenen Optionen, die existieren — schnell zu nutzen, ehrlich über seine Grenzen und klar darüber, was es tun und nicht tun wird."
-        ],
-        [
-          "Wie bleibt es kostenlos?",
-          "TikNoWatermark.app ist für alle kostenlos, ohne Konten und ohne Gebühren pro Download. Der Dienst wird durch diskrete Werbung am Laufen gehalten, die die Kosten für Server und Domain deckt, also bittet das Tool niemals um Zahlung. Es gibt keine Premium-Stufe, die eine bessere Datei freischaltet, weil die saubere Originalkopie das Standardangebot ist, kein Zusatzprodukt.\\n\\nEine leichte Anti-Missbrauch-Maßnahme hält den Dienst für alle reaktionsschnell, und normale Nutzung bemerkt sie nie. Das Ziel ist ein Tool, das schnell und verfügbar bleibt, ohne den Download zu einer Transaktion zu machen. Kostenlos sollte nicht langsam, limitiert oder voller Pop-ups bedeuten, und diese Seite ist dafür gebaut, es zu beweisen."
-        ],
-        [
-          "Datenschutz und verantwortungsvolle Nutzung",
-          "TikNoWatermark.app speichert keine Videos, Bilder oder persönlichen Daten auf seinen Servern. Alle Inhalte gelangen direkt von TikTok auf dein Gerät, und kein Download-Verlauf oder keine Aktivität wird gespeichert. Wenn du den Tab schließt, gibt es keine Aufzeichnung dessen, was du gesucht hast. Das schützt deine Privatsphäre und, als Bonus, macht Downloads schneller.\\n\\nWir empfehlen, heruntergeladene Inhalte ethisch zu nutzen: Respektiere Urheberrecht, gib dem ursprünglichen Ersteller Anerkennung, wenn du teilst, und hole vor jeglicher kommerziellen Nutzung eine Erlaubnis ein. Das Tool funktioniert nur mit öffentlichen Inhalten und fördert keine Urheberrechtsverletzungen. Menschenverstand und Respekt gegenüber den Personen hinter den Videos ist alles, worum wir bitten."
+          "Nutzung & Limits",
+          "Das Tool ist auf 200 Anfragen pro Minute pro IP-Adresse begrenzt, damit der Dienst für alle schnell und verfügbar bleibt. Eine normale persönliche Nutzung erreicht dieses Limit nie. Wenn Sie eine Ratenlimit-Meldung erhalten, warten Sie eine Minute und versuchen Sie es erneut. Anfragenkörper sind auf 200 KB begrenzt. Der Dienst scheitert sicher: wenn der Ratenlimiter nicht verfügbar ist, werden Anfragen abgelehnt, statt unkontrolliert durchgelassen zu werden. Wir speichern nichts von dem, was Sie herunterladen — Dateien reisen direkt von TikTok zu Ihrem Gerät, und kein Download- oder Suchverlauf wird gespeichert."
         ]
       ],
       "featuresTitle": "Was kannst du mit TikNoWatermark.app tun?",

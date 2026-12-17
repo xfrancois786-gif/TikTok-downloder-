@@ -443,20 +443,8 @@
       "subtitle": "O baixador de TikTok rápido, limpo e sem complicações.",
       "sections": [
         [
-          "O que é o TikNoWatermark.app?",
-          "O TikNoWatermark.app é um baixador de TikTok online que salva vídeos, fotos, stories, carrosséis, Fotos ao Vivo e áudio MP3 sem a marca d'água. Funciona diretamente pelo navegador, sem nada para instalar, em qualquer dispositivo: telefone, tablet ou computador. Você cola um link público, pressiona Pesquisar, e o arquivo original viaja direto do TikTok para o seu dispositivo.\\n\\nA ideia é deliberadamente limitada. Há um único trabalho — obter uma cópia limpa de um vídeo público do TikTok — e a ferramenta faz isso sem contas, assinaturas ou labirinto de botões. Tudo o mais no site existe para explicar este trabalho claramente e ajudar você a usar o resultado de forma responsável."
-        ],
-        [
-          "Por que o TikNoWatermark.app existe?",
-          "O TikNoWatermark.app foi criado para que criadores e usuários do dia a dia possam salvar uma cópia de seus próprios vídeos, e de conteúdo público do qual têm permissão para manter, em qualidade original e sem complicações. Muitas ferramentas existentes impõem limites de download, enterram o arquivo sob publicidade ou exigem registro antes de fazer qualquer coisa. Esta fricção é desnecessária para uma tarefa que deveria levar alguns segundos.\\n\\nO objetivo é simples: qualquer pessoa deveria poder salvar seu conteúdo do TikTok na melhor qualidade que existe, em qualquer dispositivo, gratuitamente e sem surpresas. A ferramenta é uma pequena alternativa respeitosa da privacidade às opções lotadas que existem — rápida de usar, honesta sobre suas limitações e clara sobre o que fará e não fará."
-        ],
-        [
-          "Como permanece gratuito?",
-          "O TikNoWatermark.app é gratuito para todos, sem contas e sem taxa por download. O serviço é mantido funcionando graças a uma publicidade discreta que cobre o custo dos servidores e do domínio, então a ferramenta nunca pede pagamento. Não há um nível premium que desbloqueie um arquivo melhor, porque a cópia original limpa é a oferta padrão, não um produto complementar.\\n\\nUma medida leve contra abusos mantém o serviço responsivo para todos, e o uso normal nunca a nota. O objetivo é uma ferramenta que permaneça rápida e disponível sem transformar o download em uma transação. Gratuito não deve significar lento, limitado ou coberto de pop-ups, e este site é construído para provar isso."
-        ],
-        [
-          "Privacidade e uso responsável",
-          "O TikNoWatermark.app não armazena nenhum vídeo, imagem ou dado pessoal em seus servidores. Todo o conteúdo viaja direto do TikTok para o seu dispositivo, e nenhum histórico de download ou atividade é mantido. Quando você fecha a aba, não há registro do que você pesquisou. Isso protege sua privacidade e, como bônus, torna os downloads mais rápidos.\\n\\nRecomendamos usar o conteúdo baixado de forma ética: respeite os direitos autorais, dê crédito ao criador original ao compartilhar e solicite permissão antes de qualquer uso comercial. A ferramenta funciona apenas com conteúdo público e não promove a violação de direitos autorais. Bom senso e respeito pelas pessoas por trás dos vídeos é tudo o que pedimos."
+          "Uso e limites",
+          "A ferramenta é limitada a 200 solicitações por minuto por endereço IP para manter o serviço rápido e disponível para todos. O uso pessoal normal nunca atinge esse limite. Se receber uma mensagem de limite de taxa, aguarde um minuto e tente novamente. Os corpos de solicitação são limitados a 200 KB. O serviço falha de forma segura: se o limitador de taxa estiver indisponível, as solicitações são rejeitadas em vez de passarem sem controle. Não armazenamos nada do que você baixa — os arquivos viajam diretamente do TikTok para o seu dispositivo, e nenhum histórico de download ou pesquisa é mantido."
         ]
       ],
       "featuresTitle": "O que você pode fazer com o TikNoWatermark.app?",
