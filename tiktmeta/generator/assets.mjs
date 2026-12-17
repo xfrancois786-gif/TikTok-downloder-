@@ -22,7 +22,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .dl-form{position:relative;max-width:620px;margin:0 auto}
 .dl-form input{width:100%;padding:14px 16px;padding-inline-end:56px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
 .dl-form input::placeholder{color:var(--muted)}
-.dl-btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer;text-shadow:0 1px 3px rgba(0,0,0,0.35)}
+.dl-btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer}
 .dl-paste-btn{position:absolute;top:50%;inset-inline-end:6px;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);cursor:pointer}
 .dl-paste-btn:hover{color:var(--text);background:var(--sel)}
 .dl-paste-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}

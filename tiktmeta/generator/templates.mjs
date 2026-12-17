@@ -97,7 +97,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.ahrefs.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.ahrefs.com; font-src 'self' https:; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com; font-src 'self' https:; base-uri 'self'; form-action 'self';">
   <title>${esc(title)} — ${SITE}</title>
   <meta name="description" content="${esc(metaDesc)}" />
   ${robots}
@@ -123,9 +123,6 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   <link rel="sitemap" type="application/xml" href="${DOMAIN}/sitemap.xml" />
   <link rel="llms" href="${DOMAIN}/llms.txt" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
-  <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
-  <link rel="preconnect" href="https://www.googletagmanager.com" />
-  <link rel="preconnect" href="https://www.google-analytics.com" />
   <link rel="preload" as="image" href="/assets/img/logo-sm.webp" fetchpriority="high" />
   <style>${MIN_CSS}</style>
   <style>
@@ -137,7 +134,6 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   </style>
   ${ld}
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');</script>
-  <script async src="https://analytics.ahrefs.com/analytics.js" data-key="hwy3URBEG69DRTrLO1ot1g"></script>
   <script>
     function loadGTM(){
       if(window.__gtmLoaded)return;
@@ -177,7 +173,7 @@ function footer(locale) {
   }).join('')}</nav>`;
   return `<footer class="site-footer"><div class="wrap footer-grid">
         <div class="footer-col footer-about">
-          <div class="brand"><img class="brand-mark" src="/assets/img/logo-sm.webp" alt="${SITE} logo" width="28" height="28" srcset="/assets/img/logo-sm.webp 1x, /assets/img/logo.webp 2x" /></div>
+          <div class="brand"><img class="brand-mark" src="/assets/img/logo-sm.webp" alt="${SITE} logo" width="28" height="28" srcset="/assets/img/logo-sm.webp 1x, /assets/img/logo-sm.webp 2x" /></div>
           <p class="muted">${ui.footer.tagline}</p>
           <div class="badges"><span class="badge">${icon('shield', 14, 'ico')}${ui.common.safePrivate}</span><span class="badge">${icon('user-check', 14, 'ico')}${ui.common.noReg}</span></div>
           <p class="fineprint">© 2026 ${SITE}. ${esc(ui.common.rights)}</p>
