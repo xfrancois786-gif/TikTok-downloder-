@@ -91,7 +91,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com; font-src 'self' https:; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.ahrefs.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.ahrefs.com; font-src 'self' https:; base-uri 'self'; form-action 'self';">
   <title>${esc(title)} — ${SITE}</title>
   <meta name="description" content="${esc(metaDesc)}" />
   ${robots}
@@ -131,6 +131,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
   </style>
   ${ld}
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');</script>
+  <script async src="https://analytics.ahrefs.com/analytics.js" data-key="hwy3URBEG69DRTrLO1ot1g"></script>
   <script>
     function loadGTM(){
       if(window.__gtmLoaded)return;
