@@ -101,7 +101,7 @@ export function renderHeader(locale, route) {
       ${skipLink}
       <!-- Brand -->
       <a href="${home}" class="tm-brand">
-        <img class="tm-logo" src="/assets/img/logo-sm.webp" alt="${SITE} logo" width="40" height="40" srcset="/assets/img/logo-sm.webp 1x, /assets/img/logo.webp 2x" fetchpriority="high" />
+        <img class="tm-logo" src="/assets/img/logo-sm.webp" alt="${SITE} logo" width="40" height="40" srcset="/assets/img/logo-sm.webp 1x, /assets/img/logo-sm.webp 2x" fetchpriority="high" />
         <span>${SITE}</span>
       </a>
 

@@ -14,7 +14,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .nav-link:hover,.nav-link.active{color:var(--text);background:var(--card);text-decoration:none}
 .nav-drop{position:relative}.nav-drop-menu{position:absolute;top:100%;left:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;min-width:200px;display:none;max-height:70vh;overflow:auto}
 .nav-drop:hover .nav-drop-menu{display:block}
-.nav-drop-menu a{display:block;padding:7px 10px;color:var(--muted);border-radius:6px;font-size:14px}
+.nav-drop-menu a{display:block;padding:7px 10px;color:var(--muted);border-radius:6px;font-size:14px;text-decoration:underline}
 .main{padding:28px 20px 60px}
 .hero{text-align:center;padding:40px 0 20px}
 .hero h1{font-size:clamp(28px,5vw,46px);line-height:1.15;margin:0 0 14px}
@@ -156,7 +156,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 /* Desktop nav links */
 .tm-nav{display:none}
 @media(min-width:768px){.tm-nav{display:flex;flex-direction:row;align-items:center;gap:1.25rem;flex-shrink:0}}
-.tm-nav a,.tm-nav button{display:inline-flex;align-items:center;gap:0.25rem;font-size:0.9375rem;font-weight:500;white-space:nowrap;flex-shrink:0;text-decoration:none;color:inherit}
+.tm-nav a,.tm-nav button{display:inline-flex;align-items:center;gap:0.25rem;font-size:0.9375rem;font-weight:500;white-space:nowrap;flex-shrink:0;text-decoration:underline;color:inherit}
 /* Right-side controls (theme toggle, language selector, mobile menu) */
 .tm-actions{display:flex;flex-direction:row;align-items:center;gap:0.5rem;flex-shrink:0}
 .tm-icon-btn,.tm-lang-trigger{display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:0.375rem;height:2.25rem;padding:0 0.625rem;border:1px solid var(--line);border-radius:0.5rem;background:transparent;font-size:0.875rem;font-weight:600;white-space:nowrap;flex-shrink:0;cursor:pointer;color:inherit}
