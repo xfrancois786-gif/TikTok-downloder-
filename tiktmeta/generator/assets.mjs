@@ -22,7 +22,7 @@ a{color:#ff5c7a;text-decoration:underline}a:hover{text-decoration:underline}
 .dl-form{position:relative;max-width:620px;margin:0 auto}
 .dl-form input{width:100%;padding:14px 16px;padding-inline-end:56px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
 .dl-form input::placeholder{color:var(--muted)}
-.dl-btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer}
+.dl-btn{display:inline-block;background:#be123c;color:#fff;border:0;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;cursor:pointer}
 .dl-paste-btn{position:absolute;top:50%;inset-inline-end:6px;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);cursor:pointer}
 .dl-paste-btn:hover{color:var(--text);background:var(--sel)}
 .dl-paste-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
@@ -83,7 +83,7 @@ a{color:#ff5c7a;text-decoration:underline}a:hover{text-decoration:underline}
 .dl-opt.is-loading .dl-ico{color:var(--muted)}
 .dl-bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:transparent}
 .dl-opt.is-loading .dl-bar{background:var(--line)}
-.dl-fill{display:block;height:100%;width:0;background:var(--brand);transition:width .15s}
+.dl-fill{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--brand);transition:transform .15s}
 .dl-avatar-lg{width:64px;height:64px;border-radius:50%}
 .dl-cap-lg{font-size:14px;line-height:1.4;margin:10px 0;max-height:180px;overflow:auto}
 @media(max-width:820px){.feature-strip{grid-template-columns:1fr 1fr}.compat-grid{grid-template-columns:1fr 1fr}}
@@ -253,7 +253,7 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
         function pump(){ return reader.read().then(function(res){
           if(res.done){ done(new Blob(chunks)); return; }
           chunks.push(res.value); got+=res.value.length;
-          if(fill&&total){ fill.style.width=Math.min(100,Math.round(got/total*100))+'%'; }
+          if(fill&&total){ fill.style.transform='scaleX('+(Math.min(100,Math.round(got/total*100))/100)+')'; }
           return pump();
         }); }
         return pump();

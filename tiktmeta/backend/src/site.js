@@ -741,11 +741,12 @@ const REDIRECT_MAP = new Map([
 
 const CSP =
   "default-src 'self'; " +
-  "script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; " +
-  "style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; " +
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.buymeacoffee.com; " +
+  "style-src 'self' 'unsafe-inline'; " +
   "img-src 'self' data: https:; " +
-  "connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev; " +
+  "connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com https://cdnjs.buymeacoffee.com; " +
   "font-src 'self' https:; " +
+  "frame-src 'self' https://cdnjs.buymeacoffee.com https://www.buymeacoffee.com https://buymeacoffee.com; " +
   "frame-ancestors 'self'; " +
   "base-uri 'self'; " +
   "form-action 'self';";
@@ -753,6 +754,7 @@ const CSP =
 function withSecurityHeaders(response, cacheControl) {
   const headers = new Headers(response.headers);
   headers.set('Content-Security-Policy', CSP);
+  headers.set('Cross-Origin-Opener-Policy', 'same-origin-allow-popups');
   headers.set('X-Content-Type-Options', 'nosniff');
   headers.set('X-Frame-Options', 'SAMEORIGIN');
   headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
