@@ -771,9 +771,9 @@ function cacheFor(urlPath) {
   if (/\.(js|css|png|jpg|jpeg|gif|svg|ico|woff2?|ttf|eot)(\?|$)/i.test(urlPath)) {
     return 'public, max-age=31536000, immutable';
   }
-  // HTML pages — cache for 1 hour, stale-while-revalidate for 1 day
+  // HTML pages — cache for 5 minutes, stale-while-revalidate for 5 minutes
   if (urlPath.endsWith('.html') || urlPath === '/' || !urlPath.includes('.')) {
-    return 'public, max-age=3600, stale-while-revalidate=86400';
+    return 'public, max-age=300, stale-while-revalidate=300';
   }
   return 'public, max-age=3600';
 }
