@@ -1,3 +1,5 @@
+import { SECURITY_HEADERS } from './security-headers.mjs';
+
 // Redirect map generated from _redirects (607 entries)
 const REDIRECT_MAP = new Map([
     ["/tiktok-downloader", { destination: "/tools/tiktok-downloader", status: 301 }],
@@ -739,27 +741,9 @@ const REDIRECT_MAP = new Map([
     ["/ru/pages/cookie-policy", { destination: "/ru/политика-cookie", status: 301 }]
 ]);
 
-const CSP =
-  "default-src 'self'; " +
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; " +
-  "style-src 'self' 'unsafe-inline'; " +
-  "img-src 'self' data: https:; " +
-  "connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com; " +
-  "font-src 'self' https:; " +
-  "frame-src 'self'; " +
-  "frame-ancestors 'self'; " +
-  "base-uri 'self'; " +
-  "form-action 'self';";
-
 function withSecurityHeaders(response, cacheControl) {
   const headers = new Headers(response.headers);
-  headers.set('Content-Security-Policy', CSP);
-  headers.set('Cross-Origin-Opener-Policy', 'same-origin-allow-popups');
-  headers.set('X-Content-Type-Options', 'nosniff');
-  headers.set('X-Frame-Options', 'SAMEORIGIN');
-  headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
-  headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=()');
-  headers.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains; preload');
+  for (const [name, value] of Object.entries(SECURITY_HEADERS)) headers.set(name, value);
   if (cacheControl) headers.set('Cache-Control', cacheControl);
   return new Response(response.body, {
     status: response.status,

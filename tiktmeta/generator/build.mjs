@@ -8,6 +8,7 @@ import { LOCALES, DEFAULT_LOCALE, lp, RTL, hreflangTag } from './i18n.mjs';
 import { localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import * as T from './templates.mjs';
 import { CSS, MAIN_JS, DL_JS, LOGO, OG, HERO, JPG_B64, MIN_CSS, MIN_MAIN_JS, MIN_DL_JS } from './assets.mjs';
+import { SECURITY_HEADERS } from '../backend/src/security-headers.mjs';
 import { LOGO_PNG_B64, LOGO_WEBP_B64, LOGO_SM_WEBP_B64 } from './logo-b64.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -291,14 +292,11 @@ async function writeRobotsAndSitemaps(locales) {
   const wrap = (arr) =>
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${arr.join('\n')}\n</urlset>\n`;
   await w('sitemap.xml', wrap(all));
+  const headerBlock = Object.entries(SECURITY_HEADERS)
+    .map(([name, value]) => `  ${name}: ${value}`)
+    .join('\n');
   await w('_headers', `/*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com; font-src 'self' https:; frame-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self';
-  Cross-Origin-Opener-Policy: same-origin-allow-popups
-  X-Content-Type-Options: nosniff
-  X-Frame-Options: SAMEORIGIN
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
-  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+${headerBlock}
 /404.html
   Cache-Control: public, max-age=0, must-revalidate
 /assets/*
