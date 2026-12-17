@@ -1,13 +1,11 @@
 {
   "ui": {
     "nav": {
-      "home": "Início",
       "tools": "Ferramentas",
       "blog": "Blog",
-      "howto": "Como Usar",
       "about": "Sobre",
       "contact": "Contato",
-      "faq": "FAQ"
+      "faq": "Perguntas Frequentes"
     },
     "hero": {
       "title": "Baixador TikTok — Sem Marca d'Água · Grátis",
@@ -15,8 +13,7 @@
     },
     "cta": {
       "title": "Pronto para Baixar?",
-      "text": "Comece a baixar seus vídeos favoritos do TikTok sem marca d'água e em sua qualidade original. Sem registro ou instalação necessária.",
-      "btn": "Começar"
+      "text": "Cole seu link do TikTok acima e pegue o arquivo em segundos — sem marca d'água, sem cadastro, sem complicação."
     },
     "common": {
       "safePrivate": "Seguro e Privado",
@@ -62,8 +59,8 @@
       "tagline": "A forma mais rápida e segura de baixar vídeos, fotos e stories do TikTok sem marca d'água. 100 % grátis, sem cadastro."
     },
     "steps": {
-      "title": "Baixe em 3 Passos",
-      "lead": "Três passos. Levará menos de 10 segundos."
+      "title": "Baixar em 3 Passos",
+      "lead": "O processo é simples e funciona em qualquer dispositivo:"
     },
     "notFound": {
       "title": "404 — Página não encontrada",
@@ -99,13 +96,51 @@
       "hdOriginal": "HD · Qualidade original",
       "coverAlt": "capa"
     },
-    "metaDescription": "Baixador de TikTok grátis: salve vídeos sem marca d'água em HD/qualidade original, mais MP3, fotos e stories. Sem cadastro ou app: cole um link.",
+    "metaDescription": "Baixador de TikTok grátis: salve vídeos, fotos e conteúdo sem marca d'água em qualidade HD, mais MP3. Sem cadastro nem app; cole um link.",
     "orgKnowsAbout": [
       "TikTok",
       "Download de vídeos",
       "Formatos de vídeo e áudio",
       "Direitos autorais dos criadores"
-    ]
+    ],
+    "whyChoose": "Por Que Escolher TikNoWatermark.app?",
+    "getStarted": "Começar",
+    "open": "Abrir",
+    "safePrivate": "Seguro e Privado",
+    "noReg": "Sem Cadastro Necessário",
+    "independent": "é um serviço independente e não é afiliado, patrocinado ou associado ao TikTok ou à ByteDance Ltd.",
+    "rights": "Todos os direitos reservados.",
+    "freeForever": "Baixe rápido. Grátis para sempre.",
+    "madeWith": "Feito com",
+    "madeIn": "na República Dominicana",
+    "terms": "Termos de Serviço",
+    "privacy": "Política de Privacidade",
+    "cookies": "Política de Cookies",
+    "legal": "Jurídico",
+    "quickLinks": "Links Rápidos",
+    "otherToolsLead": "Mais ferramentas para suas necessidades",
+    "relatedPages": "Páginas Relacionadas",
+    "relatedPagesLead": "Páginas que respondem à mesma pergunta",
+    "alternatives": "Alternativas",
+    "download": "Baixar",
+    "openProfile": "Abrir perfil",
+    "paste": "Colar link do TikTok",
+    "pasteBtn": "Colar",
+    "whyWatermark": "Por que alguns vídeos do TikTok só baixam com marca d'água?",
+    "privateVideos": "Funciona com vídeos ou contas privadas?",
+    "legalDownload": "É legal baixar vídeos do TikTok?",
+    "needAccount": "Preciso criar uma conta ou instalar algo?",
+    "storeVideos": "Vocês armazenam meus vídeos nos servidores?",
+    "videoQuality": "Em que qualidade os vídeos são baixados?",
+    "worksUS": "Funciona nos EUA e em outros países?",
+    "downloadFail": "O que faço se o download não inicia?",
+    "useResponsibly": "Use com Responsabilidade",
+    "whySave": "Por Que Salvar Vídeos do TikTok?",
+    "downloadNoWatermark": "Baixar Sem Marca d'Água",
+    "worksEverywhere": "Funciona nos EUA, Reino Unido e em Todo Lugar",
+    "howItWorks": "Como Funciona Por Baixo dos Panos",
+    "whatQuality": "Que Qualidade Você Realmente Obtém?",
+    "whatCannot": "O Que Não Pode Fazer"
   },
   "categoryLabels": {
     "video": "Vídeo",
@@ -121,16 +156,16 @@
       "intro": "Salve qualquer vídeo do TikTok com {t} — qualidade original, sem marca d'água, direto dos servidores do TikTok para o seu dispositivo.",
       "steps": [
         [
-          "Abra o TikTok",
-          "Encontre o vídeo que deseja salvar no aplicativo ou em tiktok.com."
+          "Abrir TikTok",
+          "Encontre o vídeo, apresentação de slides, carrossel de fotos ou história que quer salvar no app ou no tiktok.com."
         ],
         [
-          "Copie o link",
-          "Toque em Compartilhar → Copiar link. Links curtos vm.tiktok.com e vt.tiktok.com também funcionam."
+          "Copiar o link",
+          "Toque em Compartilhar → Copiar link. Os links curtos vm.tiktok.com e vt.tiktok.com também funcionam."
         ],
         [
-          "Cole e baixe",
-          "Cole o link acima: o download começa automaticamente. Depois escolha o formato."
+          "Colar e baixar",
+          "Cole a URL acima — o download começa automaticamente, depois escolha HD MP4, áudio MP3 ou imagens."
         ]
       ]
     },
@@ -283,11 +318,11 @@
       "intro": "Baixe vídeos do TikTok sem marca d'água em três passos simples — no iPhone, Android e PC.",
       "stats": [
         {
-          "value": "30 s",
+          "value": "30 seg",
           "label": "Tempo médio"
         },
         {
-          "value": "100 %",
+          "value": "100%",
           "label": "Seguro e privado"
         },
         {
@@ -297,75 +332,60 @@
       ],
       "sections": [
         {
-          "h": "Baixar em 4 passos de qualquer dispositivo",
-          "p": "O mesmo método funciona em PC, Mac, Android, iPhone e tablets. Você só precisa de um link público do TikTok e de um navegador.",
+          "h": "Baixar em 4 Passos de Qualquer Dispositivo",
+          "p": "O mesmo método funciona em PC, Mac, Android, iPhone e tablets. Você só precisa de um link público do TikTok e um navegador.",
           "steps": [
-            "Abra o TikTok e encontre o vídeo, carrossel ou story que deseja salvar, no aplicativo ou no tiktok.com.",
+            "Abra o TikTok e encontre o vídeo, apresentação de slides ou história que quer salvar, no app ou no tiktok.com.",
             "Copie o link: toque em Compartilhar → Copiar link. Os links curtos vm.tiktok.com e vt.tiktok.com também funcionam.",
-            "Cole a URL no campo acima e pressione Pesquisar para ler a publicação.",
-            "Baixe: escolha Vídeo HD, MP3 ou imagens. O arquivo vai direto para o seu dispositivo."
+            "Cole a URL no campo acima e toque em Buscar para ler a publicação.",
+            "Baixe: escolha Vídeo HD, MP3 ou imagens. O arquivo vai direto pro seu dispositivo como MP4, MP3 ou JPG/PNG."
           ]
         },
         {
           "h": "No PC (Windows, Mac, Linux)",
-          "p": "O fluxo para desktop é o mesmo em todos os navegadores, e o arquivo limpo chega direto ao seu editor.",
+          "p": "O fluxo no desktop é o mesmo em todos os navegadores, e o arquivo limpo cai direto no seu editor.",
           "steps": [
-            "Abra o tiktok.com no seu navegador (Chrome, Firefox, Edge ou Safari) e encontre o vídeo. Se você o encontrou no celular, envie o link para você mesmo pelo WhatsApp ou Telegram e abra-o no computador.",
-            "Copie o URL diretamente da barra de endereço, ou use o botão Compartilhar → Copiar link do próprio vídeo.",
-            "Vá para o TikNoWatermark.app, cole o link com Ctrl+V (Cmd+V no Mac) e pressione Pesquisar.",
-            "Escolha Vídeo HD ou Áudio MP3. O arquivo chega na sua pasta Downloads com extensão .mp4 ou .mp3, pronto para arrastar para o CapCut, Premiere ou DaVinci.",
-            "Se o vídeo abrir em uma nova aba do navegador em vez de baixar, clique com o botão direito na imagem e escolha Salvar vídeo como para salvar onde você quiser."
+            "Abra tiktok.com no seu navegador (Chrome, Firefox, Edge ou Safari) e encontre o vídeo. Se viu no celular, mande o link pra você no WhatsApp ou Telegram e abra no computador.",
+            "Copie a URL direto da barra de endereços, ou use o botão Compartilhar → Copiar link do próprio vídeo.",
+            "Vá no TikNoWatermark.app, cole o link com Ctrl+V (Cmd+V no Mac), e toque em Buscar.",
+            "Escolha Vídeo HD ou Áudio MP3. O arquivo cai na sua pasta Downloads com extensão .mp4 ou .mp3, pronto pra arrastar pro CapCut, Premiere ou DaVinci.",
+            "Se o vídeo abre numa aba nova em vez de baixar, clique direito na imagem e escolha Salvar vídeo como para salvar onde quiser."
           ],
-          "tip": "Dica: o painel de downloads do navegador (Ctrl+J no Windows e Linux) mostra o arquivo que você acabou de salvar com um atalho para sua pasta, caso você não o encontre."
+          "tip": "Dica: o painel de downloads do navegador (Ctrl+J no Windows e Linux) mostra o arquivo que você acabou de salvar com atalho pra pasta dele, caso não ache."
         },
         {
           "h": "No Android",
-          "p": "O Android lida com downloads limpos pelo Chrome, e o arquivo aparece na sua galeria em segundos.",
+          "p": "Android gerencia downloads limpo pelo Chrome, e o arquivo aparece na sua galeria em segundos.",
           "steps": [
             "Abra o TikTok, encontre o vídeo e toque em Compartilhar → Copiar link.",
-            "Abra o Chrome (ou seu navegador habitual), vá para o TikNoWatermark.app e segure o campo de pesquisa para escolher Colar.",
-            "Pressione Pesquisar e escolha seu formato. Na primeira vez, o navegador pode pedir permissão para baixar arquivos ou acessar o armazenamento: aceite-a, pois ela só é pedida uma vez.",
-            "O arquivo fica na pasta Downloads do seu armazenamento interno. Os vídeos MP4 aparecem no app Galeria ou no Google Photos assim que o sistema os indexa, geralmente em segundos.",
-            "Se você não vê na galeria, abra o app Arquivos do seu telefone, vá para Downloads e abra-o de lá. Você também pode movê-lo para Vídeos ou DCIM para manter as coisas organizadas."
+            "Abra Chrome (ou seu navegador de costume), vá no TikNoWatermark.app, e segure o campo de busca pra escolher Colar.",
+            "Toque em Buscar e escolha seu formato: Vídeo HD (MP4) ou Áudio MP3. A primeira vez, o navegador pode pedir permissão pra baixar arquivos ou acessar armazenamento: aceite, porque só pergunta uma vez.",
+            "O arquivo termina na pasta Downloads do seu armazenamento interno. Vídeos MP4 aparecem no seu app Galeria ou Google Photos assim que o sistema indexa, geralmente em segundos.",
+            "Se não vê na galeria, abra o app Arquivos do seu celular, vá em Downloads e abra de lá. Também pode mover pra Filmes ou DCIM pra organizar."
           ],
-          "tip": "Dica: se você baixou vários arquivos em sequência, como as fotos de um carrossel, no Chrome toque nos três pontos → Downloads para ver todos eles sem sair do navegador."
+          "tip": "Dica: baixou vários arquivos seguidos, como as fotos de um carrossel? No Chrome, toque nos três pontinhos → Downloads pra ver todos sem sair do navegador."
         },
         {
           "h": "No iPhone ou iPad",
-          "p": "No iOS, o Safari é o navegador que lida corretamente com downloads, e o arquivo chega no app Arquivos.",
+          "p": "No iOS, o Safari é o navegador que lida com downloads direito, e o arquivo cai no app Arquivos.",
           "steps": [
             "Abra o TikTok, encontre o vídeo e toque em Compartilhar → Copiar link.",
-            "Abra o Safari. No iOS, o Safari é o navegador que lida com downloads de arquivos; outros navegadores podem não oferecer a opção de salvar.",
-            "Vá para o TikNoWatermark.app, segure o campo de pesquisa, toque em Colar e depois em Pesquisar.",
-            "Toque em Baixar. O Safari pedirá confirmação e, uma vez aceita, uma seta de download aparece ao lado da barra de endereço mostrando o progresso.",
-            "O arquivo é salvo no app Arquivos, no No Meu iPhone ou no iCloud Drive (dependendo das configurações), na pasta Downloads.",
-            "Para movê-lo para sua galeria, abra Arquivos, segure o vídeo pressionado, toque em Compartilhar e escolha Salvar vídeo. O iOS pedirá permissão para acessar as Fotos na primeira vez; depois disso, o vídeo aparece no seu rolo da câmera como qualquer outro."
+            "Abra o Safari. No iOS, o Safari é o navegador que gerencia downloads de arquivo; outros navegadores podem não oferecer a opção de salvar.",
+            "Vá no TikNoWatermark.app, segure o campo de busca, toque em Colar, e depois em Buscar.",
+            "Escolha Vídeo HD (MP4) ou Áudio MP3. O arquivo salva no app Arquivos, na pasta Downloads. De lá você pode compartilhar, mover pra Fotos, ou mandar por AirDrop."
           ],
-          "tip": "Dica: em Ajustes → Safari → Downloads, você pode escolher No Meu iPhone em vez de iCloud Drive, para que os downloads não consumam seu armazenamento iCloud."
+          "tip": "Dica: se o Safari perguntar \"Permitir downloads deste site?\", toque em Permitir. Só aparece a primeira vez."
         },
         {
-          "h": "Vídeo MP4 em HD",
-          "p": "O vídeo completo com imagem e áudio em um único arquivo MP4 usando o codec H.264, o padrão usado pelo TikTok e reconhecido por qualquer dispositivo, editor e plataforma sem conversão. Ele é baixado sem marca d'água nem @nome de usuário, porque é a versão original do criador, não a cópia com o logo gerada pelo botão Salvar do aplicativo. Você obtém até 1080p, dependendo do que foi publicado. É ideal para editar no CapCut ou Premiere, arquivar ou republicar nos Reels e Shorts com autorização e crédito do autor."
-        },
-        {
-          "h": "Áudio MP3",
-          "p": "Apenas a trilha sonora do vídeo, extraída e entregue como MP3, o formato que qualquer telefone, computador ou autorádio lê. É perfeito para músicas virais, efeitos sonoros, clipes de podcast ou vozes. Duas coisas para lembrar: você obtém o áudio exatamente como soa neste vídeo específico, com todas as vozes ou mixagens que o criador adicionou, e a qualidade final depende da faixa original, pois a extração não pode melhorar o que não está lá. Para escuta pessoal ou toque, é ideal; para uso comercial, verifique os direitos primeiro."
-        },
-        {
-          "h": "Imagens JPG de carrosséis",
-          "p": "Quando você cola o link de um slideshow ou carrossel, o TikNoWatermark.app detecta cada imagem e permite que você as baixe uma por uma como JPG de alta resolução. Um carrossel não é um MP4: o TikTok o publica como imagens separadas mais uma faixa de áudio, então você também pode recuperar o som separadamente em MP3. E se o primeiro slide tem movimento, é uma Foto ao Vivo, então você pode salvar tanto a foto fixa quanto seu vídeo MP4 com animação. As imagens são numeradas, o que facilita manter a ordem original."
-        },
-        {
-          "h": "O que determina a resolução",
-          "p": "O que o criador enviou, nada mais. O TikTok mantém o vídeo na resolução da publicação original (1080 por 1920 se foi filmado verticalmente com um telefone recente), e o TikNoWatermark.app localiza a melhor versão desse arquivo que existe. Se o vídeo foi gravado em 720p, publicado de um aplicativo terceirizado ou recomprimido pelo TikTok, não há cópia 1080p em nenhum servidor, e nenhum baixador honesto pode fabricá-la: o superesampleamento só infla o tamanho do arquivo e desfoca a imagem. Assim, a qualidade que você vê no aplicativo é a qualidade que você baixa."
-        },
-        {
-          "h": "Soluções para problemas comuns",
-          "p": "O download não começa: verifique se o vídeo é público e se o link aponta para uma publicação específica, não para um perfil. No iPhone, use o Safari, o navegador que lida com downloads no iOS. Se nada acontecer quando você pressionar Baixar, seu navegador provavelmente bloqueou o download, então procure o aviso ao lado da barra de endereço e autorize-o. Como último recurso, copie o link novamente pelo botão Compartilhar do TikTok e repita o processo.\\n\\nO vídeo parece embaçado ou de baixa qualidade: o TikNoWatermark.app baixa a melhor qualidade que o TikTok oferece para este vídeo, sem recomprimir. Se o original foi carregado em baixa resolução, nenhuma cópia melhor existe em nenhum servidor. Veja como o vídeo aparece no próprio aplicativo; se não estiver nítido lá também, essa é a qualidade real do arquivo.\\n\\nO link não é reconhecido: copie-o pela opção Copiar link do botão Compartilhar. Os links longos (tiktok.com/@usuario/video/...) funcionam, e os links curtos vm.tiktok.com e vt.tiktok.com gerados pelo aplicativo móvel também funcionam. O que não funciona: links encurtados por outros serviços como bit.ly, ou links para perfis ou hashtags. A URL deve apontar para uma publicação específica.\\n\\nO link curto dá erro: esses links curtos são gerados pelo aplicativo móvel quando você compartilha, e o TikNoWatermark.app os aceita e os resolve automaticamente. Se um link específico falhar, geralmente é porque foi copiado de forma incompleta ou o redirecionamento do TikTok expirou. A solução rápida é abrir o link no seu navegador para acessar o vídeo, copiar o URL longo da barra de endereço e colá-lo em vez disso.\\n\\nEu esperava um MP4 mas obtive fotos separadas: a publicação é um carrossel, não um vídeo. O TikTok publica apresentações de slides como imagens JPG separadas com o áudio por conta própria, e é assim que são entregues. Isso não é um download falhado; é o formato em que o conteúdo existe.\\n\\nO download para no meio do caminho: em uma conexão instável, o navegador pode interromper a transferência e deixar um arquivo incompleto que não toca. Exclua esse arquivo, verifique sua conexão ou mude de dados móveis para Wi-Fi, e tente novamente."
-        },
-        {
-          "h": "Uso responsável do conteúdo baixado",
-          "p": "O TikNoWatermark.app facilita o download de conteúdo público do TikTok. Os usuários são responsáveis por cumprir as leis de direitos autorais e os termos de serviço do TikTok. Recomendamos usar o conteúdo baixado para uso pessoal, dar crédito ao criador original ao compartilhar ou solicitar permissão para uso comercial. Não promovemos infração de direitos autorais."
+          "h": "Solução de Problemas",
+          "p": "A maioria dos problemas se resolve com um destes passos:",
+          "steps": [
+            "O vídeo não é público ou o link aponta pra um perfil, não pra uma publicação específica.",
+            "No iPhone, use o Safari — outros navegadores podem bloquear o download.",
+            "O link foi copiado incompleto ou vem de um encurtador tipo bit.ly; copie de novo do Compartilhar → Copiar link do TikTok.",
+            "O vídeo tem restrição de idade ou região imposta pelo TikTok; isso a gente não consegue contornar.",
+            "Tente limpar o cache do navegador ou abra uma aba anônima."
+          ]
         }
       ],
       "features": [
@@ -921,33 +941,43 @@
     "features": [
       {
         "icon": "video",
-        "title": "Sem marca d'água",
-        "text": "Você obtém a versão original do criador — o mesmo arquivo limpo que o TikTok reproduz no aplicativo, não a cópia com o logo gerada pelo botão Salvar. Está pronto para seu arquivo pessoal ou para regravar seu próprio conteúdo, sem sobreposição para cortar ou cobrir."
+        "title": "Sem Marca d'Água — MP4 Limpo",
+        "text": "Você obtém a versão original do criador — o mesmo arquivo limpo que o TikTok toca dentro do app, não a cópia com logo que o botão Salvar gera. Está pronto para seu arquivo pessoal ou para re-editar seu próprio conteúdo, sem sobreposição para recortar ou cobrir. Remove a marca d'água instantaneamente."
       },
       {
         "icon": "zap",
-        "title": "Qualidade HD",
-        "text": "O arquivo é baixado exatamente como foi publicado, sem recompressão. Se o criador publicou em 1080p, você obtém 1080p; se eles filmaram em 720p, esse é o limite real. O que você vê no aplicativo é o que você salva, sem etapa intermediária para degradar a imagem."
+        "title": "Qualidade HD / 1080p",
+        "text": "O arquivo baixa exatamente como foi publicado, sem recompressão. Se o criador fez upload em 1080p, você recebe 1080p; se filmaram em 720p, esse é o teto real. O que você vê no app é o que você salva, sem passo intermediário para degradar a imagem."
+      },
+      {
+        "icon": "music",
+        "title": "Extração de Áudio MP3 e Sons",
+        "text": "Extraia a faixa de áudio de qualquer vídeo do TikTok como arquivo MP3 de alta qualidade. Salve música, locuções ou sons para ouvir offline ou remixar — grátis, sem login."
+      },
+      {
+        "icon": "image",
+        "title": "Suporte a Apresentações, Fotos e Carrosséis",
+        "text": "Baixe apresentações e carrosséis do TikTok como imagens individuais (JPG/PNG). Cada foto é salva em sua resolução original sem marca d'água, pronta para sua galeria ou edição."
       },
       {
         "icon": "user-check",
-        "title": "Grátis, sem cadastro",
-        "text": "Sem contas, sem assinaturas, sem taxa por download. Salve seu conteúdo quantas vezes quiser, sempre grátis. Aplicamos apenas uma proteção leve contra abusos que o uso normal nunca nota, então a ferramenta permanece rápida e disponível para todos."
+        "title": "Grátis, Sem Cadastro, Sem Login",
+        "text": "Sem contas, sem assinaturas, sem cobranças por download. Salve seu conteúdo quantas vezes precisar, sempre grátis. Aplicamos apenas uma proteção anti-abuso leve que o uso normal nunca nota, para que a ferramenta permaneça rápida e disponível para todos."
       },
       {
         "icon": "globe",
-        "title": "Funciona em qualquer lugar",
-        "text": "iPhone, Android, Windows, Mac, Linux e Chromebook. Qualquer navegador moderno funciona, sem aplicativos nem extensões para instalar. A mesma interface cobre todos os dispositivos, então você nunca está vinculado a uma única plataforma ou sistema operacional."
+        "title": "Funciona em Todo Lugar — Ferramenta Online",
+        "text": "iPhone, Android, Windows, Mac, Linux e Chromebook. Qualquer navegador moderno funciona, sem apps ou extensões para instalar. A mesma interface cobre todos os dispositivos, online e grátis."
       },
       {
         "icon": "shield",
-        "title": "Privacidade em primeiro lugar",
-        "text": "Não armazenamos nada do que você baixa. Sem vídeos, sem histórico, sem pesquisas. O arquivo viaja direto dos servidores do TikTok para o seu dispositivo, e quando você fecha a aba, não há registro do que pesquisou. Isso protege sua privacidade e também torna os downloads mais rápidos."
+        "title": "Privacidade em Primeiro Lugar",
+        "text": "Não armazenamos seus downloads, não rastreamos seus links, não exigimos dados pessoais. O vídeo vai direto do CDN do TikTok para seu dispositivo. Nossa análise é anônima e agregada, sem criação de perfis."
       },
       {
         "icon": "file-text",
-        "title": "Vídeo em texto",
-        "text": "Cole um link e leia o que é dito no vídeo, a partir das legendas do TikTok. Copie o texto ou baixe-o como TXT, ou como SRT com carimbos de tempo para legendas. É uma maneira rápida de citar, estudar ou tornar um vídeo acessível sem assisti-lo."
+        "title": "Vídeo para Texto — Legendas e SRT",
+        "text": "Extraia legendas, transcrições ou legendas SRT de qualquer vídeo do TikTok. Útil para acessibilidade, tradução, pesquisa ou reaproveitar o conteúdo falado em posts de blog e anotações."
       }
     ],
     "guide": {
@@ -955,34 +985,36 @@
       "lead": "Tudo o que você precisa saber, em linguagem simples e sem enrolação.",
       "sections": [
         {
-          "h": "Por que salvar vídeos do TikTok?",
-          "p": "O caso mais comum é o dos próprios criadores. Eles querem uma cópia dos próprios vídeos em qualidade original para republicar nos Reels ou Shorts sem o logotipo de outra plataforma estampado, ou simplesmente guardar um backup caso percam o acesso à conta. O TikTok não oferece uma maneira prática de exportar seu próprio conteúdo limpo, e um baixador preenche essa lacuna.\\n\\nHá também usos do dia a dia. Professores salvam material para exibir em aula sem depender de Wi-Fi, as pessoas coletam receitas, rotinas de exercícios ou tutoriais, e qualquer um que queira guardar um vídeo de referência antes que seu autor o exclua. É toda a ideia: cole um link, pesquise, baixe."
+          "h": "Por Que Salvar Vídeos do TikTok?",
+          "p": "O caso mais comum são os próprios criadores. Eles querem uma cópia de seus vídeos em qualidade original para repostar no Reels ou Shorts sem o logo de outra plataforma estampado em cima, ou simplesmente para manter um backup caso percam o acesso à conta. O TikTok não oferece um jeito conveniente de exportar seu próprio conteúdo limpo, e um baixador preenche essa lacuna.\n\nTambém há usos do dia a dia. Professores salvam material para passar em aula sem depender do Wi-Fi, gente coleciona receitas, rotinas de treino ou tutoriais, e qualquer um que queira guardar um vídeo de referência antes que o autor o apague. Essa é a ideia toda: cole o link, busque, baixe."
         },
         {
-          "h": "Baixar sem marca d'água",
-          "p": "Aqui está o detalhe que quase ninguém explica. Quando você usa o botão Salvar vídeo no aplicativo, o TikTok gera uma cópia com o logotipo e o @nome de usuário incorporados na imagem. Mas a versão que é reproduzida no aplicativo — aquela que o criador realmente publicou — não carrega essa camada. Um baixador localiza precisamente esse arquivo original e o entrega como está: sem recodificação, sem recorte, nada adicionado.\\n\\nÉ por isso que não ter marca d'água não significa apagar o logo com truques de edição, o que deixa sempre manchas ou áreas borradas. Significa que você baixa a versão limpa que já existia nos servidores do TikTok. O vídeo sai pronto para ser editado, arquivado ou qualquer coisa que você precise."
+          "h": "Baixar Sem Marca d'Água",
+          "p": "Aqui está o detalhe que quase ninguém explica. Quando você usa o botão Salvar vídeo dentro do app, o TikTok gera uma cópia com o logo e o @usuario queimados na imagem. Mas a versão que roda dentro do app — a que o criador realmente fez upload — não carrega essa camada. Um baixador localiza precisamente esse arquivo original e o entrega como está: sem recodificação, sem recorte, nada adicionado.\n\nPor isso sem marca d'água não significa apagar o logo com truques de edição, que sempre deixam manchas ou manchas borradas. Significa que você baixa a versão limpa que já existia nos servidores do TikTok. O vídeo sai pronto para editar, arquivar ou o que você precisar."
         },
         {
-          "h": "Funciona nos Estados Unidos, no Reino Unido e em todos os lugares",
-          "p": "Estados Unidos, Reino Unido, Canadá, Austrália, Irlanda, Nova Zelândia, Filipinas e todos os outros países onde o TikTok serve o conteúdo. Funciona no seu telefone (iPhone ou Android) ou no seu computador (PC Windows, Mac ou Chromebook). Não aplicamos bloqueio geográfico nem limite por região.\\n\\nA única exceção é um criador que restringiu seu vídeo a certos países. Essa restrição permanece, pois vem do TikTok, não de nós. Tudo o mais está aberto, então você pode baixar de qualquer lugar."
+          "h": "Funciona nos EUA, Reino Unido e em Todo Lugar",
+          "p": "Estados Unidos, Reino Unido, Canadá, Austrália, Irlanda, Nova Zelândia, Filipinas e todos os outros países onde o TikTok serve o conteúdo. Funciona no seu celular (iPhone ou Android) ou no seu computador (PC Windows, Mac ou Chromebook). Não aplicamos bloqueios geográficos nem limites por região.\n\nA única exceção é um criador que restringiu o vídeo a certos países. Essa restrição permanece, porque vem do TikTok, não de nós. Todo o resto está aberto, então você pode baixar de onde estiver."
         },
         {
-          "h": "Como funciona por debaixo dos panos",
-          "p": "Não há mistério aqui. Quando você cola um link, a ferramenta pesquisa a publicação da mesma forma que seu navegador faria e lê os dados que o TikTok expõe publicamente para que a publicação possa ser reproduzida. Entre esses dados está o endereço do arquivo de vídeo original — o mesmo que o aplicativo transmite quando você assiste ao TikTok.\\n\\nA ferramenta entrega esse arquivo como está, sem recomprimir nem recodificar, é por isso que a qualidade é idêntica à do aplicativo. Não processamos o vídeo; simplesmente trazemos algo que já estava acessível publicamente. Isso também explica os limites: se o TikTok não servir um conteúdo abertamente, também não podemos entregá-lo."
+          "h": "Como Funciona Por Baixo dos Panos",
+          "p": "Sem mistério. Quando você cola um link, a ferramenta busca a publicação do mesmo jeito que seu navegador faria e lê os dados que o TikTok expõe publicamente para que o post possa tocar. Entre esses dados está o endereço do arquivo de vídeo original — o mesmo que o app streama quando você assiste ao TikTok.\n\nA ferramenta te entrega esse arquivo como está, sem recomprimir nem recodificar, por isso a qualidade é idêntica à do app. Não processamos o vídeo; só trazemos algo que já era publicamente alcançável. Isso também explica os limites: se o TikTok não serve um conteúdo abertamente, a gente também não pode entregar."
         },
         {
-          "h": "Que qualidade você obtém realmente?",
-          "p": "O que o criador publicou, nem mais nem menos. O TikTok armazena vídeos como MP4 com o codec H.264, geralmente em vertical 1080 por 1920 quando publicados de um telefone recente. A ferramenta localiza a melhor versão disponível desse arquivo, e é esse que você baixa, sem etapas intermediárias para degradar a imagem.\\n\\nAgora, a parte honesta. Se o criador filmou em 720p, publicou de um aplicativo terceirizado ou se o TikTok recomprimiu o envio, não há cópia 1080p em nenhum servidor. Nenhum baixador pode melhorar um vídeo além do seu original, e quem prometer o contrário apenas aumenta a imagem, o que só infla o tamanho do arquivo e a desfoca."
+          "h": "Que Qualidade Você Realmente Obtém?",
+          "p": "O que o criador fez upload, nem mais nem menos. O TikTok guarda vídeos como MP4 com codec H.264, geralmente em vertical 1080 x 1920 quando postado de um celular recente. A ferramenta localiza a melhor versão disponível daquele arquivo, e essa é a que você baixa, sem passos intermediários para degradar a imagem.\n\nAgora a parte honesta. Se o criador filmou em 720p, postou de um app de terceiros, ou o TikTok recomprimiu o upload, não há cópia 1080p em nenhum servidor. Nenhum baixador pode melhorar um vídeo além do original — a gente não faz upscale, só entrega o MP4/HD original."
         },
         {
-          "h": "O que não pode fazer",
-          "p": "Vídeos privados ou contas privadas: não, e isso é deliberado, não uma limitação técnica que planejamos corrigir. Acessamos apenas o que o TikTok serve publicamente sem login. Se um criador restringir seu conteúdo, essa decisão é respeitada. O conteúdo excluído é a mesma coisa: se o vídeo não está mais no TikTok, não há mais arquivo para baixar, pois não guardamos nenhuma cópia.\\n\\nTambém contornamos restrições de idade ou região colocadas em um vídeo, e não inventamos uma resolução que o original nunca teve. Estes não são bugs para contornar; são os limites que mantêm a ferramenta honesta e segura."
+          "h": "O Que Não Pode Fazer",
+          "p": "Vídeos ou contas privadas: não, e é deliberado, não uma limitação técnica que planejamos corrigir. Só acessamos o que o TikTok serve publicamente sem logar. Se um criador restringe o conteúdo dele, essa decisão é respeitada. Conteúdo deletado é a mesma coisa: se o vídeo não está mais no TikTok, não sobra arquivo para baixar, porque a gente não guarda cópias de nada.\n\nTambém não burlamos restrições de idade ou região colocadas num vídeo, e não inventamos resolução que o original nunca teve. A ferramenta respeita as restrições do TikTok e só entrega o que o TikTok serve publicamente. Esses não são bugs para contornar; são os limites que mantêm a ferramenta honesta e segura."
         },
         {
-          "h": "Use de forma responsável",
-          "p": "O conteúdo que você baixa continua sendo a obra de seu criador. Se você compartilhar, dê crédito: incluir o @ na legenda é um gesto simples que faz diferença. Se for para uso comercial — anúncios, contas de marca, conteúdo monetizado — peça permissão primeiro; a maioria dos criadores responde a uma mensagem direta.\\n\\nPara uso pessoal ou educacional, baixe sem medo. A ferramenta funciona apenas com conteúdo público, e não promovemos a violação de direitos autorais. O bom senso é tudo o que pedimos."
+          "h": "Use com Responsabilidade",
+          "p": "A ferramenta facilita baixar conteúdo público do TikTok. Os usuários são responsáveis por cumprir leis de direitos autorais e os termos do TikTok. Recomendamos usar o conteúdo baixado para uso pessoal, dar crédito ao criador original, ou pedir permissão para uso comercial. Não promovemos violação de direitos autorais."
         }
-      ]
+      ],
+      "featuresTitle": "Por Que Escolher TikNoWatermark.app?",
+      "responsible": "A ferramenta facilita baixar conteúdo público do TikTok. Os usuários são responsáveis por cumprir leis de direitos autorais e os termos do TikTok. Recomendamos usar o conteúdo baixado para uso pessoal, dar crédito ao criador original, ou pedir permissão para uso comercial. Não promovemos violação de direitos autorais."
     },
     "faq": {
       "title": "Perguntas frequentes",
@@ -990,40 +1022,69 @@
       "items": [
         [
           "É legal baixar vídeos do TikTok?",
-          "A ferramenta permite apenas baixar conteúdo público do TikTok — o mesmo conteúdo que qualquer pessoa pode assistir sem fazer login. Salvar um vídeo para uso pessoal, como assistir offline ou guardar como referência, é uma prática comum. O que pode infringir direitos autorais é republicar o conteúdo de outra pessoa como se fosse seu ou explorá-lo comercialmente sem permissão. O conselho é sempre o mesmo: uso pessoal, credite o autor se compartilhar e obtenha permissão explícita do criador quando um uso comercial estiver envolvido."
+          "A ferramenta só permite baixar conteúdo público do TikTok — o mesmo conteúdo que qualquer um pode assistir sem fazer login. Salvar um vídeo para uso pessoal, como assistir offline ou guardar como referência, é uma prática comum. O que pode infringir direitos autorais é republicar o conteúdo de outro como seu ou explorá-lo comercialmente sem permissão. O conselho é sempre o mesmo: uso pessoal, credite o autor se compartilhar, e obtenha permissão explícita do criador quando houver uso comercial."
         ],
         [
           "Preciso criar uma conta ou instalar algo?",
-          "Não. Tudo é baseado na web e funciona diretamente pelo seu navegador. Você não precisa se cadastrar, instalar extensões ou baixar um programa. Basta colar o link e baixar. Isso mantém as coisas simples e evita as amplas permissões que alguns aplicativos exigem."
+          "Não. Tudo é baseado na web e não requer instalação. Cole o link e o download começa automaticamente — sem apps, sem extensões, sem cadastro."
         ],
         [
-          "Vocês armazenam meus vídeos em seus servidores?",
-          "Não. O arquivo viaja direto dos servidores do TikTok para o seu dispositivo, e nenhum vídeo nem imagem é armazenado em nossos servidores. Também não guardamos histórico de pesquisas ou downloads, então quando você fecha a aba, não há registro do que você pesquisou. Isso protege sua privacidade e também torna os downloads mais rápidos."
+          "Vocês armazenam meus vídeos nos servidores?",
+          "Não. Não guardamos nada que você baixar. O arquivo viaja direto do CDN do TikTok para seu dispositivo. Quando você fecha a aba, não fica registro do que você buscou."
         ],
         [
-          "Qual qualidade têm os vídeos baixados?",
-          "A melhor qualidade que existe para este vídeo, geralmente 1080p se o criador publicou dessa forma. Não recomprimimos nem aumentamos a resolução: o arquivo que você recebe é o mesmo que o TikTok reproduz no aplicativo. Se o original foi publicado em 720p ou menos, essa é a qualidade disponível, e nenhum baixador pode inventar uma resolução que o vídeo nunca teve."
+          "Em que qualidade os vídeos são baixados?",
+          "A melhor qualidade que o TikTok serve para aquele vídeo — sem recompressão. Se o original é 1080p, você leva 1080p. Se é 720p, esse é o limite real; nenhum baixador pode inventar resolução que não existe."
         ],
         [
-          "Funciona nos Estados Unidos e em outros países?",
-          "Sim. Funciona sem restrições nos Estados Unidos, Reino Unido, Canadá, Austrália e em todos os outros países onde o TikTok serve o vídeo publicamente. Funciona no navegador no iPhone, Android, Windows, Mac e Chromebook, sem bloqueios geográficos nem limites de download por região. A única exceção é a restrição por país do próprio criador, que vem do TikTok."
+          "Funciona nos EUA e em outros países?",
+          "Sim. Funciona nos Estados Unidos, Reino Unido, Canadá, Austrália, Brasil, Portugal, México, Argentina, Colômbia e todos os países onde o TikTok serve o conteúdo. Não aplicamos bloqueios geográficos nem limites por região."
         ],
         [
-          "O que fazer se o download não iniciar?",
-          "Primeiro, verifique se o link aponta para uma publicação específica, não para um perfil, e se o vídeo é público. No iPhone, use o Safari, pois é o navegador que lida com downloads no iOS. Se o seu navegador avisar que bloqueou um download automático, autorize-o pelo aviso ao lado da barra de endereço. Se nada disso funcionar, copie o link novamente pelo botão Compartilhar do TikTok e tente novamente uma vez; os links curtos vm.tiktok.com e vt.tiktok.com também funcionam."
+          "O que faço se o download não inicia?",
+          "Verifique se o vídeo é público e se o link aponta para uma publicação específica, não para um perfil. No iPhone use o Safari, que é o navegador que gerencia downloads no iOS. Se nada acontece quando você toca Baixar, seu navegador provavelmente bloqueou; procure o aviso ao lado da barra de endereço e permita. Como último recurso, copie o link novamente pelo botão Compartilhar do TikTok e repita o processo."
         ],
         [
-          "Por que um vídeo às vezes está disponível apenas com marca d'água?",
-          "Porque em alguns casos, o TikTok expõe publicamente apenas a cópia com o logo de um vídeo específico. Isso acontece com alguns vídeos mais antigos, com restrições que o criador ativou ou com mudanças ocasionais na forma como o TikTok serve seus arquivos. Quando isso acontece, a ferramenta oferece a melhor versão que realmente existe naquele momento, em vez de tentar apagar o logo com edição, o que sempre degrada a imagem. Às vezes isso se resolve sozinho se você copiar o link novamente pelo aplicativo ou tentar um pouco mais tarde."
+          "Por que alguns vídeos do TikTok só baixam com marca d'água?",
+          "Quando um criador faz upload de um vídeo, o TikTok pode expor apenas uma versão com marca d'água para aquele post (por exemplo, para certas regiões, duets, stitches ou conteúdo com restrição de idade). O TikNoWatermark.app retorna o arquivo de maior qualidade e mais limpo que o TikTok realmente serve para aquele link — ele não pode criar uma cópia sem marca d'água que o TikTok nunca forneceu. Se o resultado ainda mostra a marca, esse é o arquivo de origem que o TikTok entregou, não uma limitação desta ferramenta. Às vezes copiar o link novamente do app ou esperar um pouco resolve. Tentar um mirror diferente ou o upload original do criador é a única forma de obter uma versão limpa nesse caso."
         ],
         [
-          "Funciona com vídeos privados ou contas privadas?",
-          "Não, e isso é uma decisão deliberada, não uma lacuna técnica que planejamos corrigir. A ferramenta acessa apenas o que o TikTok serve publicamente sem login. Se um criador definiu sua conta como privada ou limitou um vídeo apenas para amigos, essa configuração de privacidade é respeitada. O mesmo vale para vídeos excluídos: como não guardamos nenhuma cópia, se o conteúdo não está mais no TikTok, não há nada para baixar."
+          "Funciona com vídeos ou contas privadas?",
+          "Não, e é uma decisão deliberada, não uma lacuna técnica que vamos corrigir. A ferramenta só acessa o que o TikTok serve publicamente sem fazer login. Se um criador colocou a conta como privada ou limitou um vídeo a amigos, essa configuração de privacidade é respeitada. O mesmo para vídeos deletados: como não guardamos cópias de nada, se o conteúdo não está mais no TikTok, não há nada para baixar."
         ]
       ]
     },
     "responsible": "A ferramenta facilita o download de conteúdo público do TikTok. Os usuários são responsáveis por cumprir as leis de direitos autorais e os termos de serviço do TikTok. Recomendamos usar o conteúdo baixado para uso pessoal, creditar o criador original ou solicitar permissão para uso comercial. Não promovemos infração de direitos autorais.",
-    "featuresTitle": "Por que escolher o TikNoWatermark.app?"
+    "featuresTitle": "Por que escolher o TikNoWatermark.app?",
+    "trust": {
+      "title": "Confiança e Transparência",
+      "body": "TikNoWatermark.app é um serviço independente operado a partir de Santo Domingo, República Dominicana. Não é afiliado, patrocinado nem endossado pelo TikTok ou ByteDance Ltd. O serviço é gratuito, não requer conta e não coleta dados pessoais além de análises padrão anonimizadas. Para perguntas, correções ou solicitações de remoção, use a <a href=\"/contact\">página de contato</a> ou revise nossa <a href=\"/privacy-policy\">política de privacidade</a> e <a href=\"/terms-of-service\">termos de serviço</a>. Detalhes de metodologia e fontes estão na <a href=\"/about\">página sobre</a>.",
+      "fineprint": "Criado e mantido pela equipe editorial do TikNoWatermark.app. Operador: desenvolvedor independente, Santo Domingo, República Dominicana. Fontes e referências: <a href=\"https://www.tiktok.com/legal/page/global/terms-of-service/en\" rel=\"noopener\" target=\"_blank\">Termos de Serviço do TikTok</a>, <a href=\"https://developers.tiktok.com/doc/display-api-overview\" rel=\"noopener\" target=\"_blank\">TikTok para Desenvolvedores</a>, <a href=\"https://web.dev/articles/image-formats\" rel=\"noopener\" target=\"_blank\">web.dev — formatos de imagem modernos</a> e <a href=\"https://schema.org/SoftwareApplication\" rel=\"noopener\" target=\"_blank\">schema.org SoftwareApplication</a>.\nÚltima atualização: 15 de dezembro de 2026."
+    },
+    "howItWorks": {
+      "title": "Como Funciona o TikNoWatermark.app",
+      "lead": "TikNoWatermark.app é uma ferramenta web gratuita e independente que resolve as URLs de mídia públicas que o TikTok serve para uma determinada publicação e as entrega ao seu navegador para download. Não hospeda, armazena nem recodifica mídia em seus próprios servidores, e só funciona com conteúdo que já está disponível publicamente no TikTok. Fonte: endpoints web públicos do TikTok e a entrega padrão de mídia HTTP usada pelo tiktok.com."
+    },
+    "whyItWorks": {
+      "title": "Por Que Funciona",
+      "items": [
+        {
+          "icon": "zap",
+          "title": "Qualidade Original",
+          "text": "Sem recodificação — o arquivo que o TikTok streama é o arquivo que você baixa."
+        },
+        {
+          "icon": "shield",
+          "title": "Seguro e Privado",
+          "text": "Sem rastreamento, sem login, sem armazenamento dos seus downloads ou links."
+        },
+        {
+          "icon": "music",
+          "title": "MP3 e Imagens Também",
+          "text": "Extraia áudio, baixe fotos de apresentações, obtenha transcrições — tudo grátis."
+        }
+      ]
+    }
   },
   "toolPage": {
     "features": [
