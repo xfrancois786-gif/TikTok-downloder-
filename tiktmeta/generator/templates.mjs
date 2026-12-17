@@ -127,8 +127,19 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
     .comparison-table td:first-child{font-weight:600}
   </style>
   ${ld}
-  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');</script>
+  <script>
+    function loadGTM(){
+      if(window.__gtmLoaded)return;
+      window.__gtmLoaded=true;
+      const s=document.createElement('script');
+      s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';
+      s.async=true;
+      document.head.appendChild(s);
+    }
+    ['click','scroll','keydown','touchstart'].forEach((e)=>window.addEventListener(e,loadGTM,{once:true,passive:true}));
+    setTimeout(loadGTM,5000);
+  </script>
 </head>`;
 }
 
