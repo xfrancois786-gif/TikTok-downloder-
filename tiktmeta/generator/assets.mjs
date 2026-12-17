@@ -94,7 +94,7 @@ a{color:#ff5c7a;text-decoration:none}a:hover{text-decoration:underline}
 .site-footer{border-top:1px solid var(--line);background:var(--footer);margin-top:40px}
 .footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:40px 20px}
 .footer-col .footer-label{margin:0 0 12px;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
-.footer-col a{display:block;color:var(--muted);font-size:14px;padding:3px 0}
+.footer-col a{display:block;color:var(--text);font-size:14px;padding:3px 0}
 .footer-about .brand{margin-bottom:10px;display:flex;align-items:center;gap:10px}
 .brand-mark{height:28px;width:auto;display:block}
 .tm-logo{height:40px;width:auto;display:block}
