@@ -143,8 +143,8 @@ a{color:#ff5c7a;text-decoration:underline}a:hover{text-decoration:underline}
 .tm-nav-summary{display:flex;align-items:center;gap:8px;list-style:none}
 .tm-nav-summary::-webkit-details-marker{display:none}
 .tm-nav-menu{position:absolute;top:100%;left:0;z-index:50;margin-top:4px;width:220px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 20px 25px -5px rgba(0,0,0,0.3),0 8px 10px -6px rgba(0,0,0,0.1);overflow:hidden}
-.tm-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;font-size:1rem;cursor:pointer;transition:background-color 0.2s,border-color 0.2s,color 0.2s}
-.tm-btn:hover{background:var(--bg);border-color:var(--brand);color:var(--text)}
+.tm-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;font-size:1rem;cursor:pointer;transition:transform .2s}
+.tm-btn:hover{background:var(--bg);border-color:var(--brand);color:var(--text);transform:translateY(-1px)}
 .tm-lang-btn{position:relative;display:inline-flex;align-items:center}
 /* Skip link: accessible on Tab, zero layout shift */
 .skip-link{position:absolute;left:-9999px;top:0.75rem;z-index:100;padding:0.5rem 0.875rem;border-radius:0.5rem;background:var(--bg);color:var(--text);font-size:0.875rem;font-weight:600;text-decoration:none;border:1px solid var(--line)}
@@ -260,7 +260,7 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
       }).then(function(){},function(){ attempt(i+1); });
       function done(blob){
         saveBlob(blob,fileName(list[i],label));
-        if(fill){ fill.style.width='100%'; }
+        if(fill){ fill.style.transform='scaleX(1)'; }
         if(txt)txt.textContent=tr('downloaded','Downloaded');
         setTimeout(reset,1600);
       }
