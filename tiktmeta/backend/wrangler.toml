@@ -2,6 +2,11 @@ name = "tiktmeta-api"
 main = "src/index.js"
 compatibility_date = "2026-01-01"
 
+[observability]
+[observability.logs]
+enabled = true
+invocation_logs = true
+
 # API-only: no media bandwidth through Cloudflare.
 # The Worker proxies JSON from the TikLive API and returns signed CDN links;
 # the browser downloads media directly from TikTok's CDN.
