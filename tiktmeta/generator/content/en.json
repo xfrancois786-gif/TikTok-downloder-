@@ -56,6 +56,7 @@
       "madeIn": "in the Dominican Republic",
       "toggleTheme": "Toggle theme",
       "skipToContent": "Skip to content",
+      "aboutLead": "TikNoWatermark.app is an independent, browser-based TikTok downloader. It fetches the clean, watermark-free version of any public TikTok video directly from TikTok's servers and delivers it to your device — no account, no app, no installation required.",
       "useTool": "Use {t} for {p}."
     },
     "footer": {
@@ -448,6 +449,10 @@
         [
           "Data sources & reliability",
           "All TikTok data is fetched in real time from TikTok's public web endpoints — the same data the TikTok app and website serve to any visitor. We do not scrape, bypass private accounts, or access content that is not publicly available. If a video is deleted, made private, or region-restricted by its creator, the endpoint returns an error; we never serve cached or fabricated data for unavailable content. Response data comes directly from TikTok's CDN and public pages, so accuracy depends on TikTok's own data availability."
+        ],
+        [
+          "Editorial policy",
+          "TikNoWatermark.app is authored and maintained by an independent editorial team. Our content is written to explain how the tool works, what it can and cannot do, and how to use downloaded content responsibly. We do not accept payment for placement, and our tool comparisons, guides, and recommendations are based on hands-on testing of actual features, not on advertising or affiliate relationships. All factual claims about TikTok's behavior are verified against TikTok's public documentation and Terms of Service. If you spot an error, contact us through the contact page and we will correct it promptly."
         ]
       ],
       "features": [

@@ -328,6 +328,7 @@ export function home(locale) {
     <p>${esc(ui.hero.subtitle)}</p>
     ${form(locale)}
   </section>
+  <section class="section"><p class="lead">${esc(ui.common.aboutLead || `${SITE} is an independent, browser-based TikTok downloader. It fetches the clean, watermark-free version of any public TikTok video directly from TikTok's servers and delivers it to your device — no account, no app, no installation required.`)}</p></section>
   <section class="section"><h2>${ui.steps.title}</h2><p class="lead">${ui.steps.lead}</p>
     <div class="grid grid-3">${steps.map((s, i) => `<div class="card"><span class="step-num">${i + 1}</span><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('')}</div>
   </section>
