@@ -97,7 +97,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex, hreflangLo
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.buymeacoffee.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com https://cdnjs.buymeacoffee.com; font-src 'self' https:; base-uri 'self'; form-action 'self'; frame-src 'self' https://cdnjs.buymeacoffee.com https://www.buymeacoffee.com;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.buymeacoffee.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com https://cdnjs.buymeacoffee.com; font-src 'self' https:; base-uri 'self'; form-action 'self'; frame-src 'self' https://cdnjs.buymeacoffee.com https://www.buymeacoffee.com https://buymeacoffee.com;">
   <title>${esc(title)} — ${SITE}</title>
   <meta name="description" content="${esc(metaDesc)}" />
   ${robots}
